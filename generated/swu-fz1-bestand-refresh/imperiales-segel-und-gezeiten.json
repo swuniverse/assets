@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010300-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Imperial ion sail collector, two wide gray graphite hex cell sails on angular black pivot mount. Middle Rebel tidal power station, rounded cream two-bay turbine platform with distinct blue turbine apertures and minimal attached pontoon. Right Imperial tidal station with squared steel decks, three dark heavy turbine housings and two blue apertures; no external water.",
+  "images": [
+    "edit-20261207-164832-575a7f-imperiales-segel-und-gezeiten.png"
+  ],
+  "columns": [
+    31010300,
+    31020100,
+    31020300
+  ]
+}

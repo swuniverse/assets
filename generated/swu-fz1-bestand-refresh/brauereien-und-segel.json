@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010100-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Blue Milk brewery, smooth cream rounded service building with two tall pale tanks and simple vivid blue pipe. Middle Mandalorian grog distillery, imperial gray industrial hall with warm copper stills, dark angular service bay. Right Rebel ion sail collector, two broad square slate photovoltaic sails around squat cream pivot mount.",
+  "images": [
+    "edit-20261207-164820-f769e6-brauereien-und-segel.png"
+  ],
+  "columns": [
+    22020100,
+    22020300,
+    31010100
+  ]
+}

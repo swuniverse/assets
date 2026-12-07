@@ -1,0 +1,7 @@
+{
+  "reference": "fz1-nacht-bestand-14-quelle.png",
+  "prompt": "Relight these EXISTING FZ1 strategy sprites to readable night. Exact geometry, camera angles, shapes, sprite positions and sizes are fixed. No scene changes. Preserve 1536x1024 3x2 grid and pixel-aligned solid pure magenta #ff00ff exterior and any open spaces. Keep empty cells entirely magenta. Cool soft moonlight with noticeable restrained pale steel blue on upper roof surfaces and edges; small warm practical lights in appropriate exterior windows and door recesses. Keep materials distinguishable, don't blanket tint the whole building dark blue. All sprites must show their original silhouettes readable at 64px on navy terrain. No text, new ornament, cast shadows outside the building or fog.",
+  "images": [
+    "edit-20261207-161733-33a3e0-fz1-nacht-bestand-14.png"
+  ]
+}

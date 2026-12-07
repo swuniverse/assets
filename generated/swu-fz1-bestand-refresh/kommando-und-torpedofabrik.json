@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010300-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Imperial fictional proton torpedo factory dark rectangular hall with pale panels and two large enclosed loading bays, no exposed ordnance. Middle Rebel colony command center substantial rounded cream headquarters with clearly distinct central dome, warm orange gate and round auxiliary room. Right Imperial command center wide stepped gray control building around central antenna and rigid wing geometry, small red lamps.",
+  "images": [
+    "edit-20261207-170147-3179ad-kommando-und-torpedofabrik.png"
+  ],
+  "columns": [
+    81990300,
+    82010100,
+    82010300
+  ]
+}

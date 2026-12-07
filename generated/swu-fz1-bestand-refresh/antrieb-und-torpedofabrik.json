@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010100-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Rebel early drive module workshop, squat rounded cream shed and one long dark engine unit on cradle. Middle Imperial early drive module workshop pale angular hall with two graphite engine housings. Right Rebel fictional proton torpedo factory, cream building and broad orange-trimmed assembly bays with covered doors, no exposed ordnance.",
+  "images": [
+    "edit-20261207-170144-ea0844-antrieb-und-torpedofabrik.png"
+  ],
+  "columns": [
+    81830100,
+    81830300,
+    81990100
+  ]
+}

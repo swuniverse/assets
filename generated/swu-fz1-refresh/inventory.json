@@ -1,0 +1,2349 @@
+[
+  {
+    "source": "generated/11010100-rebel-wohnkomplex-map-v1.png",
+    "names": [
+      "Wohnkomplex"
+    ],
+    "ids": [
+      11010100,
+      11010103
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/11010300-imperial-wohnkomplex-map-v1.png",
+    "names": [
+      "Wohnkomplex"
+    ],
+    "ids": [
+      11010300,
+      11010303
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/11910100-rebel-orbital-habitat-map-v2.png",
+    "names": [
+      "Orbital-Habitat"
+    ],
+    "ids": [
+      11910100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/11910300-imperial-orbital-habitat-map-v2.png",
+    "names": [
+      "Orbital-Habitat"
+    ],
+    "ids": [
+      11910300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/12010100-rebel-habitatkuppel-map-v1.png",
+    "names": [
+      "Habitatkuppel"
+    ],
+    "ids": [
+      12010100,
+      12010104
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/12010300-imperial-habitatkuppel-map-v1.png",
+    "names": [
+      "Habitatkuppel"
+    ],
+    "ids": [
+      12010300,
+      12010304
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/12020100-rebel-versorgungskuppel-map-v1.png",
+    "names": [
+      "Versorgungskuppel"
+    ],
+    "ids": [
+      12020100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/12020300-imperial-versorgungskuppel-map-v1.png",
+    "names": [
+      "Versorgungskuppel"
+    ],
+    "ids": [
+      12020300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/13010100-rebel-siedlung-map-v2.png",
+    "names": [
+      "Siedlung"
+    ],
+    "ids": [
+      13010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/13010300-imperial-siedlung-map-v2.png",
+    "names": [
+      "Siedlung"
+    ],
+    "ids": [
+      13010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/14010100-hauptkuppel.png",
+    "names": [
+      "Hauptkuppel"
+    ],
+    "ids": [
+      14010100,
+      14010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/15010100-stadtkomplex.png",
+    "names": [
+      "Stadtkomplex"
+    ],
+    "ids": [
+      15010100,
+      15010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEA1L",
+    "names": [
+      "Laminanium-Mine"
+    ],
+    "ids": [
+      16010100,
+      16010103,
+      16010200,
+      16010203,
+      16010300,
+      16010303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEB1L",
+    "names": [
+      "Ilum-Bruch"
+    ],
+    "ids": [
+      16020100,
+      16020103,
+      16020200,
+      16020203,
+      16020300,
+      16020303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEC1L",
+    "names": [
+      "Cortosis-Mine"
+    ],
+    "ids": [
+      16030100,
+      16030103,
+      16030200,
+      16030203,
+      16030300,
+      16030303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SED1L",
+    "names": [
+      "Thorilid-Extraktor"
+    ],
+    "ids": [
+      16040100,
+      16040103,
+      16040200,
+      16040203,
+      16040300,
+      16040303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEE1L",
+    "names": [
+      "Vanadium-Bohrkrone"
+    ],
+    "ids": [
+      16050100,
+      16050103,
+      16050200,
+      16050203,
+      16050300,
+      16050303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "16060100.png",
+    "names": [
+      "Beskar-Mine"
+    ],
+    "ids": [
+      16060100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "16060103.png",
+    "names": [
+      "Beskar-Mine"
+    ],
+    "ids": [
+      16060103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "16070100.png",
+    "names": [
+      "Hochenergetischer Ladungskollektor"
+    ],
+    "ids": [
+      16070100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "16070103.png",
+    "names": [
+      "Hochenergetischer Ladungskollektor"
+    ],
+    "ids": [
+      16070103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEA1U",
+    "names": [
+      "Untergrund Laminanium-Mine"
+    ],
+    "ids": [
+      18010100,
+      18010103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEB1U",
+    "names": [
+      "Untergrund Ilum-Bruch"
+    ],
+    "ids": [
+      18020100,
+      18020103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEC1U",
+    "names": [
+      "Untergrund Cortosis-Mine"
+    ],
+    "ids": [
+      18030100,
+      18030103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SED1U",
+    "names": [
+      "Untergrund Thorilid-Extraktor"
+    ],
+    "ids": [
+      18040100,
+      18040103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEE1U",
+    "names": [
+      "Untergrund Vanadium-Bohrkrone"
+    ],
+    "ids": [
+      18050100,
+      18050103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "18060100.png",
+    "names": [
+      "Untergrund Beskar-Mine"
+    ],
+    "ids": [
+      18060100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "18060103.png",
+    "names": [
+      "Untergrund Beskar-Mine"
+    ],
+    "ids": [
+      18060103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEA1O",
+    "names": [
+      "Offshore Laminanium-Mine"
+    ],
+    "ids": [
+      19010100,
+      19010103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEB1O",
+    "names": [
+      "Offshore Ilum-Bruch"
+    ],
+    "ids": [
+      19020100,
+      19020103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEC1O",
+    "names": [
+      "Offshore Cortosis-Mine"
+    ],
+    "ids": [
+      19030100,
+      19030103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SED1O",
+    "names": [
+      "Offshore Thorilid-Extraktor"
+    ],
+    "ids": [
+      19040100,
+      19040103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEE1O",
+    "names": [
+      "Offshore Vanadium-Bohrkrone"
+    ],
+    "ids": [
+      19050100,
+      19050103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/21010100-rebel-hydrokultur-map-v1.png",
+    "names": [
+      "Hydrokultur-Gewächshaus"
+    ],
+    "ids": [
+      21010100,
+      21010101
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/21010300-imperial-bantha-farm-map-v1.png",
+    "names": [
+      "Bantha-Farm"
+    ],
+    "ids": [
+      21010300,
+      21010301
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/21020100-rebel-aqua-zuchtanlage-map-v1.png",
+    "names": [
+      "Aqua-Zuchtanlage"
+    ],
+    "ids": [
+      21020100,
+      21020102
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/21020300-imperial-nerf-zucht-map-v1.png",
+    "names": [
+      "Nerf-Zucht"
+    ],
+    "ids": [
+      21020300,
+      21020302
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/21120100-rebel-kryo-zuchtanlage-map-v1.png",
+    "names": [
+      "Kryo-Zuchtanlage"
+    ],
+    "ids": [
+      21120100,
+      21120102
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/21120300-imperial-kryo-nerf-zucht-map-v1.png",
+    "names": [
+      "Kryo-Nerf-Zucht"
+    ],
+    "ids": [
+      21120300,
+      21120302
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/21910100-rebel-orbital-fallstation-map-v2.png",
+    "names": [
+      "Orbital-Fallstation"
+    ],
+    "ids": [
+      21910100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/21910300-imperial-anti-grav-trainingszentrum-map-v2.png",
+    "names": [
+      "Anti-Grav Trainingszentrum"
+    ],
+    "ids": [
+      21910300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/22010100-rebel-cantina-map-v1.png",
+    "names": [
+      "Cantina"
+    ],
+    "ids": [
+      22010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/22010300-imperial-cantina-map-v1.png",
+    "names": [
+      "Cantina"
+    ],
+    "ids": [
+      22010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/22020100-rebel-blaue-milch-brauerei-map-v1.png",
+    "names": [
+      "Blaue-Milch-Brauerei"
+    ],
+    "ids": [
+      22020100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/22020300-imperial-mandalorianischer-grog-destille-map-v1.png",
+    "names": [
+      "Mandalorianischer-Grog-Destille"
+    ],
+    "ids": [
+      22020300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/23010100-rebel-klimakontroll-farm-map-v2.png",
+    "names": [
+      "Klimakontroll-Farm"
+    ],
+    "ids": [
+      23010100,
+      23010101,
+      23110100,
+      23110101
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/23010300-imperial-klimakontroll-bantha-farm-map-v2.png",
+    "names": [
+      "Klimakontroll-Bantha-Farm"
+    ],
+    "ids": [
+      23010300,
+      23010301,
+      23110300,
+      23110301
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/23020100-rebel-klimakontroll-zuchtanlage-map-v2.png",
+    "names": [
+      "Klimakontroll-Zuchtanlage"
+    ],
+    "ids": [
+      23020100,
+      23020102,
+      23120100,
+      23120102
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/23020300-imperial-klimakontroll-nerf-zucht-map-v2.png",
+    "names": [
+      "Klimakontroll-Nerf-Zucht"
+    ],
+    "ids": [
+      23020300,
+      23020302,
+      23120300,
+      23120302
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/23030100-rebel-klimakontrollzentrum-map-v2.png",
+    "names": [
+      "Klimakontrollzentrum"
+    ],
+    "ids": [
+      23030100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/23030300-imperial-klimakontrollzentrum-map-v2.png",
+    "names": [
+      "Klimakontrollzentrum"
+    ],
+    "ids": [
+      23030300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/24010100-campingplatz.png",
+    "names": [
+      "Außencamp"
+    ],
+    "ids": [
+      24010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/24010300-kampfsport-arena.png",
+    "names": [
+      "Kampfsport-Arena"
+    ],
+    "ids": [
+      24010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/24020100-exotarium.png",
+    "names": [
+      "Exotarium"
+    ],
+    "ids": [
+      24020100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/24020300-vibro-klingen-halle.png",
+    "names": [
+      "Vibro-Klingen-Halle"
+    ],
+    "ids": [
+      24020300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/24030100-freizeitpark.png",
+    "names": [
+      "Freizeitpark"
+    ],
+    "ids": [
+      24030100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/24030300-arena.png",
+    "names": [
+      "Gladiatoren-Arena"
+    ],
+    "ids": [
+      24030300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/25010100-grav-ball-arena.png",
+    "names": [
+      "Grav-Ball-Arena"
+    ],
+    "ids": [
+      25010100,
+      25010101,
+      25110100,
+      25110101
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/25010300-jagdgrunde.png",
+    "names": [
+      "Jagdgründe"
+    ],
+    "ids": [
+      25010300,
+      25010301,
+      25110300,
+      25110301
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/25020100-sport-arena.png",
+    "names": [
+      "Sport-Arena"
+    ],
+    "ids": [
+      25020100,
+      25020102,
+      25120100,
+      25120102
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/25020300-fischgrunde.png",
+    "names": [
+      "Fischgründe"
+    ],
+    "ids": [
+      25020300,
+      25020302,
+      25120300,
+      25120302
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/25030100-trainingshalle.png",
+    "names": [
+      "Trainingshalle"
+    ],
+    "ids": [
+      25030100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/25030300-blaster-schiessstand.png",
+    "names": [
+      "Blaster-Schießstand"
+    ],
+    "ids": [
+      25030300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEA2L",
+    "names": [
+      "Walzwerk"
+    ],
+    "ids": [
+      26010100,
+      26010103,
+      26010200,
+      26010203,
+      26010300,
+      26010303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEB2L",
+    "names": [
+      "Schleifwerk"
+    ],
+    "ids": [
+      26020100,
+      26020103,
+      26020200,
+      26020203,
+      26020300,
+      26020303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEC2L",
+    "names": [
+      "Gießerei"
+    ],
+    "ids": [
+      26030100,
+      26030103,
+      26030200,
+      26030203,
+      26030300,
+      26030303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SED2L",
+    "names": [
+      "Gießerei"
+    ],
+    "ids": [
+      26040100,
+      26040103,
+      26040200,
+      26040203,
+      26040300,
+      26040303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEE2L",
+    "names": [
+      "Vanadium-Schmiede"
+    ],
+    "ids": [
+      26050100,
+      26050103,
+      26050200,
+      26050203,
+      26050300,
+      26050303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "26060100.png",
+    "names": [
+      "Beskar-Schmelze"
+    ],
+    "ids": [
+      26060100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "26060103.png",
+    "names": [
+      "Beskar-Schmelze"
+    ],
+    "ids": [
+      26060103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "26070100.png",
+    "names": [
+      "Hochenergetischer Ladungstransformator"
+    ],
+    "ids": [
+      26070100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "26070103.png",
+    "names": [
+      "Hochenergetischer Ladungstransformator"
+    ],
+    "ids": [
+      26070103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/31010100-rebel-ionensegel-map-v1.png",
+    "names": [
+      "Ionensegel-Kollektor"
+    ],
+    "ids": [
+      31010100,
+      31010131
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/31010300-imperial-ionensegel-kollektor-map-v1.png",
+    "names": [
+      "Ionensegel-Kollektor"
+    ],
+    "ids": [
+      31010300,
+      31010331
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/31020100-rebel-gezeitenkraftwerk-map-v1.png",
+    "names": [
+      "Gezeitenkraftwerk"
+    ],
+    "ids": [
+      31020100,
+      31020132
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/31020300-imperial-gezeitenkraftwerk-map-v1.png",
+    "names": [
+      "Gezeitenkraftwerk"
+    ],
+    "ids": [
+      31020300,
+      31020332
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/31910100-rebel-orbital-solarkollektor-map-v1.png",
+    "names": [
+      "Orbital-Solarkollektor"
+    ],
+    "ids": [
+      31910100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/31910300-imperial-orbital-solarkollektor-map-v1.png",
+    "names": [
+      "Orbital-Solarkollektor"
+    ],
+    "ids": [
+      31910300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/32010100-rebel-fusionsreaktor-map-v2.png",
+    "names": [
+      "Fusionsreaktor"
+    ],
+    "ids": [
+      32010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/32010300-imperial-fusionsreaktor-map-v2.png",
+    "names": [
+      "Fusionsreaktor"
+    ],
+    "ids": [
+      32010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/33010100-rebel-solarspiegel-map-v1.png",
+    "names": [
+      "Solarspiegel"
+    ],
+    "ids": [
+      33010100,
+      33010131
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33010300-imperial-solarspiegel-map-v1.png",
+    "names": [
+      "Solarspiegel"
+    ],
+    "ids": [
+      33010300,
+      33010331
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33020100-rebel-solarfokus-map-v1.png",
+    "names": [
+      "Solarfokus"
+    ],
+    "ids": [
+      33020100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33020300-imperial-solarfokus-map-v1.png",
+    "names": [
+      "Solarfokus"
+    ],
+    "ids": [
+      33020300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33030100-rebel-stroemungsanker-map-v1.png",
+    "names": [
+      "Strömungsanker"
+    ],
+    "ids": [
+      33030100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33030300-imperial-stroemungsanker-map-v1.png",
+    "names": [
+      "Strömungsanker"
+    ],
+    "ids": [
+      33030300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33040100-rebel-stroemungsturbinen-map-v1.png",
+    "names": [
+      "Strömungsturbinen"
+    ],
+    "ids": [
+      33040100,
+      33040132
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/33040300-imperial-stroemungsturbinen-map-v1.png",
+    "names": [
+      "Strömungsturbinen"
+    ],
+    "ids": [
+      33040300,
+      33040332
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/34010100-plasmareaktor.png",
+    "names": [
+      "Plasmareaktor"
+    ],
+    "ids": [
+      34010100,
+      34010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/35010100-hypermaterie-reaktor.png",
+    "names": [
+      "Hypermaterie-Reaktor"
+    ],
+    "ids": [
+      35010100,
+      35010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/36010100-rebel-thermal-extraktor-map-v2.png",
+    "names": [
+      "Thermal-Extraktor"
+    ],
+    "ids": [
+      36010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/36010300-imperial-thermal-extraktor-map-v2.png",
+    "names": [
+      "Thermal-Extraktor"
+    ],
+    "ids": [
+      36010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/36020100-rebel-thermalkraftwerk-map-v2.png",
+    "names": [
+      "Thermalkraftwerk"
+    ],
+    "ids": [
+      36020100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/36020300-imperial-thermalkraftwerk-map-v2.png",
+    "names": [
+      "Thermalkraftwerk"
+    ],
+    "ids": [
+      36020300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEA3L",
+    "names": [
+      "Nanofabrikator"
+    ],
+    "ids": [
+      37010100,
+      37010103,
+      37010200,
+      37010203,
+      37010300,
+      37010303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEB3L",
+    "names": [
+      "Optiker"
+    ],
+    "ids": [
+      37020100,
+      37020103,
+      37020200,
+      37020203,
+      37020300,
+      37020303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEC3L",
+    "names": [
+      "Fabrikator"
+    ],
+    "ids": [
+      37030100,
+      37030103,
+      37030200,
+      37030203,
+      37030300,
+      37030303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SED3L",
+    "names": [
+      "Assembler"
+    ],
+    "ids": [
+      37040100,
+      37040103,
+      37040200,
+      37040203,
+      37040300,
+      37040303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "ore/SEE3L",
+    "names": [
+      "Montagelinie"
+    ],
+    "ids": [
+      37050100,
+      37050103,
+      37050200,
+      37050203,
+      37050300,
+      37050303
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "37060100.png",
+    "names": [
+      "Beskar-Anlage"
+    ],
+    "ids": [
+      37060100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "37060103.png",
+    "names": [
+      "Beskar-Anlage"
+    ],
+    "ids": [
+      37060103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "37070100.png",
+    "names": [
+      "Tibanna-Fabrik"
+    ],
+    "ids": [
+      37070100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "37070103.png",
+    "names": [
+      "Tibanna-Fabrik"
+    ],
+    "ids": [
+      37070103
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/41010100-rebel-allianz-schule-map-v2.png",
+    "names": [
+      "Allianz-Schule"
+    ],
+    "ids": [
+      41010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/41010300-imperial-kampftrainingslager-map-v2.png",
+    "names": [
+      "Kampftrainingslager"
+    ],
+    "ids": [
+      41010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/42010100-rebel-holo-simulator-map-v2.png",
+    "names": [
+      "Holo-Simulator"
+    ],
+    "ids": [
+      42010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/42010300-imperial-holo-simulator-map-v2.png",
+    "names": [
+      "Holo-Simulator"
+    ],
+    "ids": [
+      42010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/42020100-rebel-holo-generator-map-v2.png",
+    "names": [
+      "Holo-Generator"
+    ],
+    "ids": [
+      42020100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/42020300-imperial-holo-generator-map-v2.png",
+    "names": [
+      "Holo-Generator"
+    ],
+    "ids": [
+      42020300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/43010100-holo-kern.png",
+    "names": [
+      "Holo-Kern"
+    ],
+    "ids": [
+      43010100,
+      43010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/44010100-holo-komplex.png",
+    "names": [
+      "Holo-Komplex"
+    ],
+    "ids": [
+      44010100,
+      44010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/45010100-freie-universitat.png",
+    "names": [
+      "Freie Universität"
+    ],
+    "ids": [
+      45010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/45010300-halle-der-krieger.png",
+    "names": [
+      "Halle der Krieger"
+    ],
+    "ids": [
+      45010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/51010100-rebel-allianz-akademie-map-v1.png",
+    "names": [
+      "Allianz-Akademie"
+    ],
+    "ids": [
+      51010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/51010300-imperial-imperiale-militaerakademie-map-v1.png",
+    "names": [
+      "Imperiale Militärakademie"
+    ],
+    "ids": [
+      51010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61010100-rebel-doonium-schmelze-map-v1.png",
+    "names": [
+      "Doonium-Schmelze"
+    ],
+    "ids": [
+      61010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61010300-imperial-doonium-schmelze-map-v1.png",
+    "names": [
+      "Doonium-Schmelze"
+    ],
+    "ids": [
+      61010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61020100-rebel-hypermaterie-synthesizer-map-v1.png",
+    "names": [
+      "Hypermaterie-Synthesizer"
+    ],
+    "ids": [
+      61020100,
+      61020111
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61020300-imperial-hypermaterie-synthesizer-map-v1.png",
+    "names": [
+      "Hypermaterie-Synthesizer"
+    ],
+    "ids": [
+      61020300,
+      61020311
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61030100-rebel-tibanna-extraktor-map-v1.png",
+    "names": [
+      "Chemie-Raffinerie"
+    ],
+    "ids": [
+      61030100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61030300-imperial-tibanna-extraktor-map-v1.png",
+    "names": [
+      "Chemie-Raffinerie"
+    ],
+    "ids": [
+      61030300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61040100-rebel-hypermaterie-pumpe-map-v1.png",
+    "names": [
+      "Hypermaterie-Pumpe"
+    ],
+    "ids": [
+      61040100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61040300-imperial-hypermaterie-pumpe-map-v1.png",
+    "names": [
+      "Hypermaterie-Pumpe"
+    ],
+    "ids": [
+      61040300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61110100-rebel-phrik-mine-map-v1.png",
+    "names": [
+      "Phrik-Mine"
+    ],
+    "ids": [
+      61110100,
+      61110112
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61110300-imperial-phrik-mine-map-v1.png",
+    "names": [
+      "Phrik-Mine"
+    ],
+    "ids": [
+      61110300,
+      61110312
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61170100-rebel-aurodium-mine-map-v1.png",
+    "names": [
+      "Aurodium-Mine"
+    ],
+    "ids": [
+      61170100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61170300-imperial-aurodium-mine-map-v1.png",
+    "names": [
+      "Aurodium-Mine"
+    ],
+    "ids": [
+      61170300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61210100-rebel-kyber-kristallmine-map-v1.png",
+    "names": [
+      "Kyber-Kristallmine"
+    ],
+    "ids": [
+      61210100,
+      61210121
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/61210300-imperial-kyber-kristallmine-map-v1.png",
+    "names": [
+      "Kyber-Kristallmine"
+    ],
+    "ids": [
+      61210300,
+      61210321
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/62010100-rebel-partikel-beschleuniger-map-v1.png",
+    "names": [
+      "Partikel-Beschleuniger"
+    ],
+    "ids": [
+      62010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/62010300-imperial-partikel-beschleuniger-map-v1.png",
+    "names": [
+      "Partikel-Beschleuniger"
+    ],
+    "ids": [
+      62010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/62020100-rebel-transparistahl-manufaktur-map-v1.png",
+    "names": [
+      "Kunststoffwerk"
+    ],
+    "ids": [
+      62020100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/62020300-imperial-transparistahl-manufaktur-map-v1.png",
+    "names": [
+      "Kunststoffwerk"
+    ],
+    "ids": [
+      62020300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/63010100-rebel-plasmakonverter-map-v2.png",
+    "names": [
+      "Plasmakonverter"
+    ],
+    "ids": [
+      63010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/63010300-imperial-plasmakonverter-map-v2.png",
+    "names": [
+      "Plasmakonverter"
+    ],
+    "ids": [
+      63010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/63100100-rebel-phrik-raffinerie-map-v1.png",
+    "names": [
+      "Phrik-Raffinerie"
+    ],
+    "ids": [
+      63100100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/63100300-imperial-phrik-raffinerie-map-v1.png",
+    "names": [
+      "Phrik-Raffinerie"
+    ],
+    "ids": [
+      63100300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/63110100-rebel-durastahl-schmiede-map-v1.png",
+    "names": [
+      "Durastahl-Schmiede"
+    ],
+    "ids": [
+      63110100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/63110300-imperial-durastahl-schmiede-map-v1.png",
+    "names": [
+      "Durastahl-Schmiede"
+    ],
+    "ids": [
+      63110300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/63170100-rebel-aurodium-presse-map-v1.png",
+    "names": [
+      "Aurodium-Presse"
+    ],
+    "ids": [
+      63170100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/63170300-imperial-aurodium-presse-map-v1.png",
+    "names": [
+      "Aurodium-Presse"
+    ],
+    "ids": [
+      63170300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/71010300-forschungslabor.png",
+    "names": [
+      "Forschungslabor"
+    ],
+    "ids": [
+      71010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/71910100-rebel-orbitales-forschungslabor-map-v2.png",
+    "names": [
+      "Orbitales Forschungslabor"
+    ],
+    "ids": [
+      71910100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/71910300-imperial-orbitales-forschungslabor-map-v2.png",
+    "names": [
+      "Orbitales Forschungslabor"
+    ],
+    "ids": [
+      71910300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/72010100-rebel-forschungszentrum-i-map-v1.png",
+    "names": [
+      "Forschungszentrum Stufe I"
+    ],
+    "ids": [
+      72010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/72010300-imperial-forschungszentrum-i-map-v1.png",
+    "names": [
+      "Forschungszentrum Stufe I"
+    ],
+    "ids": [
+      72010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/73010100-rebel-forschungszentrum-ii-map-v1.png",
+    "names": [
+      "Forschungszentrum Stufe II"
+    ],
+    "ids": [
+      73010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/73010300-imperial-forschungszentrum-ii-map-v1.png",
+    "names": [
+      "Forschungszentrum Stufe II"
+    ],
+    "ids": [
+      73010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/74010100-rebel-forschungszentrum-stufe-iii-map-v2.png",
+    "names": [
+      "Forschungszentrum Stufe III"
+    ],
+    "ids": [
+      74010100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/74010300-imperial-forschungszentrum-stufe-iii-map-v2.png",
+    "names": [
+      "Forschungszentrum Stufe III"
+    ],
+    "ids": [
+      74010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/74020100-forschungszentrum-iii-mit-hypermaterie-labor.png",
+    "names": [
+      "Forschungszentrum III mit Hypermaterie-Labor"
+    ],
+    "ids": [
+      74020100,
+      74020300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75210100-modul-forschungszentrum.png",
+    "names": [
+      "Modul-Forschungszentrum"
+    ],
+    "ids": [
+      75210100,
+      75210300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75220100-modul-fz-mit-hypermaterie-labor.png",
+    "names": [
+      "Modul-FZ mit Hypermaterie-Labor"
+    ],
+    "ids": [
+      75220100,
+      75220300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75230100-modul-fz-mit-legierungslabor.png",
+    "names": [
+      "Modul-FZ mit Legierungslabor"
+    ],
+    "ids": [
+      75230100,
+      75230300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75310100-gebaude-forschungszentrum.png",
+    "names": [
+      "Gebäude-Forschungszentrum"
+    ],
+    "ids": [
+      75310100,
+      75310300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75320100-gebaude-fz-mit-hypermaterie-labor.png",
+    "names": [
+      "Gebäude-FZ mit Hypermaterie-Labor"
+    ],
+    "ids": [
+      75320100,
+      75320300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75330100-gebaude-fz-mit-legierungslabor.png",
+    "names": [
+      "Gebäude-FZ mit Legierungslabor"
+    ],
+    "ids": [
+      75330100,
+      75330300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75410100-untergrund-forschungszentrum.png",
+    "names": [
+      "Untergrund-Forschungszentrum"
+    ],
+    "ids": [
+      75410100,
+      75410300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75420100-untergrund-fz-mit-hypermaterie-labor.png",
+    "names": [
+      "Untergrund-FZ mit Hypermaterie-Labor"
+    ],
+    "ids": [
+      75420100,
+      75420300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75430100-untergrund-fz-mit-legierungslabor.png",
+    "names": [
+      "Untergrund-FZ mit Legierungslabor"
+    ],
+    "ids": [
+      75430100,
+      75430300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75440100-raumkonstrukt-forschungszentrum.png",
+    "names": [
+      "Raumkonstrukt-Forschungszentrum"
+    ],
+    "ids": [
+      75440100,
+      75440300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75450100-raumkonstrukt-fz-mit-hypermaterie-labor.png",
+    "names": [
+      "Raumkonstrukt-FZ mit Hypermaterie-Labor"
+    ],
+    "ids": [
+      75450100,
+      75450300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/75460100-raumkonstrukt-fz-mit-legierungslabor.png",
+    "names": [
+      "Raumkonstrukt-FZ mit Legierungslabor"
+    ],
+    "ids": [
+      75460100,
+      75460300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/81010100-rebel-aussenposten-map-v1.png",
+    "names": [
+      "Außenposten"
+    ],
+    "ids": [
+      81010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81010300-imperial-aussenposten-map-v1.png",
+    "names": [
+      "Außenposten"
+    ],
+    "ids": [
+      81010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81110100-rebel-landeplattform-map-v1.png",
+    "names": [
+      "Landeplattform"
+    ],
+    "ids": [
+      81110100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81110300-imperial-landeplattform-map-v1.png",
+    "names": [
+      "Landeplattform"
+    ],
+    "ids": [
+      81110300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81120100-rebel-raumbahnhof-map-v1.png",
+    "names": [
+      "Raumbahnhof"
+    ],
+    "ids": [
+      81120100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81120300-imperial-raumbahnhof-map-v1.png",
+    "names": [
+      "Raumbahnhof"
+    ],
+    "ids": [
+      81120300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81130100-rebel-raumhafen-map-v2.png",
+    "names": [
+      "Raumhafen"
+    ],
+    "ids": [
+      81130100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/81130300-imperial-raumhafen-map-v2.png",
+    "names": [
+      "Raumhafen"
+    ],
+    "ids": [
+      81130300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/81210100-rebel-versorgungslager-map-v1.png",
+    "names": [
+      "Versorgungslager"
+    ],
+    "ids": [
+      81210100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81210300-imperial-versorgungslager-map-v1.png",
+    "names": [
+      "Versorgungslager"
+    ],
+    "ids": [
+      81210300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81810100-rebel-waffenmodulfertigung-map-v1.png",
+    "names": [
+      "Waffenmodulfertigung"
+    ],
+    "ids": [
+      81810100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81810300-imperial-waffenmodulfertigung-map-v1.png",
+    "names": [
+      "Waffenmodulfertigung"
+    ],
+    "ids": [
+      81810300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81820100-rebel-schildmodulfertigung-map-v1.png",
+    "names": [
+      "Schildmodulfertigung"
+    ],
+    "ids": [
+      81820100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81820300-imperial-schildmodulfertigung-map-v1.png",
+    "names": [
+      "Schildmodulfertigung"
+    ],
+    "ids": [
+      81820300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81830100-rebel-antriebsmodulfertigung-map-v1.png",
+    "names": [
+      "Antriebsmodulfertigung"
+    ],
+    "ids": [
+      81830100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81830300-imperial-antriebsmodulfertigung-map-v1.png",
+    "names": [
+      "Antriebsmodulfertigung"
+    ],
+    "ids": [
+      81830300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81990100-rebel-protonentorpedo-fabrik-map-v1.png",
+    "names": [
+      "Protonentorpedo-Fabrik"
+    ],
+    "ids": [
+      81990100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/81990300-imperial-protonentorpedo-fabrik-map-v1.png",
+    "names": [
+      "Protonentorpedo-Fabrik"
+    ],
+    "ids": [
+      81990300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/82010100-rebel-kommandozentrale-map-v1.png",
+    "names": [
+      "Kommandozentrale"
+    ],
+    "ids": [
+      82010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/82010300-imperial-kommandozentrale-map-v1.png",
+    "names": [
+      "Kommandozentrale"
+    ],
+    "ids": [
+      82010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/82810100-rebel-waffenmodulfabrik-map-v2.png",
+    "names": [
+      "Waffenmodulfabrik"
+    ],
+    "ids": [
+      82810100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/82810300-imperial-waffenmodulfabrik-map-v2.png",
+    "names": [
+      "Waffenmodulfabrik"
+    ],
+    "ids": [
+      82810300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/82820100-rebel-schildmodulfabrik-map-v2.png",
+    "names": [
+      "Schildmodulfabrik"
+    ],
+    "ids": [
+      82820100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/82820300-imperial-schildmodulfabrik-map-v2.png",
+    "names": [
+      "Schildmodulfabrik"
+    ],
+    "ids": [
+      82820300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/82830100-rebel-antriebsmodulfabrik-map-v2.png",
+    "names": [
+      "Antriebsmodulfabrik"
+    ],
+    "ids": [
+      82830100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/82830300-imperial-antriebsmodulfabrik-map-v2.png",
+    "names": [
+      "Antriebsmodulfabrik"
+    ],
+    "ids": [
+      82830300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/83810100-waffenmodulkomplex.png",
+    "names": [
+      "Waffenmodulkomplex"
+    ],
+    "ids": [
+      83810100,
+      83810300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/83820100-schildmodulkomplex.png",
+    "names": [
+      "Schildmodulkomplex"
+    ],
+    "ids": [
+      83820100,
+      83820300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/83830100-antriebsmodulkomplex.png",
+    "names": [
+      "Antriebsmodulkomplex"
+    ],
+    "ids": [
+      83830100,
+      83830300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/84800100-rebel-produktionshalle-map-v2.png",
+    "names": [
+      "Produktionshalle"
+    ],
+    "ids": [
+      84800100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/84800300-imperial-produktionshalle-map-v2.png",
+    "names": [
+      "Produktionshalle"
+    ],
+    "ids": [
+      84800300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85010100-rebel-werftkomplex-map-v1.png",
+    "names": [
+      "Werftkomplex"
+    ],
+    "ids": [
+      85010100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/85010300-imperial-werftkomplex-map-v1.png",
+    "names": [
+      "Werftkomplex"
+    ],
+    "ids": [
+      85010300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/85120100-rebel-fregattenwerft-map-v1.png",
+    "names": [
+      "Fregattenwerft"
+    ],
+    "ids": [
+      85120100
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/85120300-imperial-fregattenwerft-map-v1.png",
+    "names": [
+      "Fregattenwerft"
+    ],
+    "ids": [
+      85120300
+    ],
+    "keepDay": true
+  },
+  {
+    "source": "generated/85130100-rebel-korvetten-werft-map-v2.png",
+    "names": [
+      "Korvetten-Werft"
+    ],
+    "ids": [
+      85130100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85130300-imperial-korvetten-werft-map-v2.png",
+    "names": [
+      "Korvetten-Werft"
+    ],
+    "ids": [
+      85130300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85140100-mc-kreuzer-werft.png",
+    "names": [
+      "MC-Kreuzer-Werft"
+    ],
+    "ids": [
+      85140100,
+      85140300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85150100-kreuzer-werft.png",
+    "names": [
+      "Kreuzer-Werft"
+    ],
+    "ids": [
+      85150100,
+      85150300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85190100-reparaturstation.png",
+    "names": [
+      "Reparaturstation"
+    ],
+    "ids": [
+      85190100,
+      85190300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85800100-technologie-komplex.png",
+    "names": [
+      "Technologie-Komplex"
+    ],
+    "ids": [
+      85800100,
+      85800300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85900100-rebel-frachtkontainer-depot-map-v2.png",
+    "names": [
+      "Frachtkontainer-Depot"
+    ],
+    "ids": [
+      85900100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/85900300-imperial-frachtkontainer-depot-map-v2.png",
+    "names": [
+      "Frachtkontainer-Depot"
+    ],
+    "ids": [
+      85900300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/86000100-rebel-plasma-extraktor-map-v2.png",
+    "names": [
+      "Plasma-Extraktor"
+    ],
+    "ids": [
+      86000100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/86000300-imperial-plasma-extraktor-map-v2.png",
+    "names": [
+      "Plasma-Extraktor"
+    ],
+    "ids": [
+      86000300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/90100100-untergrundlift-oben.png",
+    "names": [
+      "Untergrundlift (oben)"
+    ],
+    "ids": [
+      90100100,
+      90100300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/90200100-untergrundlift-unten.png",
+    "names": [
+      "Untergrundlift (unten)"
+    ],
+    "ids": [
+      90200100,
+      90200300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/90650100-geothermalkraftwerk.png",
+    "names": [
+      "Geothermalkraftwerk"
+    ],
+    "ids": [
+      90650100,
+      90650300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100010100-deflektorschild-generator.png",
+    "names": [
+      "Deflektorschild-Generator"
+    ],
+    "ids": [
+      100010100,
+      100010300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100020100-schildbatterie.png",
+    "names": [
+      "Schildbatterie"
+    ],
+    "ids": [
+      100020100,
+      100020300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100030100-orbitale-ionenkanonen-batterie.png",
+    "names": [
+      "Orbitale Ionenkanonen-Batterie"
+    ],
+    "ids": [
+      100030100
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100030300-orbitale-turbolaser-batterie.png",
+    "names": [
+      "Orbitale Turbolaser-Batterie"
+    ],
+    "ids": [
+      100030300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100040100-orbitales-torpedogeschutz.png",
+    "names": [
+      "Orbitales Torpedogeschütz"
+    ],
+    "ids": [
+      100040100,
+      100040300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100050100-punkt-abwehrsystem.png",
+    "names": [
+      "Punkt-Abwehrsystem"
+    ],
+    "ids": [
+      100050100,
+      100050300
+    ],
+    "keepDay": false
+  },
+  {
+    "source": "generated/100060100-hyperraum-teleskop.png",
+    "names": [
+      "Hyperraum-Teleskop"
+    ],
+    "ids": [
+      100060100,
+      100060300
+    ],
+    "keepDay": false
+  }
+]

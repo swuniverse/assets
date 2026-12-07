@@ -1,0 +1,12 @@
+{
+  "reference": "freigegebene-tagproben.png",
+  "prompt": "Relight the existing three buildings in this one-row sheet, preserving the exact three silhouettes, same shapes, sizes, centered positions, 1536 by 1024 canvas and original orthographic camera. Subtle neutral blue evening roof light, few warm occupied rooms on dwellings, warm amber shutter on warehouse. Do not blanket tint all artwork blue. No new building details. Existing pure magenta exterior exactly preserved.",
+  "images": [
+    "edit-20261207-164203-1b1280-freigegebene-nacht.png"
+  ],
+  "columns": [
+    11010100,
+    11010300,
+    81210100
+  ]
+}

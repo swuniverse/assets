@@ -1,0 +1,11 @@
+{
+  "reference": "11010100-rebel-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, equal 512px square cells. Day top row, night bottom row: EXACT same geometry, footprint, position, camera and scale for each module in its column. Match supplied FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric daylight, warm cream duracrete/geometric slate surfaces and restrained functional accents. Large clear readable shapes at 64px. Night gentle neutral-blue edge lift and a few small function-specific lights, keep outlines readable on dark terrain. Each facility centered in own cell with maximum extent 360px. Background pure #ff00ff including outside and holes. No text or outer shadows. Right column stays completely magenta in both rows. Offshore rigs on small functional raised platforms with flotation, omit water entirely. Left Thorilid extractor with bold dark round intake and single elbow pipe on compact two-pontoon platform. Middle Vanadium rig with gray broad wedge borehead, projecting drill foot and two muted green indicators, on a three-pontoon platform.",
+  "images": [
+    "edit-20261207-160155-a41d41-erz-offshore-de.png"
+  ],
+  "columns": [
+    "SED1O",
+    "SEE1O"
+  ]
+}

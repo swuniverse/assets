@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010300-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Imperial early weapon module workshop with pale angular hall and one graphite assembly tray. Middle Rebel early shield module workshop with cream round roof and single bold cyan test ring. Right Imperial early shield module workshop with angular gray armor housing and two smaller blue coils.",
+  "images": [
+    "edit-20261207-170114-f5ccb2-modulfertigung-waffe-und-schil.png"
+  ],
+  "columns": [
+    81810300,
+    81820100,
+    81820300
+  ]
+}

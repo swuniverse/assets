@@ -1,0 +1,12 @@
+{
+  "reference": "11010100-rebel-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, 512px square cells. Day top row, night bottom row: the EXACT same geometry, footprint, position, camera and scale for each column. Match supplied FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric shading, material colors and restrained functional accents. Large clear readable shapes at 64px. Day upper left light, night gentle neutral-blue edge lift and a few warmer function-specific lights, keep outlines readable on dark terrain. Center each sprite at center of own cell, max extent 360px. Background pure #ff00ff including outside and gaps, no text or exterior shadows. Left climate farm with two wide green crop beds in a cream greenhouse. Center climate animal breeding enclosure with rounded ventilated shelters and two broad open clean pens; no animals. Right climate control center with a cream circular control block and two wide slate atmospheric intake stacks.",
+  "images": [
+    "edit-20261207-154916-638db4-rebell-klima.png"
+  ],
+  "columns": [
+    23010100,
+    23020100,
+    23030100
+  ]
+}

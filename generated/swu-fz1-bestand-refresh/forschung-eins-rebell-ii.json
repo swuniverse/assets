@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010100-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Rebel tier-I research center, compact cream science house with one squat dome and cool glass wing. Middle Imperial tier-I research center, pale angular lab with dark blue square viewport. Right Rebel tier-II center, two joined wide cream labs and one main rounded observatory.",
+  "images": [
+    "edit-20261207-170022-a199e0-forschung-eins-rebell-ii.png"
+  ],
+  "columns": [
+    72010100,
+    72010300,
+    73010100
+  ]
+}

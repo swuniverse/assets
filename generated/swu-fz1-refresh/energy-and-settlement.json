@@ -1,0 +1,12 @@
+{
+  "reference": "11010100-rebel-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 exact 3 columns by 2 rows contact sheet with 512px square cells. Each column has one building in daylight top row and the EXACT same geometry, footprint, camera, scale and placement in cool readable night light bottom row. Match supplied FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric shading, material colors and restrained functional accents. Use clear large silhouettes readable at 64px. Day upper left light, night gentle neutral-blue edge lift and a few small functional lights. Center each sprite at center of own cell, max extent 360px. Background pure #ff00ff including outside and gaps, no text or exterior shadows. Left: thermal extractor, low industrial vent cap with two wide heat pipes. Center: thermal power plant, paired squat heat exchanger stacks on a cream service compound. Right: settlement, four rounded dwellings around a compact courtyard, cream duracrete and cloth shade.",
+  "images": [
+    "edit-20261207-154458-715be1-energy-and-settlement.png"
+  ],
+  "columns": [
+    36010100,
+    36020100,
+    13010100
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "reference": "buildings/generated/85010100-rebel-werftkomplex-map-v1.png",
+  "prompt": "Reinterpret this Rebel orbital shipyard complex as a current FZ1 colony game sprite, preserve prominent open industrial docking architecture, not housing. A single continuous wide C-shaped cream duracrete and slate shipyard truss with open wide main berth, two substantial linked service arms, one short dark dock crane and an orange-lit loading door. Clearly open clear hole through to magenta, no ground, no spacecraft. Match steep 65–70 degree roof-dominant top-front orthographic angle and warm cream finish. Exact 1536x1024 sheet, three columns by two rows of 512px. Day sprite centered in top-left cell, EXACT same silhouette and offset during night in bottom-left cell, subdued blue edged moonlight and warm docking lights. Keep other four cells completely uniform pure magenta #ff00ff. No text or shadows outside sprite.",
+  "images": [
+    "edit-20261207-170345-0c2929-rebellen-werftkomplex-korrektu.png"
+  ],
+  "columns": [
+    85010100
+  ]
+}

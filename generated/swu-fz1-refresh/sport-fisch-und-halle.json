@@ -1,0 +1,12 @@
+{
+  "reference": "11010100-rebel-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, equal 512px square cells. Day top row, night bottom row: EXACT same geometry, footprint, position, camera and scale for each module in its column. Match furnished FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric daylight, readable large structural silhouettes and restrained functional accents. Night gentle neutral-blue edge lift and a few small function-specific lights, keep outlines readable on dark terrain. Each facility centered in own cell with maximum extent 360px. Background pure #ff00ff including outside, gaps and open orbital berths. No text, external shadows, fixed ships or landscape. Left sports arena broad rounded rectangular court with warm cream grandstands and bright muted lane marking. Middle fishing grounds two compact water-filled square rearing pens, low cream pier and tiny dock hut, water contained only in pens. Right training hall low cream rounded facade with two broad parallel roof light strips and a single central entrance.",
+  "images": [
+    "edit-20261207-162159-c156d7-sport-fisch-und-halle.png"
+  ],
+  "columns": [
+    25020100,
+    25020300,
+    25030100
+  ]
+}

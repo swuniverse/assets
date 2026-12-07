@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010300-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Nerf breeding compound with matching two sheltered paddocks and angular steel service hall, no animals. Center cryo Nerf breeding facility with two pale alloy cylindrical cold vessels, dark ventilation and restrained cool blue glow. Right Imperial cantina angular pale metal reception hall with charcoal roof and restrained warm entry lights.",
+  "images": [
+    "edit-20261207-164252-d37d92-imperium-zucht-und-cantina.png"
+  ],
+  "columns": [
+    21020300,
+    21120300,
+    22010300
+  ]
+}

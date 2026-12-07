@@ -1,0 +1,12 @@
+{
+  "reference": "11010300-imperial-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, equal 512px square cells. Day top row, night bottom row: EXACT same geometry, footprint, position, camera and scale for each module in its column. Match furnished FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric daylight, readable large structural silhouettes and restrained functional accents. Night gentle neutral-blue edge lift and a few small function-specific lights, keep outlines readable on dark terrain. Each facility centered in own cell with maximum extent 360px. Background pure #ff00ff including outside, gaps and open orbital berths. No text, external shadows, fixed ships or landscape. Left space construction research center with hypermatter lab, short pale open two-arm orbital test frame and compact blue sealed containment sidecar, no solid floor. Middle space construction research center with alloy lab, short squared open orbital test frame with attached amber crucible annex and small slate control bay, no solid floor. Right Hall of Warriors, broad pale angular Imperial assembly hall with two graphite side wings and a small recessed red entrance.",
+  "images": [
+    "edit-20261207-162704-f380af-raumforschung-und-kriegerhalle.png"
+  ],
+  "columns": [
+    75450100,
+    75460100,
+    45010300
+  ]
+}

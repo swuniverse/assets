@@ -1,0 +1,12 @@
+{
+  "reference": "11010300-imperial-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, equal 512px square cells. Day top row, night bottom row: EXACT same geometry, footprint, position, camera and scale for each module in its column. Match furnished FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric daylight, readable large structural silhouettes and restrained functional accents. Night gentle neutral-blue edge lift and a few small function-specific lights, keep outlines readable on dark terrain. Each facility centered in own cell with maximum extent 360px. Background pure #ff00ff including outside, gaps and open orbital berths. No text, external shadows, fixed ships or landscape. Left shield battery, compact angular gray housing with twin prominent blue energy coils and no weapons. Middle stylized Rebel orbital ion battery, cream orbital platform with exaggerated bulky blue ion emitter dish, fictional decorative design. Right Imperial orbital turbolaser battery, gray angular platform with two short stylized sci-fi emitter barrels and faint red markers. All isolated game icons, no background pad except functional platform.",
+  "images": [
+    "edit-20261207-163233-3de9b1-schild-und-orbitalbatterien.png"
+  ],
+  "columns": [
+    100020100,
+    100030100,
+    100030300
+  ]
+}

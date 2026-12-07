@@ -1,0 +1,12 @@
+{
+  "reference": "11010300-imperial-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, equal 512px square cells. Day top row, night bottom row: EXACT same geometry, footprint, position, camera and scale for each module in its column. Match furnished FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric daylight, readable large structural silhouettes and restrained functional accents. Night gentle neutral-blue edge lift and a few small function-specific lights, keep outlines readable on dark terrain. Each facility centered in own cell with maximum extent 360px. Background pure #ff00ff including outside, gaps and open orbital berths. No text, external shadows, fixed ships or landscape. Left antigravity training center, angular pale-steel low hall and large distinct enclosed circular levitation court. Middle martial arts arena, square stepped bleachers and rectangular practice deck with solid clean edges. Right vibro blade hall, elongated pale steel facility with two clearly visible parallel training lanes, faint amber accents; no weapons or people.",
+  "images": [
+    "edit-20261207-162141-332acf-arena-und-training.png"
+  ],
+  "columns": [
+    21910300,
+    24010300,
+    24020300
+  ]
+}

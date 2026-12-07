@@ -1,0 +1,10 @@
+{
+  "reference": "11010300-imperial-wohnkomplex-map-v1.png",
+  "prompt": "A 1536x1024 contact sheet, exact 3 columns by 2 rows, equal 512px square cells. Day top row, night bottom row: EXACT same geometry, footprint, position, camera and scale for each module in its column. Match supplied FZ1 style reference steep orthographic top-front view about 65–70 degrees with visible front facades, soft volumetric daylight and restrained functional accents. Pale gray angular armored steel with graphite recesses and a few small red indicators. Large readable shapes at 64px. Night gentle neutral-blue edge lift and a few small function-specific lights, keep outlines readable on dark terrain. Each facility centered in own cell with maximum extent 360px. Background pure #ff00ff including outside and holes. No text or outer shadows. Left Tibanna gas factory with a pair of tall but broad silver compression tanks, low cream or steel machinery housing and a thick pipe elbow; tiny muted teal gas lights. Middle and right columns remain empty magenta.",
+  "images": [
+    "edit-20261207-160555-06751e-imperial-tibanna-beskar-ladung.png"
+  ],
+  "columns": [
+    37070103
+  ]
+}

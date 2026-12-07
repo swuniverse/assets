@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010300-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Imperial durasteel forge reinforced gray furnace block, two charcoal stacks and a broad warm casting gate. Middle Rebel Aurodium press, pale rounded press hall and golden ingot trays beneath a bulky cream gantry. Right Imperial Aurodium press, angular heavy gray press with wide visible vertical pistons and muted gold loading shelf.",
+  "images": [
+    "edit-20261207-165639-2e9942-schmiede-und-aurodium-pressen.png"
+  ],
+  "columns": [
+    63110300,
+    63170100,
+    63170300
+  ]
+}

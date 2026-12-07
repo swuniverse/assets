@@ -1,0 +1,12 @@
+{
+  "reference": "../swu-fz1-refresh/sprites/13010100-tag.png",
+  "prompt": "Create a 1536x1024 exact 3 columns by 2 rows contact sheet, cells 512px square. Each building day top row, exact same silhouettes, geometry, sizes, camera and placement at night bottom row. Match supplied NEW FZ1 series sprite camera: about 65–70 degree steep orthographic top-front view, roof dominates but short visible front façades, grid-aligned. Same shapes and visual weight, broad hand-painted pre-rendered 3D surfaces, clear light/day and subtle neutral-blue night edges with small functional lamps. Readable at 64px. Center each sprite within cell with max extent 360px. Pure flat magenta #ff00ff outside and in openings. No scenery, shadows beyond sprite or text. Left Rebel Kyber crystal mine with clear cream mining parapet and few large restrained turquoise and pale blue crystals. Middle Imperial Kyber mine in angular gray collar with two smaller cyan crystals and dark hoist. Right Rebel particle accelerator, unmistakable long oval open cream loop with thick vacuum conduit and dark end pods, transparent middle.",
+  "images": [
+    "edit-20261207-165618-995d49-kyber-und-beschleuniger.png"
+  ],
+  "columns": [
+    61210100,
+    61210300,
+    62010100
+  ]
+}
