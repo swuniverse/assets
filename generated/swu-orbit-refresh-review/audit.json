@@ -1,0 +1,263 @@
+{
+  "sourceSession": "01a24ff6-5a13-7671-bfc9-0932db51e854",
+  "selection": "game-data/data/buildings/stu-buildings.yaml: allowedFieldTypes includes orbit",
+  "buildingIds": 30,
+  "motifs": 24,
+  "correctedMotifs": 11,
+  "correctedBuildingIds": 14,
+  "runtimePngsReplaced": 22,
+  "reviewSize": [
+    64,
+    64
+  ],
+  "rows": [
+    {
+      "id": 71910100,
+      "ids": [
+        71910100
+      ],
+      "name": "Orbitales Forschungslabor",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/71910100",
+      "status": "korrigiert",
+      "finding": "Bodeneingang und Fundament entfernt; versiegelter Forschungsrumpf mit abgesetzten Laborpods und Andockschleuse."
+    },
+    {
+      "id": 71910300,
+      "ids": [
+        71910300
+      ],
+      "name": "Orbitales Forschungslabor",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/71910300",
+      "status": "korrigiert",
+      "finding": "Bodeneingang entfernt; angularer orbitaler Beobachtungsrumpf, Sensorpods, Andockschleuse und Radiatoren."
+    },
+    {
+      "id": 21910100,
+      "ids": [
+        21910100
+      ],
+      "name": "Orbital-Fallstation",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/21910100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 21910300,
+      "ids": [
+        21910300
+      ],
+      "name": "Anti-Grav Trainingszentrum",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/21910300",
+      "status": "korrigiert",
+      "finding": "Bodengebundener Trainingshof durch offenen orbitalen Ring mit geschlossenen Trainingsmodulen ersetzt."
+    },
+    {
+      "id": 11910100,
+      "ids": [
+        11910100
+      ],
+      "name": "Orbital-Habitat",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/11910100",
+      "status": "korrigiert",
+      "finding": "Rampe und ebenerdiger Eingang entfernt; geschlossener Habitatkern, Andockschleuse und abgesetzte Wohnmodule."
+    },
+    {
+      "id": 11910300,
+      "ids": [
+        11910300
+      ],
+      "name": "Orbital-Habitat",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/11910300",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 31910100,
+      "ids": [
+        31910100
+      ],
+      "name": "Orbital-Solarkollektor",
+      "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/31910100",
+      "status": "korrigiert",
+      "finding": "Koloniehuette und Fundament durch Satellitenrumpf, breite Solarfluegel und Radiatoren ersetzt."
+    },
+    {
+      "id": 31910300,
+      "ids": [
+        31910300
+      ],
+      "name": "Orbital-Solarkollektor",
+      "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/31910300",
+      "status": "korrigiert",
+      "finding": "Bodeneingang und Sockel entfernt; Satellitenkern mit sechs Paneelen an offenen Streben."
+    },
+    {
+      "id": 85010100,
+      "ids": [
+        85010100
+      ],
+      "name": "Werftkomplex",
+      "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85010100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85010300,
+      "ids": [
+        85010300
+      ],
+      "name": "Werftkomplex",
+      "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85010300",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85110100,
+      "ids": [
+        85110100
+      ],
+      "name": "Jägerwerft",
+      "sprite": "assets/buildings/generated/85110100-rebel-jaegerwerft-map-v1",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche.",
+      "note": "Aeltere passende Jaegewerft; bestehender Resolver verwendet dieselbe Tagesgrafik nachts."
+    },
+    {
+      "id": 85110300,
+      "ids": [
+        85110300
+      ],
+      "name": "Jägerwerft",
+      "sprite": "assets/buildings/generated/85110300-imperial-jaegerwerft-map-v1",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche.",
+      "note": "Aeltere passende Jaegewerft; bestehender Resolver verwendet dieselbe Tagesgrafik nachts."
+    },
+    {
+      "id": 85120100,
+      "ids": [
+        85120100
+      ],
+      "name": "Fregattenwerft",
+      "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85120100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85120300,
+      "ids": [
+        85120300
+      ],
+      "name": "Fregattenwerft",
+      "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85120300",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85130100,
+      "ids": [
+        85130100
+      ],
+      "name": "Korvetten-Werft",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/85130100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85130300,
+      "ids": [
+        85130300
+      ],
+      "name": "Korvetten-Werft",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/85130300",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85140100,
+      "ids": [
+        85140100,
+        85140300
+      ],
+      "name": "MC-Kreuzer-Werft",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/85140100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85150100,
+      "ids": [
+        85150100,
+        85150300
+      ],
+      "name": "Kreuzer-Werft",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/85150100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 85190100,
+      "ids": [
+        85190100,
+        85190300
+      ],
+      "name": "Reparaturstation",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/85190100",
+      "status": "korrigiert",
+      "finding": "Geschlossene Landeflaeche entfernt; offener Reparaturdock zwischen Servicearmen und Kraenen."
+    },
+    {
+      "id": 100030100,
+      "ids": [
+        100030100
+      ],
+      "name": "Orbitale Ionenkanonen-Batterie",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/100030100",
+      "status": "korrigiert",
+      "finding": "Bodenplatte entfernt; freischwebender Emitter mit Energiepods und horizontalen Radiatoren. Zweiter Entwurf verbessert die Erkennbarkeit bei 64px."
+    },
+    {
+      "id": 100030300,
+      "ids": [
+        100030300
+      ],
+      "name": "Orbitale Turbolaser-Batterie",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/100030300",
+      "status": "korrigiert",
+      "finding": "Bodenbunker durch kompakte Turmstation mit abgesetzten Energiepods und Vakuumzwischenraeumen ersetzt."
+    },
+    {
+      "id": 100040100,
+      "ids": [
+        100040100,
+        100040300
+      ],
+      "name": "Orbitales Torpedogeschütz",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/100040100",
+      "status": "korrigiert",
+      "finding": "Bodenplatte entfernt; geschlossener Satellitenrumpf mit abgesetzten Torpedopods."
+    },
+    {
+      "id": 100050100,
+      "ids": [
+        100050100,
+        100050300
+      ],
+      "name": "Punkt-Abwehrsystem",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/100050100",
+      "status": "passend",
+      "finding": "Raumstationsrumpf oder offene orbitale Dock-/Strebenstruktur ohne Bodenflaeche."
+    },
+    {
+      "id": 100060100,
+      "ids": [
+        100060100,
+        100060300
+      ],
+      "name": "Hyperraum-Teleskop",
+      "sprite": "assets/generated/swu-fz1-refresh/sprites/100060100",
+      "status": "korrigiert",
+      "finding": "Standfuesse und Bodenpodest entfernt; Teleskopsatellit mit Instrumentenrumpf und Radiatorfluegeln."
+    }
+  ]
+}

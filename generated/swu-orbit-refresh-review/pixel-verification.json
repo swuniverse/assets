@@ -1,0 +1,207 @@
+{
+  "criteria": "Transparent outer border; no opaque RGB key pixels (R/B > 180, G < 80); training ring and repair berth center transparent in both states",
+  "sprites": [
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100030100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100030100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100030300-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100030300-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100040100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100040100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100060100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/100060100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/11910100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/11910100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/21910300-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/21910300-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/31910100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/31910100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/31910300-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/31910300-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/71910100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/71910100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/71910300-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/71910300-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/85190100-nacht.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    },
+    {
+      "path": "assets/generated/swu-orbit-refresh-review/sprites/85190100-tag.png",
+      "size": [
+        256,
+        256
+      ],
+      "borderAlphaSum": 0,
+      "opaqueMagentaKeyPixels": 0
+    }
+  ],
+  "openCenters": [
+    "21910300",
+    "85190100"
+  ]
+}

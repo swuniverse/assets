@@ -1,0 +1,26 @@
+{
+  "tests": {
+    "command": "npx vitest run --config apps/frontend/vite.config.mts apps/frontend/src/lib/building-art.spec.ts apps/frontend/src/pages/colonies/components/FieldCell.spec.tsx",
+    "files": 2,
+    "passed": 4
+  },
+  "inventories": [
+    {
+      "collection": "swu-fz1-refresh",
+      "expected": 354,
+      "present": 354,
+      "invalid": 0
+    },
+    {
+      "collection": "swu-fz1-bestand-refresh",
+      "expected": 164,
+      "present": 164,
+      "invalid": 0
+    }
+  ],
+  "httpRequests": 48,
+  "buildingTimeStates": 60,
+  "source": "http-verification.json",
+  "pixelChecks": "pixel-verification.json",
+  "geometryChecks": "export-verification.json"
+}

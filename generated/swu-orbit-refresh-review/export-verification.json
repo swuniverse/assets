@@ -1,0 +1,409 @@
+[
+  {
+    "key": "31910100",
+    "sourceBounds": [
+      [
+        666,
+        378,
+        57,
+        324
+      ],
+      [
+        666,
+        380,
+        57,
+        323
+      ]
+    ],
+    "nightTranslation": [
+      12,
+      -1
+    ],
+    "targetExtent": 226,
+    "dayNightSilhouetteIoU": 0.9864,
+    "outputBounds": [
+      [
+        226,
+        129,
+        15,
+        63
+      ],
+      [
+        226,
+        126,
+        15,
+        63
+      ]
+    ]
+  },
+  {
+    "key": "31910300",
+    "sourceBounds": [
+      [
+        721,
+        542,
+        24,
+        238
+      ],
+      [
+        721,
+        541,
+        24,
+        239
+      ]
+    ],
+    "nightTranslation": [
+      2,
+      0
+    ],
+    "targetExtent": 236,
+    "dayNightSilhouetteIoU": 0.9829,
+    "outputBounds": [
+      [
+        236,
+        177,
+        10,
+        39
+      ],
+      [
+        236,
+        177,
+        10,
+        39
+      ]
+    ]
+  },
+  {
+    "key": "71910100",
+    "sourceBounds": [
+      [
+        636,
+        537,
+        55,
+        191
+      ],
+      [
+        637,
+        536,
+        55,
+        192
+      ]
+    ],
+    "nightTranslation": [
+      0,
+      18
+    ],
+    "targetExtent": 208,
+    "dayNightSilhouetteIoU": 0.9834,
+    "outputBounds": [
+      [
+        208,
+        175,
+        24,
+        40
+      ],
+      [
+        208,
+        175,
+        24,
+        40
+      ]
+    ]
+  },
+  {
+    "key": "71910300",
+    "sourceBounds": [
+      [
+        502,
+        563,
+        153,
+        229
+      ],
+      [
+        499,
+        562,
+        154,
+        230
+      ]
+    ],
+    "nightTranslation": [
+      36,
+      0
+    ],
+    "targetExtent": 208,
+    "dayNightSilhouetteIoU": 0.975,
+    "outputBounds": [
+      [
+        185,
+        208,
+        35,
+        24
+      ],
+      [
+        184,
+        208,
+        35,
+        24
+      ]
+    ]
+  },
+  {
+    "key": "11910100",
+    "sourceBounds": [
+      [
+        686,
+        632,
+        46,
+        144
+      ],
+      [
+        679,
+        625,
+        50,
+        148
+      ]
+    ],
+    "nightTranslation": [
+      50,
+      -6
+    ],
+    "targetExtent": 233,
+    "dayNightSilhouetteIoU": 0.9515,
+    "outputBounds": [
+      [
+        233,
+        215,
+        11,
+        20
+      ],
+      [
+        230,
+        212,
+        13,
+        22
+      ]
+    ]
+  },
+  {
+    "key": "21910300",
+    "sourceBounds": [
+      [
+        658,
+        659,
+        63,
+        151
+      ],
+      [
+        657,
+        660,
+        64,
+        151
+      ]
+    ],
+    "nightTranslation": [
+      10,
+      0
+    ],
+    "targetExtent": 222,
+    "dayNightSilhouetteIoU": 0.9744,
+    "outputBounds": [
+      [
+        221,
+        222,
+        17,
+        17
+      ],
+      [
+        221,
+        222,
+        17,
+        17
+      ]
+    ]
+  },
+  {
+    "key": "85190100",
+    "sourceBounds": [
+      [
+        667,
+        567,
+        55,
+        213
+      ],
+      [
+        667,
+        567,
+        55,
+        213
+      ]
+    ],
+    "nightTranslation": [
+      13,
+      0
+    ],
+    "targetExtent": 195,
+    "dayNightSilhouetteIoU": 0.9661,
+    "outputBounds": [
+      [
+        195,
+        166,
+        30,
+        45
+      ],
+      [
+        195,
+        166,
+        30,
+        45
+      ]
+    ]
+  },
+  {
+    "key": "100030100",
+    "sourceBounds": [
+      [
+        683,
+        421,
+        42,
+        275
+      ],
+      [
+        684,
+        421,
+        41,
+        275
+      ]
+    ],
+    "nightTranslation": [
+      2,
+      0
+    ],
+    "targetExtent": 204,
+    "dayNightSilhouetteIoU": 0.978,
+    "outputBounds": [
+      [
+        204,
+        126,
+        26,
+        65
+      ],
+      [
+        204,
+        126,
+        26,
+        65
+      ]
+    ]
+  },
+  {
+    "key": "100030300",
+    "sourceBounds": [
+      [
+        653,
+        505,
+        65,
+        255
+      ],
+      [
+        654,
+        506,
+        64,
+        255
+      ]
+    ],
+    "nightTranslation": [
+      32,
+      0
+    ],
+    "targetExtent": 204,
+    "dayNightSilhouetteIoU": 0.9847,
+    "outputBounds": [
+      [
+        204,
+        158,
+        26,
+        49
+      ],
+      [
+        204,
+        158,
+        26,
+        49
+      ]
+    ]
+  },
+  {
+    "key": "100040100",
+    "sourceBounds": [
+      [
+        654,
+        340,
+        57,
+        298
+      ],
+      [
+        654,
+        340,
+        57,
+        298
+      ]
+    ],
+    "nightTranslation": [
+      1,
+      -1
+    ],
+    "targetExtent": 186,
+    "dayNightSilhouetteIoU": 0.9794,
+    "outputBounds": [
+      [
+        186,
+        97,
+        35,
+        79
+      ],
+      [
+        186,
+        97,
+        35,
+        79
+      ]
+    ]
+  },
+  {
+    "key": "100060100",
+    "sourceBounds": [
+      [
+        618,
+        558,
+        42,
+        254
+      ],
+      [
+        618,
+        558,
+        42,
+        254
+      ]
+    ],
+    "nightTranslation": [
+      33,
+      0
+    ],
+    "targetExtent": 196,
+    "dayNightSilhouetteIoU": 0.9934,
+    "outputBounds": [
+      [
+        196,
+        177,
+        30,
+        39
+      ],
+      [
+        196,
+        177,
+        30,
+        39
+      ]
+    ]
+  }
+]

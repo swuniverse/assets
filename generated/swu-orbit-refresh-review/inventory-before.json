@@ -1,0 +1,200 @@
+[
+  {
+    "id": 71910100,
+    "ids": [
+      71910100
+    ],
+    "name": "Orbitales Forschungslabor",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/71910100"
+  },
+  {
+    "id": 71910300,
+    "ids": [
+      71910300
+    ],
+    "name": "Orbitales Forschungslabor",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/71910300"
+  },
+  {
+    "id": 21910100,
+    "ids": [
+      21910100
+    ],
+    "name": "Orbital-Fallstation",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/21910100"
+  },
+  {
+    "id": 21910300,
+    "ids": [
+      21910300
+    ],
+    "name": "Anti-Grav Trainingszentrum",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/21910300"
+  },
+  {
+    "id": 11910100,
+    "ids": [
+      11910100
+    ],
+    "name": "Orbital-Habitat",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/11910100"
+  },
+  {
+    "id": 11910300,
+    "ids": [
+      11910300
+    ],
+    "name": "Orbital-Habitat",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/11910300"
+  },
+  {
+    "id": 31910100,
+    "ids": [
+      31910100
+    ],
+    "name": "Orbital-Solarkollektor",
+    "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/31910100"
+  },
+  {
+    "id": 31910300,
+    "ids": [
+      31910300
+    ],
+    "name": "Orbital-Solarkollektor",
+    "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/31910300"
+  },
+  {
+    "id": 85010100,
+    "ids": [
+      85010100
+    ],
+    "name": "Werftkomplex",
+    "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85010100"
+  },
+  {
+    "id": 85010300,
+    "ids": [
+      85010300
+    ],
+    "name": "Werftkomplex",
+    "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85010300"
+  },
+  {
+    "id": 85110100,
+    "ids": [
+      85110100
+    ],
+    "name": "Jägerwerft",
+    "sprite": "assets/buildings/generated/85110100-rebel-jaegerwerft-map-v1"
+  },
+  {
+    "id": 85110300,
+    "ids": [
+      85110300
+    ],
+    "name": "Jägerwerft",
+    "sprite": "assets/buildings/generated/85110300-imperial-jaegerwerft-map-v1"
+  },
+  {
+    "id": 85120100,
+    "ids": [
+      85120100
+    ],
+    "name": "Fregattenwerft",
+    "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85120100"
+  },
+  {
+    "id": 85120300,
+    "ids": [
+      85120300
+    ],
+    "name": "Fregattenwerft",
+    "sprite": "assets/generated/swu-fz1-bestand-refresh/sprites/85120300"
+  },
+  {
+    "id": 85130100,
+    "ids": [
+      85130100
+    ],
+    "name": "Korvetten-Werft",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/85130100"
+  },
+  {
+    "id": 85130300,
+    "ids": [
+      85130300
+    ],
+    "name": "Korvetten-Werft",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/85130300"
+  },
+  {
+    "id": 85140100,
+    "ids": [
+      85140100,
+      85140300
+    ],
+    "name": "MC-Kreuzer-Werft",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/85140100"
+  },
+  {
+    "id": 85150100,
+    "ids": [
+      85150100,
+      85150300
+    ],
+    "name": "Kreuzer-Werft",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/85150100"
+  },
+  {
+    "id": 85190100,
+    "ids": [
+      85190100,
+      85190300
+    ],
+    "name": "Reparaturstation",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/85190100"
+  },
+  {
+    "id": 100030100,
+    "ids": [
+      100030100
+    ],
+    "name": "Orbitale Ionenkanonen-Batterie",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/100030100"
+  },
+  {
+    "id": 100030300,
+    "ids": [
+      100030300
+    ],
+    "name": "Orbitale Turbolaser-Batterie",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/100030300"
+  },
+  {
+    "id": 100040100,
+    "ids": [
+      100040100,
+      100040300
+    ],
+    "name": "Orbitales Torpedogeschütz",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/100040100"
+  },
+  {
+    "id": 100050100,
+    "ids": [
+      100050100,
+      100050300
+    ],
+    "name": "Punkt-Abwehrsystem",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/100050100"
+  },
+  {
+    "id": 100060100,
+    "ids": [
+      100060100,
+      100060300
+    ],
+    "name": "Hyperraum-Teleskop",
+    "sprite": "assets/generated/swu-fz1-refresh/sprites/100060100"
+  }
+]

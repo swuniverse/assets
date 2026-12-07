@@ -1,0 +1,446 @@
+[
+  {
+    "ids": [
+      71910100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/71910100-tag.png",
+    "httpStatus": 200,
+    "sha256": "72ddc4ee3c86b2b4e3bfb99a71ddb86378c3cba5ef97663cc7757e6cb73fcd3e"
+  },
+  {
+    "ids": [
+      71910100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/71910100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "c742e966a7eabfce20026fb2d13fb74a2b3057ea1a23aae61c8f6ca34afaf30c"
+  },
+  {
+    "ids": [
+      71910300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/71910300-tag.png",
+    "httpStatus": 200,
+    "sha256": "b8e0faa19e581b169ee247d7b3acdd787f4e21fa9884e9180935a3e60477fe73"
+  },
+  {
+    "ids": [
+      71910300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/71910300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "6a0fd90de2ad85a50d999c48b34df6e418f627ebd17b563f7c7c39d0474e3eac"
+  },
+  {
+    "ids": [
+      21910100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/21910100-tag.png",
+    "httpStatus": 200,
+    "sha256": "09786f4fd082e9e293b973732f50f710c7b33b37aaf2ad577639ee41d9bdde74"
+  },
+  {
+    "ids": [
+      21910100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/21910100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "97dea5f87b9fbf14a9e0cdc9ee9e6fb25cfa982ad0fe3625ca9e59c007dffefc"
+  },
+  {
+    "ids": [
+      21910300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/21910300-tag.png",
+    "httpStatus": 200,
+    "sha256": "3b240334e4f13ec45b6c9dbad895c6f4f3a3b96f16f8266a6256b549c5a9feaf"
+  },
+  {
+    "ids": [
+      21910300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/21910300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "8196aad3ed5f3c9dd5b972e10fbd70c174f00da5640934120803d6095fc21237"
+  },
+  {
+    "ids": [
+      11910100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/11910100-tag.png",
+    "httpStatus": 200,
+    "sha256": "80821bf1e6654654664482878b809d9ebdf7fdd32618a39c278f8197e9ec14e5"
+  },
+  {
+    "ids": [
+      11910100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/11910100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "2756e580a22cb33b6ee1fd1ff25468f5f0bad079c21ade7f7d2df7074a355a88"
+  },
+  {
+    "ids": [
+      11910300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/11910300-tag.png",
+    "httpStatus": 200,
+    "sha256": "00592acd5e3c388adf0fe81b954aacae599e74e938f6853f2efdf0eb172cd2a7"
+  },
+  {
+    "ids": [
+      11910300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/11910300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "fe2e28e1b6450eab778f048ae1e42ce53ca94cca2bc0472bd550b0165cf35166"
+  },
+  {
+    "ids": [
+      31910100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/31910100-tag.png",
+    "httpStatus": 200,
+    "sha256": "edf76897e0dd2fb66172da250f8129c8f9528ba29911b19c4882b6dd5dbc691b"
+  },
+  {
+    "ids": [
+      31910100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/31910100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "843e1107b5408254f41d06e0e39b05d33e99bf70f3e8ac0def8948989db69f61"
+  },
+  {
+    "ids": [
+      31910300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/31910300-tag.png",
+    "httpStatus": 200,
+    "sha256": "d066eecfa7c117a29b87d7b3f8f23def76edf91ad98c6b995220082d7c1be2cf"
+  },
+  {
+    "ids": [
+      31910300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/31910300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "156aa1487f0ddbb19b3026d9f7ff30a9999eb197705dcb23ad70949ee778f9bb"
+  },
+  {
+    "ids": [
+      85010100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85010100-tag.png",
+    "httpStatus": 200,
+    "sha256": "61240decce5c48ef19fb77dad6cb0d6adcd544689898abe0be409a08c4d5d2ea"
+  },
+  {
+    "ids": [
+      85010100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85010100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "dcb186f09946031a618e1862ed955685dc954619b8ba679a77c72021e99d6101"
+  },
+  {
+    "ids": [
+      85010300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85010300-tag.png",
+    "httpStatus": 200,
+    "sha256": "8aa1493fe3e9fd8ed0b7d355c3b54fb2b8241b99e42d52798e499d56c6ae85c1"
+  },
+  {
+    "ids": [
+      85010300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85010300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "bf8d098033a10fd081f153f20bd8b484ba903ee101caf8c2d26fcf3b45ee51e4"
+  },
+  {
+    "ids": [
+      85110100
+    ],
+    "state": "tag",
+    "path": "assets/buildings/generated/85110100-rebel-jaegerwerft-map-v1.png",
+    "httpStatus": 200,
+    "sha256": "791bad4552f577c05fe95fd4c2b2efb2ef79842e7ab8f9a6318a30f95e9d7dc1"
+  },
+  {
+    "ids": [
+      85110100
+    ],
+    "state": "nacht",
+    "path": "assets/buildings/generated/85110100-rebel-jaegerwerft-map-v1.png",
+    "httpStatus": 200,
+    "sha256": "791bad4552f577c05fe95fd4c2b2efb2ef79842e7ab8f9a6318a30f95e9d7dc1"
+  },
+  {
+    "ids": [
+      85110300
+    ],
+    "state": "tag",
+    "path": "assets/buildings/generated/85110300-imperial-jaegerwerft-map-v1.png",
+    "httpStatus": 200,
+    "sha256": "9fe9bb462f0b5c54dafc3f7333c336a74d00daeccba5d61c247462cc0ba801d1"
+  },
+  {
+    "ids": [
+      85110300
+    ],
+    "state": "nacht",
+    "path": "assets/buildings/generated/85110300-imperial-jaegerwerft-map-v1.png",
+    "httpStatus": 200,
+    "sha256": "9fe9bb462f0b5c54dafc3f7333c336a74d00daeccba5d61c247462cc0ba801d1"
+  },
+  {
+    "ids": [
+      85120100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85120100-tag.png",
+    "httpStatus": 200,
+    "sha256": "17e7c4a86146feb07b116cf842f6134183a75462a0d27cc0999e6790e22c6099"
+  },
+  {
+    "ids": [
+      85120100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85120100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "1983a177f025710103ed468ffef2187e4d4e9c8d441b5020275bb97f0f198a07"
+  },
+  {
+    "ids": [
+      85120300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85120300-tag.png",
+    "httpStatus": 200,
+    "sha256": "000e51a8154e2ca9f85b863db196a2a44b64f0a64a32c87a4762e52a8bf2c756"
+  },
+  {
+    "ids": [
+      85120300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/85120300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "ce014131350735fdf6f1d29e3719b42ac2bd48fe7bb0087a9c1f7b19b4c05fa1"
+  },
+  {
+    "ids": [
+      85130100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85130100-tag.png",
+    "httpStatus": 200,
+    "sha256": "db4bd1d158ff352e8c8b7f4a602674dce27b5958b130827175a2dbfbd6e6328e"
+  },
+  {
+    "ids": [
+      85130100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85130100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "669422b9e3d04809486e29904f97ab078a62bde3b7c322fdc855f852006a09cc"
+  },
+  {
+    "ids": [
+      85130300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85130300-tag.png",
+    "httpStatus": 200,
+    "sha256": "add05cc806f11e6d0527a6944647d1c8cd71a879539c2dcf4d08c2c5e54bbfbb"
+  },
+  {
+    "ids": [
+      85130300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85130300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "4faf2c06b826eaf090c43f47b05ec08846320f66ccbfe01b04bd222b2dcf6cee"
+  },
+  {
+    "ids": [
+      85140100,
+      85140300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85140100-tag.png",
+    "httpStatus": 200,
+    "sha256": "835efdb8092c77133ff755372351237822a06a627ca7da3f37ab4552c39f9938"
+  },
+  {
+    "ids": [
+      85140100,
+      85140300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85140100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "e7658c04437f1548894714a8b673004e0924c3b5493d4a4a174ccfe98ef3c588"
+  },
+  {
+    "ids": [
+      85150100,
+      85150300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85150100-tag.png",
+    "httpStatus": 200,
+    "sha256": "7da5f687c3af2cbc3cd5b848b0332ec04221acb035401e456e4f4cbfa95e70eb"
+  },
+  {
+    "ids": [
+      85150100,
+      85150300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85150100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "f2d96d42551e14a76b9949ad8fe110051bbe6acbafc13e841979c24a7d9f2f3d"
+  },
+  {
+    "ids": [
+      85190100,
+      85190300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85190100-tag.png",
+    "httpStatus": 200,
+    "sha256": "5b4fb786fa28b36caa9dbd22cbf315d7823726512505fa4328048bc2e21eb36f"
+  },
+  {
+    "ids": [
+      85190100,
+      85190300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/85190100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "d18bd4dff59f00d407566f5c6a9d4a602e7d5c15ead18cce852b81a11d6cae2c"
+  },
+  {
+    "ids": [
+      100030100
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100030100-tag.png",
+    "httpStatus": 200,
+    "sha256": "076fd03487a9e44a3606c82c1be07bdb11c6e957598a5ba5336bebeb33ff192d"
+  },
+  {
+    "ids": [
+      100030100
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100030100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "48a19a3aa4a3df5b85f1cdd6151da7672fba0ffc9df86a05cca216002f8f2a18"
+  },
+  {
+    "ids": [
+      100030300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100030300-tag.png",
+    "httpStatus": 200,
+    "sha256": "025341c09caf2d1ba170ac2b1bddb1bec90c0fa501d6dca2f00c4ca42567f13a"
+  },
+  {
+    "ids": [
+      100030300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100030300-nacht.png",
+    "httpStatus": 200,
+    "sha256": "82672907fa587fbabfff8f4e22247ec28c11b8a88087993c0c2ed1cd2cd4185f"
+  },
+  {
+    "ids": [
+      100040100,
+      100040300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100040100-tag.png",
+    "httpStatus": 200,
+    "sha256": "b8e1a679d95d28aa5f9112316d1bdda5651d18188dc884e02efe97d227a228f3"
+  },
+  {
+    "ids": [
+      100040100,
+      100040300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100040100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "dce6cfa1f462354f70fad69b0e99bac4b9b0fe2c96ba178be9d5b32c98e661c5"
+  },
+  {
+    "ids": [
+      100050100,
+      100050300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100050100-tag.png",
+    "httpStatus": 200,
+    "sha256": "30c51cba61c919c32405966303522516f94bdf49b7c9f5d2b5eef533df84d88c"
+  },
+  {
+    "ids": [
+      100050100,
+      100050300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100050100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "a704960891c1d78161dd56ae758fc1ea04eed119b9ad408932dac0ede68907dd"
+  },
+  {
+    "ids": [
+      100060100,
+      100060300
+    ],
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100060100-tag.png",
+    "httpStatus": 200,
+    "sha256": "8f78044dc900823824f778b698ac56c81d5bf5ad2f31276ca2048e3a06f7eb3b"
+  },
+  {
+    "ids": [
+      100060100,
+      100060300
+    ],
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/100060100-nacht.png",
+    "httpStatus": 200,
+    "sha256": "9b606de5e77cae0217c6c9b60aa8a8a0b82ed47c366c84fbc9a24c848d078dc9"
+  }
+]

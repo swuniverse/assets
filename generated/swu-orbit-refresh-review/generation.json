@@ -1,0 +1,547 @@
+[
+  {
+    "key": "31910100",
+    "prompt": "Use case: stylized-concept. Asset type: transparent 64px strategy-game orbital facility sprite, day/night pair. Input image is the existing Rebel orbital solar collector EDIT TARGET. Redesign it so it clearly floats in vacuum, while preserving the existing warm cream metal, muted orange and dark blue photovoltaic palette, painterly pre-rendered 3D FZ1 game style and steep orthographic top-front camera about 70 degrees. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, day on LEFT and night on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152, y=512; each entire silhouette fits within 600x650 pixels with generous blank margins. Same geometry, scale, silhouette and position in both versions. SUBJECT: a compact horizontal sealed spacecraft-like power bus, two wide solar wings carried on long thin side booms, articulated couplers, exposed rear thermal radiator fins and a small underside antenna for beaming collected energy to the planet. Large broad blue-black rectangular panels with restrained golden frames dominate the silhouette. The central module is a sealed orbital hull, NOT a round colony hut. Its lower edge tapers like a satellite bus. Clear open gaps between wings and hull. NO doors at ground level, no stairs, no front porch, no ramp, no foundation, no concrete rim, no pavement, no rocks, no landing legs, no support feet, no ground plane. Keep a compact functional orbital object, not a flying building with solar wings attached. DAY broad cream lit surfaces from upper left. NIGHT the exact same object under subtle neutral-blue ambient lift with tiny warm status lamps; panels remain readable. Background outside and in ALL gaps uniformly pure MAGENTA #FF00FF for chroma-key export. No stars, planet, scenery, shadow on backdrop, text, grid, captions or checkerboard.",
+    "reference": "before/31910100-tag.png",
+    "model": "gpt-image-2",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-174406-c17a8f-rebel-orbital-solarkollektor.png",
+        "filename": "edit-20261207-174406-c17a8f-rebel-orbital-solarkollektor.png",
+        "size_bytes": 1057273,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6133,
+      "input_tokens": 645,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 389
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1686,
+    "route": "direct",
+    "source": "edit-20261207-174406-c17a8f-rebel-orbital-solarkollektor.png"
+  },
+  {
+    "key": "31910300",
+    "reference": "before/31910300-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Imperial orbital solar collector. Replace the ground-like central hexagonal building with a low sealed angular pale-gray satellite power bus, graphite upper plates and sparse red status lamps. SIX blue-black hexagonal photovoltaic panels radiate on thin exposed spokes with large vacuum gaps, symmetrical floating satellite shape. Give the bus angular underside taper, thermal radiator fins and a small energy-transmission antenna. Large solar-panel area dominates. No tower on a plinth, no doorway, no landing skids.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-174535-cbcb0f-imperial-orbital-solarkollekto.png",
+        "filename": "edit-20261207-174535-cbcb0f-imperial-orbital-solarkollekto.png",
+        "size_bytes": 1311817,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6150,
+      "input_tokens": 662,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 406
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-174535-cbcb0f-imperial-orbital-solarkollekto.png"
+  },
+  {
+    "key": "71910100",
+    "reference": "before/71910100-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Rebel orbital research laboratory. Keep the central broad cream research dome and rounded dark-blue observation windows, but replace the lower ground-wall entrance and base rim with a sealed tapered orbital hull. TWO separate rounded sensor laboratories connect via long narrow tubular pressurized spokes, leaving clear vacuum openings around the core. Add small blue-black solar wings and rear radiator plates, a side docking collar and compact upper sensor antenna. A research satellite station, not a ground observatory.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-174733-da6fd1-rebel-orbitallabor.png",
+        "filename": "edit-20261207-174733-da6fd1-rebel-orbitallabor.png",
+        "size_bytes": 1192420,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6145,
+      "input_tokens": 657,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 401
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-174733-da6fd1-rebel-orbitallabor.png",
+    "nightSource": "edit-20261207-175805-699448-rebel-orbitallabor-nacht-korre.png",
+    "nightCorrection": {
+      "reference": "rebel-labor-day-reference.png",
+      "model": "gpt-image-2",
+      "prompt": "Change ONLY the lighting of the supplied orbital research laboratory to its NIGHT version. Keep the exact same silhouette, geometry, size, camera, every part and window, every solar panel, all antennas, and every pixel position. Do not move or resize the object or any pod or wing. Preserve the original 768x1024 canvas and the uniform pure MAGENTA #FF00FF background exactly, including the gaps. Apply soft muted neutral-blue nighttime ambient illumination to the cream hull and subtle small warm operational lights in a few existing windows. Maintain a legible outline and visible solar panels. No new objects, no new windows, no text, no glow on the background. This is an exact day-to-night relighting edit for a strategy game, not a redesign.",
+      "requested": {
+        "size": "768x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "768x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175805-699448-rebel-orbitallabor-nacht-korre.png",
+          "filename": "edit-20261207-175805-699448-rebel-orbitallabor-nacht-korre.png",
+          "size_bytes": 565056,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 5742,
+        "input_tokens": 927,
+        "input_tokens_details": {
+          "image_tokens": 768,
+          "text_tokens": 159
+        },
+        "output_tokens": 4815,
+        "output_tokens_details": {
+          "image_tokens": 4815,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.1514,
+      "route": "direct"
+    }
+  },
+  {
+    "key": "71910300",
+    "reference": "before/71910300-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Imperial orbital research laboratory. Pale-gray angular central sealed rectangular observation hull with a broad dark square viewing aperture. Replace the building's ground entrance and trapezoid foundation with a tapered spacecraft underside, a side docking collar, two clearly separated sensor pods connected via thin exposed booms and graphite radiator fins. Sparse red markers. It must read as a compact free-flying angular research station, not a land laboratory with a front door.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-174840-a2dc51-imperial-orbitallabor.png",
+        "filename": "edit-20261207-174840-a2dc51-imperial-orbitallabor.png",
+        "size_bytes": 1110611,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6140,
+      "input_tokens": 652,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 396
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-174840-a2dc51-imperial-orbitallabor.png"
+  },
+  {
+    "key": "11910100",
+    "reference": "before/11910100-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Rebel orbital habitat station. Preserve broad warm cream rounded habitat core, dark-blue panoramic window strip, several round sealed side pods and two solar wings. Remove the front ramp, ground-level door and all footprint-like rim. Add a clearly visible closed ring of three to four rounded habitat pods on thin structural spokes, vacuum gaps between pods and core, a side circular spacecraft docking port, a tapered sealed lower hull and rear radiator fins. Habitable freestanding space station, not a colony dwelling on the ground.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-174943-3e2963-rebel-orbitalhabitat.png",
+        "filename": "edit-20261207-174943-3e2963-rebel-orbitalhabitat.png",
+        "size_bytes": 1278249,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6155,
+      "input_tokens": 667,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 411
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-174943-3e2963-rebel-orbitalhabitat.png"
+  },
+  {
+    "key": "21910300",
+    "reference": "before/21910300-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Imperial orbital anti-gravity training station. Replace the ground square training courtyard completely. A large OPEN circular training ring with a clear magenta hole through its center, four pale-gray angular sealed training pods attached along its outer edge, separated by exposed thin cross-bracing. A compact offset control module and a small spacecraft docking collar attach outside the ring. Graphite inserts and few red status lights. Ring is a space-station pressure structure for zero-gravity training, no floor across the hole, no courtyard, no pavement.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175054-cde72b-imperial-antigrav-orbit.png",
+        "filename": "edit-20261207-175054-cde72b-imperial-antigrav-orbit.png",
+        "size_bytes": 1412771,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6159,
+      "input_tokens": 671,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 415
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1688,
+    "route": "direct",
+    "source": "edit-20261207-175054-cde72b-imperial-antigrav-orbit.png"
+  },
+  {
+    "key": "85190100",
+    "reference": "before/85190100-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Orbital spacecraft repair station. Preserve four recognizable chunky service towers, two crane booms and cream/slate mechanical FZ1 materials. REMOVE the solid rectangular landing-pad floor entirely. Connect the towers by a thin U-shaped exposed gantry frame surrounding one completely OPEN repair berth, pure magenta vacuum seen through the whole center. Floating docking clamps point inward, crane arms reach over vacuum, utility pods and radiators on outside rails. No ground platform, no paved floor, no landing pad, no parked ship. Service workshop in orbit.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175205-b4734d-orbitale-reparaturstation.png",
+        "filename": "edit-20261207-175205-b4734d-orbitale-reparaturstation.png",
+        "size_bytes": 1318496,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6162,
+      "input_tokens": 674,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 418
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1688,
+    "route": "direct",
+    "source": "edit-20261207-175205-b4734d-orbitale-reparaturstation.png"
+  },
+  {
+    "key": "100030100",
+    "reference": "before/100030100-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Rebel ORBITAL ION CANNON STATION with the original iconic BLUE ROUND ION EMITTER DISH as the strongly dominant main form. IMPORTANT 64px readability: emitter dish must span at least HALF of the complete sprite width; total silhouette WIDER THAN TALL, approximately 620px wide by 480px high in each cell. A squat cream sealed saucer hull with a large upward-pointing blue emitter dish, supported in vacuum by four short exposed spokes connecting four small rounded armored power pods. Two SHORT, BROAD blue-black radiator wings extend horizontally left and right, about the same height as the hub. No long rear boom, no long mast, no narrow tall silhouette, no dangling satellite stem. Airlock only as an inset side collar, not a pedestrian door. Remove the square concrete ground platform completely. Preserve the dish's distinctive blue ring and broad cream materials from the source. Compact floating weapons satellite, fictional strategy-game decoration. Make day and night geometrically identical.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175912-3235ac-orbitale-ionenbatterie-breiter.png",
+        "filename": "edit-20261207-175912-3235ac-orbitale-ionenbatterie-breiter.png",
+        "size_bytes": 1154377,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6256,
+      "input_tokens": 768,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 512
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1692,
+    "route": "direct",
+    "source": "edit-20261207-175912-3235ac-orbitale-ionenbatterie-breiter.png",
+    "previousGeneration": {
+      "key": "100030100",
+      "reference": "before/100030100-tag.png",
+      "model": "gpt-image-2",
+      "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Rebel orbital ion-cannon battery. Retain the unmistakable large blue circular sci-fi ion-emitter dish and cream armor. Mount it on a compact sealed tapered satellite hull with four separate cream equipment pods connected by narrow radial booms and two blue-black radiator/solar blades. Clearly visible vacuum gaps around the floating emitter core. Remove the rectangular ground foundation and front ground doorway completely. Tiny blue operating lights. Fictional decorative strategy-game station.",
+      "requested": {
+        "size": "1536x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1536x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175233-8ded65-orbitale-ionenbatterie.png",
+          "filename": "edit-20261207-175233-8ded65-orbitale-ionenbatterie.png",
+          "size_bytes": 1182733,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 6143,
+        "input_tokens": 655,
+        "input_tokens_details": {
+          "image_tokens": 256,
+          "text_tokens": 399
+        },
+        "output_tokens": 5488,
+        "output_tokens_details": {
+          "image_tokens": 5488,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.1687,
+      "route": "direct",
+      "source": "edit-20261207-175233-8ded65-orbitale-ionenbatterie.png"
+    }
+  },
+  {
+    "key": "100030300",
+    "reference": "before/100030300-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Imperial orbital turbolaser battery. Retain twin stylized short sci-fi emitter barrels and pale-gray angular armor with red markers. Put the rotating turret on a compact sealed angular satellite hull, three separated armored power pods attached by thin structural spokes, rear graphite radiator blades and visible vacuum gaps. The core underside is tapered spacecraft armor, never a heavy ground plinth or pavement. No ground entrance, landing legs or skirt resting on a base. Fictional decorative game station.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175342-abca15-orbitale-turbolaserbatterie.png",
+        "filename": "edit-20261207-175342-abca15-orbitale-turbolaserbatterie.png",
+        "size_bytes": 1190405,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6149,
+      "input_tokens": 661,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 405
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-175342-abca15-orbitale-turbolaserbatterie.png"
+  },
+  {
+    "key": "100040100",
+    "reference": "before/100040100-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Orbital torpedo defense station. Retain two large recognizable CLOSED rectangular fictional launch pods, pale-gray armored panels and small red indicators. Separate the pods on short narrow booms to left/right of a compact sealed central spacecraft command hull with a round docking collar, rear graphite radiator wings and exposed cross-bracing. Large vacuum gaps between pods and bus. Remove the ground-like thick perimeter base and entrance. A free-floating satellite battery, not a ground weapons bunker. No missiles in flight, no ships.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175453-a388c0-orbitales-torpedogeschuetz.png",
+        "filename": "edit-20261207-175453-a388c0-orbitales-torpedogeschuetz.png",
+        "size_bytes": 940675,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6155,
+      "input_tokens": 667,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 411
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-175453-a388c0-orbitales-torpedogeschuetz.png"
+  },
+  {
+    "key": "100060100",
+    "reference": "before/100060100-tag.png",
+    "model": "gpt-image-2",
+    "prompt": "Use case: stylized-concept. Asset type: 64px strategy-game ORBITAL facility sprite, matching the supplied existing FZ1 pre-rendered painterly 3D game sprite. EDIT the supplied facility into a convincingly freestanding space station. Preserve its palette, broad matte surfaces, restrained detail density, characteristic function and steep orthographic top-front camera around 70 degrees, with short visible hull sides. Produce a 1536x1024 sheet with exactly TWO versions of ONE facility, DAY on LEFT, NIGHT on RIGHT, equal 768x1024 cells. Center both versions at x=384/1152,y=512, entire object within 600x650 pixels, generous empty margins. Same geometry, camera, silhouette, scale and position in both versions. Day softly lit from upper left, night same object with subtle neutral-blue ambient illumination and few small practical lights, readable dark panels. All modules are sealed orbital spacecraft hulls connected by exposed narrow structural booms. Airlocks are inset docking ports integrated into hull sides, never ground-level pedestrian entrances. Clear vacuum gaps show through to background. NO foundation, paving, concrete pad, dirt, ground rim, rocks, stairs, ramps, exterior ground doors, platform resting on ground, support legs, feet or cast shadow on any ground. No stars, planet, fixed ships, scenery, text, captions, grid or checkerboard. Background outside and in ALL openings uniformly pure MAGENTA #FF00FF for chroma key. SUBJECT: Orbital hyperspace telescope satellite. Retain the recognizable large off-white parabolic observation dish and dark sensor arm. Remove the short tripod-like support feet and round ground pedestal. Mount the dish directly to a low sealed cylindrical spacecraft instrument bus, two broad graphite radiator wings on long thin booms and a short rear cylindrical instrument barrel with thermal insulation. Floating telescope satellite, no support feet or landing legs at all. Vacuum gaps between radiator wings and instrument bus.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-orbit-refresh-review/edit-20261207-175600-0a2fe2-hyperraum-teleskop-orbit.png",
+        "filename": "edit-20261207-175600-0a2fe2-hyperraum-teleskop-orbit.png",
+        "size_bytes": 1147620,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6146,
+      "input_tokens": 658,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 402
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1687,
+    "route": "direct",
+    "source": "edit-20261207-175600-0a2fe2-hyperraum-teleskop-orbit.png"
+  }
+]
