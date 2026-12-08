@@ -1,7 +1,7 @@
 [
   {
     "model": "gpt-image-2",
-    "prompt": "Original game sprites, 1536x1024 contact sheet of 6 isolated buildings in fixed equal 512px cells (3 columns, 2 rows), center each with wide empty margins. Flat pure magenta background including gaps. Match supplied game's steep orthographic 65\u201370 degrees, painted matte grey Imperial steel, restrained red accents, no scenery or text. All daytime. Top left: spaceport, huge tandem square dark landing pads with clear white pad outlines beside a small long terminal. Top middle: life support, one huge spherical dome with a short utility annex. Top right: compact command outpost, one asymmetrical fortified block and broad radar dish. Bottom left: weapon module factory, wide horizontal shed with open front and large parallel assembly bays. Bottom middle: shield module factory, octagonal low building dominated by a circular blue coil testing chamber, no side halls. Bottom right: research center, elongated narrow laboratory with a single massive rectangular optical instrument at one end. Every footprint distinct.",
+    "prompt": "Original game sprites, 1536x1024 contact sheet of 6 isolated buildings in fixed equal 512px cells (3 columns, 2 rows), center each with wide empty margins. Flat pure magenta background including gaps. Match supplied game's steep orthographic 65–70 degrees, painted matte grey Imperial steel, restrained red accents, no scenery or text. All daytime. Top left: spaceport, huge tandem square dark landing pads with clear white pad outlines beside a small long terminal. Top middle: life support, one huge spherical dome with a short utility annex. Top right: compact command outpost, one asymmetrical fortified block and broad radar dish. Bottom left: weapon module factory, wide horizontal shed with open front and large parallel assembly bays. Bottom middle: shield module factory, octagonal low building dominated by a circular blue coil testing chamber, no side halls. Bottom right: research center, elongated narrow laboratory with a single massive rectangular optical instrument at one end. Every footprint distinct.",
     "requested": {
       "size": "1536x1024",
       "quality": "high",
@@ -46,7 +46,8 @@
       "82810300-default",
       "82820300-default",
       "73010300-default"
-    ]
+    ],
+    "archived": true
   },
   {
     "model": "gpt-image-2",
@@ -91,11 +92,12 @@
     "cells": [
       "72010100-default",
       "72010100-deepwater"
-    ]
+    ],
+    "archived": true
   },
   {
     "model": "gpt-image-2",
-    "prompt": "Six different original imperial sci-fi seabed buildings for a game, 1536x1024 exactly 3 columns by 2 rows, 512px square cells. Each isolated on pure flat magenta, generous gutters. Match reference painted matte grey, steep 65\u201370\u00b0 orthographic view, sparse red accents. Sealed pressure housings, short seabed supports, no surrounding seabed, bubbles, scenery, lettering or water. All daytime with soft directional light. Top left spaceport: two large empty rectangular docking platforms and a small pressure terminal. Top middle life support: broad spherical pressure dome with one tiny pump annex. Top right outpost: compact asymmetric command block with bold sonar dish. Bottom left weapons module factory: broad horizontal enclosed manufacturing shed with clearly visible parallel assembly-bay doors. Bottom middle shield module factory: octagonal low unit with dominant circular blue coil under pressure glazing. Bottom right research laboratory: long narrow sealed hull with rectangular optical equipment at one end. Keep clear functional silhouettes.",
+    "prompt": "Six different original imperial sci-fi seabed buildings for a game, 1536x1024 exactly 3 columns by 2 rows, 512px square cells. Each isolated on pure flat magenta, generous gutters. Match reference painted matte grey, steep 65–70° orthographic view, sparse red accents. Sealed pressure housings, short seabed supports, no surrounding seabed, bubbles, scenery, lettering or water. All daytime with soft directional light. Top left spaceport: two large empty rectangular docking platforms and a small pressure terminal. Top middle life support: broad spherical pressure dome with one tiny pump annex. Top right outpost: compact asymmetric command block with bold sonar dish. Bottom left weapons module factory: broad horizontal enclosed manufacturing shed with clearly visible parallel assembly-bay doors. Bottom middle shield module factory: octagonal low unit with dominant circular blue coil under pressure glazing. Bottom right research laboratory: long narrow sealed hull with rectangular optical equipment at one end. Keep clear functional silhouettes.",
     "requested": {
       "size": "1536x1024",
       "quality": "high",
@@ -148,6 +150,4191 @@
       "480x476+20+523",
       "480x476+527+523",
       "480x476+1035+523"
+    ],
+    "archived": true
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, equal 512px square cells. Pure flat solid #FF00FF everywhere outside separated buildings, wide empty gutters, no separators, no text. Mandatory almost top-down orthographic camera 80 degrees ABOVE horizontal ground, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs strongly dominate, walls only as thin narrow slivers, no isometric diagonal grid, no front-view elevations, no perspective. Keep current painted game materials, soft directional light and sparse details. All daytime. Matte light neutral steel and graphite. Top left two marked square landing pads and small side terminal. Top middle utility dome with short pump annex. Top right EMPTY MAGENTA. Bottom left squat rectangular assembly factory with three visible recessed assembly slots across the top. Bottom middle low octagonal shield factory around a broad circular blue coil. Bottom right long rectangular research lab, large rectangular optical instrument integrated into its far roof.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-134001-8c7ba9-camera-imperial-surface.png",
+        "filename": "edit-20261208-134001-8c7ba9-camera-imperial-surface.png",
+        "size_bytes": 1311167,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6722,
+      "input_tokens": 1234,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 210
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1739,
+    "route": "direct",
+    "filename": "edit-20261208-134001-8c7ba9-camera-imperial-surface.png",
+    "reference": "../swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "81120300-default",
+      "12020300-default",
+      null,
+      "82810300-default",
+      "82820300-default",
+      "73010300-default"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, equal 512px square cells. Pure flat solid #FF00FF everywhere outside separated buildings, wide empty gutters, no separators, no text. Mandatory almost top-down orthographic camera 80 degrees ABOVE horizontal ground, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs strongly dominate, walls only as thin narrow slivers, no isometric diagonal grid, no front-view elevations, no perspective. Keep current painted game materials, soft directional light and sparse details. All daytime. Matte light neutral steel. Entire sheet seabed pressure-rated buildings with sealed housings and short supports, no surrounding water or scenery. Top left two open rectangular underwater docking pads and a small pressure terminal. Top middle one prominent spherical pressure dome and small pump annex. Top right EMPTY MAGENTA. Bottom left wide pressure-sealed assembly factory, three clearly segmented bay roofs. Bottom middle low octagonal shield pressure factory with broad blue coil under glass. Bottom right long sealed research laboratory, rectangular sensor at the far roof end.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-134016-da3ac8-camera-imperial-depth.png",
+        "filename": "edit-20261208-134016-da3ac8-camera-imperial-depth.png",
+        "size_bytes": 1404847,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6744,
+      "input_tokens": 1256,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 232
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-134016-da3ac8-camera-imperial-depth.png",
+    "reference": "../swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "81120300-deepwater",
+      "12020300-deepwater",
+      null,
+      "82810300-deepwater",
+      "82820300-deepwater",
+      "73010300-deepwater"
+    ],
+    "regions": [
+      "526x478+0+0",
+      "498x478+526+0",
+      null,
+      "526x546+0+478",
+      "498x546+526+478",
+      "512x546+1024+478"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, equal 512px square cells. Pure flat solid #FF00FF everywhere outside separated buildings, wide empty gutters, no separators, no text. Mandatory almost top-down orthographic camera 80 degrees ABOVE horizontal ground, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs strongly dominate, walls only as thin narrow slivers, no isometric diagonal grid, no front-view elevations, no perspective. Keep current painted game materials, soft directional light and sparse details. All daytime. Warm cream painted concrete and charcoal equipment, restrained ochre. Top left long rectangular research laboratory with an optical instrument integrated in the roof. Top middle pressure-hull version of that research lab with seabed supports, no scenery. Top right EMPTY MAGENTA. Bottom left large, compact outpost recreation camp: five broad cream tent-roofs tightly grouped around a modest central firepit, oversized clear tents and minimal gaps, no surrounding ground slab. Bottom middle same compact recreation camp for deepwater, five sealed tent-shaped pressure pods packed around a small common glazed hub, no seabed or scenery. Bottom right EMPTY MAGENTA.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-134028-3019c3-camera-rebel.png",
+        "filename": "edit-20261208-134028-3019c3-camera-rebel.png",
+        "size_bytes": 1383820,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6765,
+      "input_tokens": 1277,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 253
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1741,
+    "route": "direct",
+    "filename": "edit-20261208-134028-3019c3-camera-rebel.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "72010100-default",
+      "72010100-deepwater",
+      null,
+      "24010100-default",
+      "24010100-deepwater",
+      null
+    ],
+    "regions": [
+      "512x470+0+0",
+      "512x470+512+0",
+      null,
+      "512x554+0+470",
+      "512x554+512+470"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprite sheet exactly 1536x1024, 3 columns by 2 rows, equal 512px square cells. Pure flat solid #FF00FF outside subjects and within gaps, very generous empty gutters, no separators, no labels. Mandatory orthographic camera 80 degrees ABOVE horizontal, 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs dominate, facades thin slivers. Follow reference painted matte surfaces and functional detail. All daytime. Each motif has a distinct strong large silhouette and physically consistent scale across terrain. Top left compact thermal extractor: wide charcoal heat intake surrounded by cream radial exchanger fins and a small rust-orange accent. Top middle same thermal extractor as sealed seabed pressure machine, broad intake and radial heat fins. Top right EMPTY MAGENTA. Bottom left large training hall with two parallel long sparring bays recessed in cream roof, short ochre annex. Bottom middle same training hall undersea with paired long pressure-glazed skylights and short seabed supports. Bottom right EMPTY MAGENTA.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-135421-685823-audit-size-rebel.png",
+        "filename": "edit-20261208-135421-685823-audit-size-rebel.png",
+        "size_bytes": 1250246,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6727,
+      "input_tokens": 1239,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 215
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1739,
+    "route": "direct",
+    "filename": "edit-20261208-135421-685823-audit-size-rebel.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "36010100-default",
+      "36010100-deepwater",
+      null,
+      "25030100-default",
+      "25030100-deepwater",
+      null
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprite sheet exactly 1536x1024, 3 columns by 2 rows, equal 512px square cells. Pure flat solid #FF00FF outside subjects and within gaps, very generous empty gutters, no separators, no labels. Mandatory orthographic camera 80 degrees ABOVE horizontal, 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs dominate, facades thin slivers. Follow reference painted matte surfaces and functional detail. All daytime. Each motif has a distinct strong large silhouette and physically consistent scale across terrain. Top left large thermal extractor: square graphite heat intake with three broad metal heat-exchange fins around it, pale neutral steel, tiny red lamps. Top middle same extractor as sealed seabed pressure unit with short supports, same silhouette. Top right EMPTY MAGENTA. Bottom left broad Doonium smelter, two large dark circular furnace openings and a stout graphite transfer channel in pale steel. Bottom middle same Doonium smelter for seabed with two cooled sealed circular furnace housings and short supports. Bottom right EMPTY MAGENTA.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-135434-f9b694-audit-size-imperial.png",
+        "filename": "edit-20261208-135434-f9b694-audit-size-imperial.png",
+        "size_bytes": 1283050,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6736,
+      "input_tokens": 1248,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 224
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-135434-f9b694-audit-size-imperial.png",
+    "reference": "../swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "36010300-default",
+      "36010300-deepwater",
+      null,
+      "61010300-default",
+      "61010300-deepwater",
+      null
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, exactly 512px square cells. Pure flat solid #FF00FF outside subjects and within gaps, all sprites centered with 50px empty cell borders. No separators, no labels. Mandatory orthographic camera 80 degrees ABOVE horizontal, 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs dominate, facades thin slivers. Follow reference painted matte surfaces and functional detail. All daytime. Each pair keeps a consistent footprint, sealed pressure hulls and short supports for seabed; no scenery. Top left hydroponics greenhouse with broad glazed roof showing orderly green crop rows; top middle same greenhouse as sealed deep-sea crop hall. Top right Aurodium press: three heavy gold-toned press plates recessed across a wide cream building. Bottom left same Aurodium press as sealed deepwater machine with three separate heavy roof bays. Bottom middle production hall, large cream industrial shed with a dark mechanical cargo handling lane; bottom right same hall in seabed version with sealed loading lock.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-135631-b46c51-audit-manufacturing-rebel.png",
+        "filename": "edit-20261208-135631-b46c51-audit-manufacturing-rebel.png",
+        "size_bytes": 1743339,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6744,
+      "input_tokens": 1256,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 232
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-135631-b46c51-audit-manufacturing-rebel.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "21010100-default",
+      null,
+      null,
+      null,
+      "84800100-default",
+      "84800100-deepwater"
+    ],
+    "regions": [
+      "482x480+21+20",
+      "480x480+529+20",
+      "482x480+1031+20",
+      "482x480+21+523",
+      "480x480+529+523",
+      "482x480+1031+523"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, exactly 512px square cells. Pure flat solid #FF00FF outside subjects and within gaps, all sprites centered with 50px empty cell borders. No separators, no labels. Mandatory orthographic camera 80 degrees ABOVE horizontal, 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs dominate, facades thin slivers. Follow reference painted matte surfaces and functional detail. All daytime. Each pair keeps a consistent footprint, sealed pressure hulls and short supports for seabed; no scenery. Top left mandalorian grog distillery: compact factory with two copper-colored circular still tanks visible from above, gray palette. Top middle same facility as sealed deepwater distillery. Top right Aurodium press with broad angular gray housing and connected pressing bays, restrained warm gold plates. Bottom left same press on deep seabed with sealed rectangular press bays. Bottom middle Phrik refinery with dark charcoal main roof and two small cylindrical processing towers connected by a short copper pipe. Bottom right same refinery with seabed pressure housing and closed processing towers.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-135703-885f95-audit-manufacturing-imperial.png",
+        "filename": "edit-20261208-135703-885f95-audit-manufacturing-imperial.png",
+        "size_bytes": 1500332,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6755,
+      "input_tokens": 1267,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 243
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-135703-885f95-audit-manufacturing-imperial.png",
+    "reference": "../swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "22020300-default",
+      "22020300-deepwater",
+      "63170300-default",
+      null,
+      "63100300-default",
+      "63100300-deepwater"
+    ],
+    "regions": [
+      "490x487+15+15",
+      "489x487+524+15",
+      "489x487+1032+15",
+      "490x487+15+522",
+      "489x487+524+522",
+      "489x487+1032+522"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Game sprite contact sheet 1536x1024, exactly 3 columns by 2 rows, equal 512px cells, centered sprites with broad empty margins. Uniform flat pure #FF00FF canvas, no cell dividers. All daytime. True orthographic almost overhead, viewing elevation 80° above horizontal, aligned to grid and thin fascia. Match reference. Leave listed empty cells entirely magenta. Upper left only: underwater agricultural greenhouse, with visible green growing rows through a large pressure-glazed reinforced rectangular roof, cream rounded rim and anchoring supports. Upper middle only: underwater mechanical gold metal press with three visible bronze-gray compression plates surrounded by distinct cream steel frames and industrial rams. Other four cells EMPTY MAGENTA.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-135843-4525fe-audit-rebel-retry.png",
+        "filename": "edit-20261208-135843-4525fe-audit-rebel-retry.png",
+        "size_bytes": 924516,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6665,
+      "input_tokens": 1177,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 153
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1736,
+    "route": "direct",
+    "filename": "edit-20261208-135843-4525fe-audit-rebel-retry.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "21010100-deepwater",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Game sprite contact sheet 1536x1024, exactly 3 columns by 2 rows, equal 512px cells, centered sprites with broad empty margins. Uniform flat pure #FF00FF canvas, no cell dividers. All daytime. True orthographic almost overhead, viewing elevation 80° above horizontal, aligned to grid and thin fascia. Match reference. Leave listed empty cells entirely magenta. Top left: imperial gold metal press, two parallel rectangular metal press halls with dark vents and two small gold ingot treatment bays on the right, pressure sealed for deep seabed. Top middle: imperial supply warehouse with three broad square cargo roller doors visible from above, pale steel beam structure, two dark cargo stacks on a narrow deck. Top right: the same warehouse sealed for seabed with three inset loading lock covers and short supports. Bottom left: imperial command outpost, one low angular heavy block with roof comms array. Bottom middle: floating water variant of the same outpost on compact pontoon floats and visible side mooring points. Bottom right: deep-sea pressure version, same command block with seabed supports and compact sonar array.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-135911-2b4231-audit-imperial-hubs.png",
+        "filename": "edit-20261208-135911-2b4231-audit-imperial-hubs.png",
+        "size_bytes": 1463498,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6750,
+      "input_tokens": 1262,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 238
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-135911-2b4231-audit-imperial-hubs.png",
+    "reference": "../swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "63170300-deepwater",
+      "81210300-default",
+      "81210300-deepwater",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, exactly 512px square cells. Pure flat solid #FF00FF outside subjects and within gaps, all sprites centered with 50px empty cell borders. No separators, no labels. Mandatory orthographic camera 80 degrees ABOVE horizontal, 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs dominate, facades thin slivers. Follow reference painted matte surfaces and functional detail. All daytime. Each pair keeps a consistent footprint, sealed pressure hulls and short supports for seabed; no scenery. Top left: offshore Laminanium mine, long heavy drilling derrick scaffold seen from above on two cream flotation hulls. Top middle: same mine submerged, flat low drilling head on two sealed pressure hulls. Top right: offshore Thorilid extractor, large round dark extraction core and three cream radial outriggers on floats. Bottom left: same extractor submerged on three pressure supports. Bottom middle: dry fallback version of the same offshore extractor with small industrial cradle. Bottom right EMPTY MAGENTA.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-140150-86d482-audit-offshore.png",
+        "filename": "edit-20261208-140150-86d482-audit-offshore.png",
+        "size_bytes": 1441785,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6742,
+      "input_tokens": 1254,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 230
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-140150-86d482-audit-offshore.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "SEA1O-water",
+      "SEA1O-deepwater",
+      "SED1O-water",
+      "SED1O-deepwater",
+      "SED1O-default",
+      null
+    ],
+    "regions": [
+      "498x498+10+9",
+      "499x498+518+9",
+      "498x498+1028+9",
+      "498x497+10+517",
+      "499x497+518+517",
+      null
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original colony game sprites. EXACT 1536x1024 contact sheet, 3 columns by 2 rows, exactly 512px square cells. Pure flat solid #FF00FF outside subjects and within gaps, all sprites centered with 50px empty cell borders. No separators, no labels. Mandatory orthographic camera 80 degrees ABOVE horizontal, 10 degrees from vertical. Ground axes parallel to sheet edges. Roofs dominate, facades thin slivers. Follow reference painted matte surfaces and functional detail. All daytime. Each pair keeps a consistent footprint, sealed pressure hulls and short supports for seabed; no scenery. Top left: squat command outpost, one compact cream asymmetrical bunker with broad charcoal roof communication dish. Top middle: floating version of that outpost, same roof and side floats. Top right: seabed version with same command roof and three short feet. Bottom left: cream supply warehouse with three broad connected storage roofs and orange cargo containers aligned at one side. Bottom middle: same warehouse with sealed pressure locks for seabed. Bottom right: horizontally arranged Aurodium press machine with three clearly visible gold compression cells.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-140154-8301e1-audit-rebel-hubs.png",
+        "filename": "edit-20261208-140154-8301e1-audit-rebel-hubs.png",
+        "size_bytes": 1369163,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6749,
+      "input_tokens": 1261,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 237
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-140154-8301e1-audit-rebel-hubs.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "archived": true,
+    "review": "Rejected: grid axes diagonal and front walls too visible."
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original sci-fi colony strategy game sprites, 1536x1024 exactly equal 512px cells, 3 columns by 2 rows, wide magenta gutters. Uniform vivid pure #FF00FF background, no separators or labels. Near-vertical orthographic 80° above horizontal, only 10° from vertical, align grid axes precisely to canvas edges; no diagonal or isometric view. Side walls extremely short, 90 percent of visible volume is roof and top equipment. Shapes and materials match reference; functional silhouette visible at 64px. No symbols or logos. Daylight. Top left: wealthy cream depot with three large boxy cargo containers visible from above and a short receiving wing. Top middle: same supply depot for seabed with thick airtight pressure lids. Top right: short compact landing terminal with two unmistakable free cream round pads with large amber pad markings, land. Bottom left: same port with two empty reinforced horizontal pad surfaces and short seabed supports. Bottom middle: horizontal Aurodium pressing machine, three gold discs held in cream mechanical press bays. Bottom right: SEALED deep-sea version of that press with identical disc layout visible under a low broad rectangular pressure window.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-140406-e42dee-audit-rebel-logistics.png",
+        "filename": "edit-20261208-140406-e42dee-audit-rebel-logistics.png",
+        "size_bytes": 1754102,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6762,
+      "input_tokens": 1274,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 250
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1741,
+    "route": "direct",
+    "filename": "edit-20261208-140406-e42dee-audit-rebel-logistics.png",
+    "reference": "../swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "81210100-default",
+      "81210100-deepwater",
+      "81130100-default",
+      "81130100-deepwater",
+      "63170100-default",
+      "63170100-deepwater"
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "488x512+512+512",
+      "536x512+1000+512"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original sci-fi colony strategy game sprites, 1536x1024 exactly equal 512px cells, 3 columns by 2 rows, wide magenta gutters. Uniform vivid pure #FF00FF background, no separators or labels. Near-vertical orthographic 80° above horizontal, only 10° from vertical, align grid axes precisely to canvas edges; no diagonal or isometric view. Side walls extremely short, 90 percent of visible volume is roof and top equipment. Shapes and materials match reference; functional silhouette visible at 64px. No symbols or logos. Daylight. Top left: imperial port, dark square landing pad and horizontal pale-steel handling terminal, straight grid, pad clearly empty. Top middle: same port deep sea, square docking surface with short seabed supports. Top right: squat flat-roof square command bunker with a large circular flat comms plate at the center, two pale armor strips. Bottom left: same bunker on water with two strong graphite pontoons, wide and LOW. Bottom middle: same bunker with pressure seal and two small seabed feet, flat roof with broad round sonar dish. Bottom right EMPTY MAGENTA.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-140418-669023-audit-imperial-logistics.png",
+        "filename": "edit-20261208-140418-669023-audit-imperial-logistics.png",
+        "size_bytes": 1513645,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6754,
+      "input_tokens": 1266,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 242
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-140418-669023-audit-imperial-logistics.png",
+    "reference": "../swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "archived": true,
+    "review": "Water drawn into the sprite. Keep entire port and outpost families pending."
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Redraw original strategy game buildings from the reference sheet, one redesigned isolated sprite in each corresponding cell; preserve identity, faction materials, and building function. Output exactly 1536x1024, 3 columns × 2 rows, equal 512px grid cells, clear inward margins of at least 40px. Pure flat solid #FF00FF background including gaps. No dividers, text, water tile, land tile, shadows beyond sprite, or logos. Orthographic camera at 80° above horizontal (10° from vertical), align main ground axes horizontally and vertically with sheet edges. Roof and top equipment dominate, keep face walls thin, no isometric angles. Day, clear broad shapes readable at 64px. Preserve recognizable functional structures and palettes from corresponding reference cells. top left: Forschungszentrum Stufe III, Forschungszentrum (Level 3), match original operating environment; free-floating orbit facilities must stay open with no foundations and no permanent ship. top center: Forschungszentrum Stufe III, Forschungszentrum (Level 3), submerged sealed pressure hull with short supports, without water tile. top right: Außenposten, Basislager, match original operating environment; free-floating orbit facilities must stay open with no foundations and no permanent ship. bottom left: Außenposten, Basislager, working offshore structure on floats or water equipment, without water tile. bottom center: Außenposten, Basislager, submerged sealed pressure hull with short supports, without water tile. bottom right stays empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-141354-8b4be7-catalog-01.png",
+        "filename": "edit-20261208-141354-8b4be7-catalog-01.png",
+        "size_bytes": 1539296,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 7335,
+      "input_tokens": 1847,
+      "input_tokens_details": {
+        "image_tokens": 1536,
+        "text_tokens": 311
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1785,
+    "route": "direct",
+    "filename": "edit-20261208-141354-8b4be7-catalog-01.png",
+    "reference": ".scratch/building-differentiation/catalog-audit/generated/01-reference.png",
+    "cells": [
+      null,
+      null,
+      "81010100-default",
+      "81010100-water",
+      "81010100-deepwater"
+    ],
+    "audit": [
+      355,
+      356,
+      411,
+      412,
+      413
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512"
+    ],
+    "acceptedAudit": [
+      411,
+      412,
+      413
+    ],
+    "archived": true,
+    "review": "Rejected: outer boundary of water cell contains non-transparent pixels; preserve entire family for retry."
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Redraw original strategy game buildings from the reference sheet, one redesigned isolated sprite in each corresponding cell; preserve identity, faction materials, and building function. Output exactly 1536x1024, 3 columns × 2 rows, equal 512px grid cells, clear inward margins of at least 40px. Pure flat solid #FF00FF background including gaps. No dividers, text, water tile, land tile, shadows beyond sprite, or logos. Orthographic camera at 80° above horizontal (10° from vertical), align main ground axes horizontally and vertically with sheet edges. Roof and top equipment dominate, keep face walls thin, no isometric angles. Day, clear broad shapes readable at 64px. Preserve recognizable functional structures and palettes from corresponding reference cells. top left: Antriebsmodulfertigung, Modulfertigung (Hauptsysteme), match original operating environment; free-floating orbit facilities must stay open with no foundations and no permanent ship. top center: Antriebsmodulfertigung, Modulfertigung (Hauptsysteme), submerged sealed pressure hull with short supports, without water tile. top right: Beskar-Mine, Dieses Gebaeude kann nur auf Welten der Klasse X gebaut werden und erlaubt die Foerderung von Beskar-Erz., match original operating environment; free-floating orbit facilities must stay open with no foundations and no permanent ship. bottom left: Beskar-Mine, Dieses Gebaeude kann nur auf Welten der Klasse X gebaut werden und erlaubt die Foerderung von Beskar-Erz., submerged sealed pressure hull with short supports, without water tile. bottom center stays empty pure magenta. bottom right stays empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-141405-d7f626-catalog-02.png",
+        "filename": "edit-20261208-141405-d7f626-catalog-02.png",
+        "size_bytes": 1357535,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 7378,
+      "input_tokens": 1890,
+      "input_tokens_details": {
+        "image_tokens": 1536,
+        "text_tokens": 354
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1787,
+    "route": "direct",
+    "filename": "edit-20261208-141405-d7f626-catalog-02.png",
+    "reference": ".scratch/building-differentiation/catalog-audit/generated/02-reference.png",
+    "cells": [
+      "81830100-default",
+      "81830100-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      441,
+      442,
+      41,
+      42
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512"
+    ],
+    "acceptedAudit": [
+      441,
+      442
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match approved reference. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte cream rebel concrete with charcoal and restrained orange accents. Day. top left: three low research pods around a central instrument court, identifiable roof-mounted science equipment. top center: same trio of sealed research pressure labs around a broad central instrument deck. top right: low rectangular command bunker, rooftop circular communications antenna and small service annex. bottom left: same compact antenna bunker with two recognizable flotation hulls and mooring eyes. bottom center: same command bunker with sealed pressure windows and two short supports; antenna becomes sonar. bottom right empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-141810-091072-catalog-07.png",
+        "filename": "edit-20261208-141810-091072-catalog-07.png",
+        "size_bytes": 1427496,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6743,
+      "input_tokens": 1255,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 231
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-141810-091072-catalog-07.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "74010100-default",
+      "74010100-deepwater",
+      "81010100-default",
+      "81010100-water",
+      "81010100-deepwater"
+    ],
+    "audit": [
+      355,
+      356,
+      411,
+      412,
+      413
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512"
+    ],
+    "acceptedAudit": [
+      355,
+      356,
+      411,
+      412,
+      413
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match approved reference. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray imperial armor and graphite with small red lamps. Day. top left: low square gray command bunker with a large white roof plate, a round low communications disc and a small rectangular machinery annex. top center: matching steel bunker on two long graphite pontoons, compact mooring points. top right: same bunker, watertight roof and short seabed supports. bottom left: one large empty square landing pad to the left of a slim imperial surface transport terminal. bottom center: same open docking pad and pressure terminal on short seabed supports. bottom right: low rectangular industrial engine-module manufacturing workshop, open roof slot shows three dark turbine modules.  empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-141822-27ba70-catalog-08.png",
+        "filename": "edit-20261208-141822-27ba70-catalog-08.png",
+        "size_bytes": 1320302,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6771,
+      "input_tokens": 1283,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 259
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1741,
+    "route": "direct",
+    "filename": "edit-20261208-141822-27ba70-catalog-08.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "81010300-default",
+      "81010300-water",
+      "81010300-deepwater",
+      "81130300-default",
+      "81130300-deepwater",
+      null
+    ],
+    "audit": [
+      414,
+      415,
+      416,
+      427,
+      428,
+      443
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      414,
+      415,
+      416,
+      427,
+      428
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create distinct original sci-fi colony building sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match only the approved reference's CAMERA and paint style, NOT its building shape. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray imperial armor and graphite with small red lamps. Day. Build the function into the silhouette so each building is different at 64px. top left: Antriebsmodulfertigung (Modulfertigung (Hauptsysteme)), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. top center: Antriebsmodulfertigung (Modulfertigung (Hauptsysteme)), submerged sealed pressure hull with short supports, without water tile. top right: Beskar-Mine (Dieses Gebaeude kann nur auf Welten der Klasse X gebaut werden und erlaubt die Foerderung von Beskar-Erz.), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom left: Beskar-Mine (Dieses Gebaeude kann nur auf Welten der Klasse X gebaut werden und erlaubt die Foerderung von Beskar-Erz.), submerged sealed pressure hull with short supports, without water tile. bottom center: Nerf-Zucht (Gaghfarm), offshore variant on flotation hull with mooring points and no depicted water. bottom right empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-142023-3ba724-catalog-09.png",
+        "filename": "edit-20261208-142023-3ba724-catalog-09.png",
+        "size_bytes": 1288732,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6886,
+      "input_tokens": 1398,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 374
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1747,
+    "route": "direct",
+    "filename": "edit-20261208-142023-3ba724-catalog-09.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "81830300-default",
+      "81830300-deepwater",
+      null,
+      null,
+      null
+    ],
+    "audit": [
+      443,
+      444,
+      43,
+      44,
+      87
+    ],
+    "regions": [
+      "502x504+0+0",
+      "500x504+518+0",
+      "502x504+1034+0",
+      "502x504+0+520",
+      "500x504+518+520"
+    ],
+    "acceptedAudit": [
+      443,
+      444
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create distinct original sci-fi colony building sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match only the approved reference's CAMERA and paint style, NOT its building shape. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray imperial armor and graphite with small red lamps. Day. Build the function into the silhouette so each building is different at 64px. top left: Kryo-Nerf-Zucht (Kälteresistente Gaghfarm), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. top center: Kryo-Nerf-Zucht (Kälteresistente Gaghfarm), offshore variant on flotation hull with mooring points and no depicted water. top right: Cantina (Kneipe), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom left: Cantina (Kneipe), submerged sealed pressure hull with short supports, without water tile. bottom center: Klimakontroll-Nerf-Zucht (Wetterkontroll-Gaghfarm), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom right: Klimakontrollzentrum (Wetterkontroll-Zentrum), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations.  ",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-142039-fcb2ff-catalog-10.png",
+        "filename": "edit-20261208-142039-fcb2ff-catalog-10.png",
+        "size_bytes": 1721164,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6881,
+      "input_tokens": 1393,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 369
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1747,
+    "route": "direct",
+    "filename": "edit-20261208-142039-fcb2ff-catalog-10.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "23030300-default"
+    ],
+    "audit": [
+      93,
+      94,
+      102,
+      103,
+      115,
+      120
+    ],
+    "regions": [
+      "490x488+17+17",
+      "489x488+523+17",
+      "490x488+1029+17",
+      "490x488+17+520",
+      "490x488+523+520",
+      "490x488+1029+520"
+    ],
+    "acceptedAudit": [
+      120
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create distinct original sci-fi colony building sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match only the approved reference's CAMERA and paint style, NOT its building shape. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray imperial armor and graphite with small red lamps. Day. Build the function into the silhouette so each building is different at 64px. top left: Kampfsport-Arena (Mok'bara-Platz), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. top center: Vibro-Klingen-Halle (Schwerthalle), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. top right: Jagdgründe (Jagdgründe), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom left: Fischgründe (Fischgründe), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom center: Fischgründe (Fischgründe), offshore variant on flotation hull with mooring points and no depicted water. bottom right: Fischgründe (Fischgründe), submerged sealed pressure hull with short supports, without water tile.  ",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-183320-f8fd96-catalog-11.png",
+        "filename": "edit-20261208-183320-f8fd96-catalog-11.png",
+        "size_bytes": 1552101,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6866,
+      "input_tokens": 1378,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 354
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1746,
+    "route": "direct",
+    "filename": "edit-20261208-183320-f8fd96-catalog-11.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "24010300-default",
+      "24020300-default",
+      null,
+      null,
+      null,
+      null
+    ],
+    "audit": [
+      125,
+      131,
+      143,
+      150,
+      151,
+      152
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      125,
+      131
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create distinct original sci-fi colony building sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match only the approved reference's CAMERA and paint style, NOT its building shape. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray imperial armor and graphite with small red lamps. Day. Build the function into the silhouette so each building is different at 64px. top left: Blaster-Schießstand (Waffenschießsstand), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. top center: Blaster-Schießstand (Waffenschießsstand), submerged sealed pressure hull with short supports, without water tile. top right: Beskar-Schmelze (In diesem Gebaeude wird Beskar-Erz eingeschmolzen und zu Beskar verarbeitet.), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom left: Beskar-Schmelze (In diesem Gebaeude wird Beskar-Erz eingeschmolzen und zu Beskar verarbeitet.), submerged sealed pressure hull with short supports, without water tile. bottom center: Hochenergetischer Ladungstransformator (Transformiert hochenergetische Ladung in eine stabile, verarbeitbare Form.), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom right: Hochenergetischer Ladungstransformator (Transformiert hochenergetische Ladung in eine stabile, verarbeitbare Form.), submerged sealed pressure hull with short supports, without water tile.  ",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-183441-3e798a-catalog-12.png",
+        "filename": "edit-20261208-183441-3e798a-catalog-12.png",
+        "size_bytes": 1514585,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6926,
+      "input_tokens": 1438,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 414
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1749,
+    "route": "direct",
+    "filename": "edit-20261208-183441-3e798a-catalog-12.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      null,
+      null,
+      "26060103-default",
+      "26060103-deepwater",
+      "26070103-default",
+      "26070103-deepwater"
+    ],
+    "audit": [
+      157,
+      158,
+      176,
+      177,
+      180,
+      181
+    ],
+    "regions": [
+      "466x468+29+26",
+      "466x468+535+26",
+      "466x467+1041+27",
+      "466x467+29+530",
+      "466x467+535+530",
+      "466x467+1041+530"
+    ],
+    "acceptedAudit": [
+      176,
+      177,
+      180,
+      181
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create distinct original sci-fi colony building sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, terrain, water surface, diorama base, or perspective horizon. Match only the approved reference's CAMERA and paint style, NOT its building shape. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray imperial armor and graphite with small red lamps. Day. Build the function into the silhouette so each building is different at 64px. top left: Ionensegel-Kollektor (Solarzellen), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. top center: Ionensegel-Kollektor (Solarzellen), submerged sealed pressure hull with short supports, without water tile. top right: Gezeitenkraftwerk (Gezeitenkraftwerk), offshore variant on flotation hull with mooring points and no depicted water. bottom left: Gezeitenkraftwerk (Gezeitenkraftwerk), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom center: Orbital-Solarkollektor (Solarsatellit), standard form; if name clearly denotes an orbital dock or telescope, keep free floating and no foundations. bottom right empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-183615-626074-catalog-13.png",
+        "filename": "edit-20261208-183615-626074-catalog-13.png",
+        "size_bytes": 1498413,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6843,
+      "input_tokens": 1355,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 331
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1745,
+    "route": "direct",
+    "filename": "edit-20261208-183615-626074-catalog-13.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      null,
+      null,
+      null,
+      null,
+      "31910300-default"
+    ],
+    "audit": [
+      184,
+      185,
+      189,
+      191,
+      194
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512"
+    ],
+    "acceptedAudit": [
+      194
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or perspective horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armor and graphite with small red lamps. Day. top left: fish farm with two open turquoise rectangular net pens, graphite net rims, small pale steel feeding shed at right. top center: the same two fenced fish pens on a pontoon frame; blue water only inside each fenced pen, magenta outside it. top right: same two rectangular aquaculture tanks made as sealed clear pressure chambers with visible turquoise pools, small feeding module. bottom left: shooting range with clearly visible parallel training lanes, structural targets and a small range control wing. bottom center: same shooting range with transparent pressure skylight above its parallel lanes, no water outside the building. Bottom right empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-183943-7f5ea0-catalog-17.png",
+        "filename": "edit-20261208-183943-7f5ea0-catalog-17.png",
+        "size_bytes": 1496562,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6777,
+      "input_tokens": 1289,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 265
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1742,
+    "route": "direct",
+    "filename": "edit-20261208-183943-7f5ea0-catalog-17.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "25020300-default",
+      "25020300-water",
+      "25020300-deepwater",
+      "25030300-default",
+      "25030300-deepwater"
+    ],
+    "audit": [
+      150,
+      151,
+      152,
+      157,
+      158
+    ],
+    "regions": [
+      "489x488+18+17",
+      "489x488+523+17",
+      "490x488+1027+17",
+      "489x488+18+520",
+      "489x488+523+520"
+    ],
+    "acceptedAudit": [
+      150,
+      151,
+      152,
+      157,
+      158
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or perspective horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armor and graphite with small red lamps. Day. top left: tidal generator platform, three large circular dark turbine wells with visible metal impellers in gray rectangular frame, short pontoons. top center: same three turbine wells and frame with no floats for standard terrain. top right: current turbine assembly with two distinct side-by-side large flow impellers, thin cantilever supports, compact floats. bottom left: same current turbine assembly on seabed with two distinct impellers inside wide open pressure shrouds on short feet. bottom center: same current turbine assembly with two distinct impellers on flat structural skids. Bottom right empty pure magenta.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-183956-554af6-catalog-18.png",
+        "filename": "edit-20261208-183956-554af6-catalog-18.png",
+        "size_bytes": 1222701,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6769,
+      "input_tokens": 1281,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 257
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1741,
+    "route": "direct",
+    "filename": "edit-20261208-183956-554af6-catalog-18.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "31020300-water",
+      "31020300-default",
+      "33040300-water",
+      "33040300-deepwater",
+      "33040300-default"
+    ],
+    "audit": [
+      189,
+      191,
+      217,
+      218,
+      219
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512"
+    ],
+    "acceptedAudit": [
+      189,
+      191,
+      217,
+      218,
+      219
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or perspective horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armor and graphite with small red lamps. Day. top left: planetary Beskar mine, open square black mining shaft with sturdy pale steel rim and small gantry. top center: same deepwater Beskar mine with obvious sealed excavation well, short pressure support legs, side gantry. top right: gray ion sail collector, two broad dark photovoltaic sails spread symmetrically from a clean central collection hub. bottom left: pressure-rated ion sail collector variant, two visible gray square collector panels and central pressure hub. bottom center: rectangular solar reflector supports a pair of distinctive broad shiny silver mirrors on two square bays. bottom right: same pair of silver reflectors with sealed seabed support housing and short feet.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-184154-4d4118-catalog-19.png",
+        "filename": "edit-20261208-184154-4d4118-catalog-19.png",
+        "size_bytes": 1470383,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6781,
+      "input_tokens": 1293,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 269
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1742,
+    "route": "direct",
+    "filename": "edit-20261208-184154-4d4118-catalog-19.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "16060103-default",
+      "16060103-deepwater",
+      "31010300-default",
+      "31010300-deepwater",
+      "33010300-default",
+      "33010300-deepwater"
+    ],
+    "audit": [
+      43,
+      44,
+      184,
+      185,
+      202,
+      203
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      43,
+      44,
+      184,
+      185,
+      202,
+      203
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact 3 columns by 2 rows, equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or perspective horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armor and graphite with small red lamps. Day. top left: floating livestock ranch on pontoons, two fenced green paddocks with small livestock shelter. top center: cold weather ranch with two visibly distinct livestock paddocks and insulated central barn. top right: same ranch with two pens and dark pontoons, no surrounding water. bottom left: weather control ranch with large paired open rectangular paddocks and small control roof in the middle. bottom center: compact cantina lounge building with octagonal terrace and tables no text. bottom right: matching cantina under glass with round terrace and small tables visible under reinforced pressure roof.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-184305-253ad1-catalog-20.png",
+        "filename": "edit-20261208-184305-253ad1-catalog-20.png",
+        "size_bytes": 1908804,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6763,
+      "input_tokens": 1275,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 251
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1741,
+    "route": "direct",
+    "filename": "edit-20261208-184305-253ad1-catalog-20.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "21020300-water",
+      "21120300-default",
+      "21120300-water",
+      "23020300-default",
+      "22010300-default",
+      "22010300-deepwater"
+    ],
+    "audit": [
+      87,
+      93,
+      94,
+      115,
+      102,
+      103
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      87,
+      93,
+      94,
+      102,
+      103,
+      115
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or perspective horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte neutral gray with light sand accents. Day. Row 1, columns 1 and 2: circular ring of four violet plasma injectors surrounding one dark central core. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: large deep-blue twin encased power cells inside distinctive octagonal reactor shell. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: compact rectangular printer with a single translucent green fabrication chamber and tool head. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: twin large round clear blue lens blanks in a broad binocular optics polishing workshop. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: three yellow robotic arms visible in broad square assembly chamber. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: very long horizontal conveyor assembly line with four separate inline work cells. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-184530-9dfc3d-catalog-21.png",
+        "filename": "edit-20261208-184530-9dfc3d-catalog-21.png",
+        "size_bytes": 3314423,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10368,
+      "input_tokens": 1476,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 452
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2772,
+    "route": "direct",
+    "filename": "edit-20261208-184530-9dfc3d-catalog-21.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "34010100-default",
+      "34010100-deepwater",
+      "35010100-default",
+      "35010100-deepwater",
+      "SEA3L-default",
+      "SEA3L-deepwater",
+      "SEB3L-default",
+      "SEB3L-deepwater",
+      "SED3L-default",
+      "SED3L-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      220,
+      221,
+      224,
+      225,
+      236,
+      237,
+      238,
+      239,
+      242,
+      243,
+      244,
+      245
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "477x512+512+1024",
+      null,
+      null
+    ],
+    "acceptedAudit": [
+      220,
+      221,
+      224,
+      225,
+      236,
+      237,
+      238,
+      239,
+      242,
+      243
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Each cell has solid pure #FF00FF full-bleed background and 50px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or perspective horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: power station with two big parallel cylindrical thermal exchangers and distinct heat inlet. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: industrial Beskar treatment hall with a triple forge-and-quench lane. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: Tibanna processing factory with two gas tanks joined by a horizontal pipeline. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: compact entertainment simulator with a large oval blue-lit screen under glass. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: hologram generator with a single circular violet projection core and low service pads. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: large focused reflector array with radial cream frame and dark central receiver. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-184544-2a4f28-catalog-22.png",
+        "filename": "edit-20261208-184544-2a4f28-catalog-22.png",
+        "size_bytes": 3152391,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10373,
+      "input_tokens": 1481,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 457
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2772,
+    "route": "direct",
+    "filename": "edit-20261208-184544-2a4f28-catalog-22.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "36020100-default",
+      "36020100-deepwater",
+      "37060100-default",
+      "37060100-deepwater",
+      "37070100-default",
+      "37070100-deepwater",
+      "42010100-default",
+      "42010100-deepwater",
+      "42020100-default",
+      "42020100-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      232,
+      233,
+      246,
+      247,
+      250,
+      251,
+      258,
+      259,
+      262,
+      263,
+      204,
+      205
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x492+1024+512",
+      "512x501+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      null,
+      null
+    ],
+    "acceptedAudit": [
+      232,
+      233,
+      246,
+      247,
+      250,
+      251,
+      258,
+      259,
+      262,
+      263
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armored steel and graphite. Day. Row 1, columns 1 and 2: military academy, a broad enclosed parade courtyard with parallel drill lanes and three armored classroom wings. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: chemical refinery, twin rectangular vat assemblies connected by visible process pipes. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: hypermatter pump, three angular compression cylinders linked by pale black manifold. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: Phrik mine, square open excavation well with gray ore chunks and short rectangular gantry. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: Aurodium mine, broad square excavation bay with matte amber ore chunks and short dark gantry. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: Kyber crystal mine with central blue crystal cluster in a three-armed extractor frame. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-184854-db1836-catalog-23.png",
+        "filename": "edit-20261208-184854-db1836-catalog-23.png",
+        "size_bytes": 3702497,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10410,
+      "input_tokens": 1518,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 494
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-184854-db1836-catalog-23.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      null,
+      null,
+      null,
+      null,
+      "61040300-default",
+      "61040300-deepwater",
+      "61110300-default",
+      "61110300-deepwater",
+      "61170300-default",
+      "61170300-deepwater",
+      "61210300-default",
+      "61210300-deepwater"
+    ],
+    "audit": [
+      282,
+      283,
+      296,
+      297,
+      300,
+      301,
+      304,
+      305,
+      308,
+      309,
+      312,
+      313
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      null,
+      "512x512+1024+0",
+      null,
+      "512x512+0+512",
+      "512x505+512+519",
+      "512x512+1024+512",
+      "512x510+1536+514",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      300,
+      301,
+      304,
+      305,
+      308,
+      309,
+      312,
+      313
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: Doonium smelter, two dark round furnace mouths side by side and cream transfer channel. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: chemical refinery, a broad arrangement of three pale circular reactor tanks connected by orange hoses. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: hypermatter pump, a wide oval graphite pipework cavity framed by cream panels and two pump pistons. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: Phrik mine, dark open central extraction well with broad rounded rim and small ore sorter. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: Aurodium mine, low wide excavation opening with pale yellow rocks and a short bucket conveyor. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: Kyber crystal mine, luminous restrained blue crystal cluster enclosed by a cream extractor frame. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-184859-b478e5-catalog-24.png",
+        "filename": "edit-20261208-184859-b478e5-catalog-24.png",
+        "size_bytes": 2986137,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10423,
+      "input_tokens": 1531,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 507
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2775,
+    "route": "direct",
+    "filename": "edit-20261208-184859-b478e5-catalog-24.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "61010100-default",
+      "61010100-deepwater",
+      "61030100-default",
+      "61030100-deepwater",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "audit": [
+      284,
+      285,
+      294,
+      295,
+      298,
+      299,
+      302,
+      303,
+      306,
+      307,
+      310,
+      311
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      284,
+      285,
+      294,
+      295
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armored steel and graphite. Day. Row 1, columns 1 and 2: thermal power station with three unmistakable parallel black finned heat exchangers and red lamps. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: Beskar foundry with three separate horizontal blue cooling lanes and recognizable forging chamber. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: Tibanna factory with two pressure tanks and a U-shaped gas transfer pipe. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: holo simulator with broad open oval blue projection canopy in a dark auditorium. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: polymer plant, paired broad dark injection molds and rectangular service bay. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: durasteel forge with two large firebrick rolling lanes and orange hot metal visible. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-185128-51e585-catalog-25.png",
+        "filename": "edit-20261208-185128-51e585-catalog-25.png",
+        "size_bytes": 3763042,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10400,
+      "input_tokens": 1508,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 484
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-185128-51e585-catalog-25.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "36020300-default",
+      "36020300-deepwater",
+      null,
+      null,
+      "37070103-default",
+      "37070103-deepwater",
+      "42010300-default",
+      "42010300-deepwater",
+      "62020300-default",
+      "62020300-deepwater",
+      "63110300-default",
+      "63110300-deepwater"
+    ],
+    "audit": [
+      234,
+      235,
+      248,
+      249,
+      252,
+      253,
+      260,
+      261,
+      320,
+      321,
+      332,
+      333
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      null,
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x509+1536+515",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      234,
+      235,
+      252,
+      253,
+      260,
+      261,
+      320,
+      321,
+      332,
+      333
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: free university campus with wide U-shaped connected wings and a small bright open study court. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: alliance academy, three contiguous cream classroom wings with orange round roof sections. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: particle accelerator, large elongated tube with an electric blue channel and connected endcaps. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: polymer factory with two production molds and two horizontal resin tanks. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: plasma converter with one prominent wide circular glowing violet conversion chamber and short attachments. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: Phrik refinery, wide graphite service hall with two cylindrical refining vessels and a short copper pipe. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-185132-bbe2d8-catalog-26.png",
+        "filename": "edit-20261208-185132-bbe2d8-catalog-26.png",
+        "size_bytes": 3256682,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10404,
+      "input_tokens": 1512,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 488
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-185132-bbe2d8-catalog-26.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "45010100-default",
+      "45010100-deepwater",
+      "51010100-default",
+      "51010100-deepwater",
+      "62010100-default",
+      "62010100-deepwater",
+      "62020100-default",
+      "62020100-deepwater",
+      null,
+      null,
+      "63100100-default",
+      "63100100-deepwater"
+    ],
+    "audit": [
+      274,
+      275,
+      280,
+      281,
+      314,
+      315,
+      318,
+      319,
+      322,
+      323,
+      326,
+      327
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x509+0+512",
+      "512x496+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      null,
+      null,
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      274,
+      275,
+      280,
+      281,
+      314,
+      315,
+      318,
+      319,
+      326,
+      327
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armored steel and graphite. Day. Row 1, columns 1 and 2: early research center using one large roof optical sensor on a slim rectangular lab. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: weapon module assembly workshop with two long dark parallel machining slots and tool arms. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: shield module assembly workshop with two ring under-test assemblies with restrained blue tint. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: proton torpedo component factory with two conspicuous orange cylindrical assembly bays on top. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: drive module factory with three bladed rotors visible side by side in long open roof bays. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: industrial production hall with three broad loading sections and a continuous handling lane. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-190033-f64704-catalog-27.png",
+        "filename": "edit-20261208-190033-f64704-catalog-27.png",
+        "size_bytes": 3307327,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10402,
+      "input_tokens": 1510,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 486
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-190033-f64704-catalog-27.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "72010300-default",
+      "72010300-deepwater",
+      "81810300-default",
+      "81810300-deepwater",
+      "81820300-default",
+      "81820300-deepwater",
+      "81990300-default",
+      "81990300-deepwater",
+      null,
+      null,
+      null,
+      null
+    ],
+    "audit": [
+      349,
+      350,
+      435,
+      436,
+      439,
+      440,
+      447,
+      448,
+      465,
+      466,
+      481,
+      482
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x511+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      null,
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      349,
+      350,
+      435,
+      436,
+      439,
+      440,
+      447,
+      448
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: research center with circular optical chamber to one end of a long low lab wing. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: weapon module workshop with two machined barrel assemblies in parallel fabrication grooves. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: shield module workshop with two visible shallow concentric blue rings side by side. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: proton torpedo component factory, distinctive long orange racks visible in twin recessed slots. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: weapon module factory with wide rectangular floor and three matching mechanical lanes down the roof. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: shield module factory with single large ring and three small fabrication modules arranged around the ring. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-190044-eedc01-catalog-28.png",
+        "filename": "edit-20261208-190044-eedc01-catalog-28.png",
+        "size_bytes": 3294840,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10404,
+      "input_tokens": 1512,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 488
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-190044-eedc01-catalog-28.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "73010100-default",
+      "73010100-deepwater",
+      "81810100-default",
+      "81810100-deepwater",
+      "81820100-default",
+      "81820100-deepwater",
+      "81990100-default",
+      "81990100-deepwater",
+      null,
+      null,
+      "82820100-default",
+      "82820100-deepwater"
+    ],
+    "audit": [
+      351,
+      352,
+      433,
+      434,
+      437,
+      438,
+      445,
+      446,
+      455,
+      456,
+      459,
+      460
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x509+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      null,
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      351,
+      352,
+      433,
+      434,
+      437,
+      438,
+      445,
+      446,
+      459,
+      460
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has flat pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or perspective horizon. Match approved reference CAMERA and painted materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Keep construction functional at 64px. Orbital structures free-floating, no base or floor, all gap areas pure magenta, no ship filling any berth. Day. Row 1, column 1: rebel long twin-rail frigate dock, open middle, pale cream-orange tips. Row 1, column 2: imperial long twin-rail frigate dock, open middle, pale cold gray armored service arms. Row 1, column 3: rebel compact four-corner corvette dock joined by open diamond tethers, cream and orange service clusters. Row 1, column 4: imperial compact rectangular corvette dock, enclosed control pod on one corner, open square berth. Row 2, column 1: orbital repair station with swiveling service tracks around empty open bay, neutral alloy. Row 2, column 2: matching seabed repair dock, empty working area open to magenta, sealed side modules and small support feet. Row 2, column 3: orbital torpedo turret with two short bold launch pods flanking cross-braced gray satellite body. Row 2, column 4: submerged sealed pressure version of dual launch pods and short support feet. Row 3, column 1: orbital point-defense satellite with three heavy radial arms around central turret. Row 3, column 2: same three-arm point defense structure seabed pressure version. Row 3, column 3: orbital hyperspace telescope with prominent broad pale dish on long central frame, compact solar wings. Row 3, column 4: seabed sensor adaptation of telescope with one prominent pressure-rated dish, short supports and no wings.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-190310-9fe785-catalog-29.png",
+        "filename": "edit-20261208-190310-9fe785-catalog-29.png",
+        "size_bytes": 2883679,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10400,
+      "input_tokens": 1508,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 484
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-190310-9fe785-catalog-29.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "85120100-default",
+      null,
+      "85130100-default",
+      null,
+      null,
+      null,
+      "100040100-default",
+      "100040100-deepwater",
+      "100050100-default",
+      "100050100-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      489,
+      491,
+      493,
+      495,
+      505,
+      506,
+      593,
+      594,
+      595,
+      596,
+      597,
+      598
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x509+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      null,
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      489,
+      493,
+      593,
+      594,
+      595,
+      596
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 55px magenta margins. No cell borders, labels, logos, scenery, outside water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte neutral pale gray ceramic and graphite. Day. Row 1, columns 1 and 2: large advanced research center with bright restrained blue hypermatter test ring surrounded by four science wings. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 1, columns 3 and 4: module research center, compact rectangular workshop with three clearly visible prototype pods. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 1 and 2: module hypermatter lab, small mechanical prototype hall sharing a broad bright blue pressure test core on one side. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 2, columns 3 and 4: module alloy lab, small prototype workshop with two distinctly bronze sample furnaces and testing table. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 1 and 2: architectural research center, open rectangular planning yard surrounded by L-shaped connected labs. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile. Row 3, columns 3 and 4: building hypermatter lab, architecture test yard with a prominent blue circular test chamber at one corner. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports, without water tile.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-190737-94524e-catalog-31.png",
+        "filename": "edit-20261208-190737-94524e-catalog-31.png",
+        "size_bytes": 3315653,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10412,
+      "input_tokens": 1520,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 496
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2774,
+    "route": "direct",
+    "filename": "edit-20261208-190737-94524e-catalog-31.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "74020100-default",
+      "74020100-deepwater",
+      "75210100-default",
+      "75210100-deepwater",
+      "75220100-default",
+      "75220100-deepwater",
+      "75230100-default",
+      "75230100-deepwater",
+      "75310100-default",
+      "75310100-deepwater",
+      "75320100-default",
+      "75320100-deepwater"
+    ],
+    "audit": [
+      359,
+      360,
+      363,
+      364,
+      367,
+      368,
+      371,
+      372,
+      375,
+      376,
+      379,
+      380
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      359,
+      360,
+      363,
+      364,
+      367,
+      368,
+      371,
+      372,
+      375,
+      376,
+      379,
+      380
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte neutral pale gray ceramic and graphite. Day. Row 1, columns 1 and 2: building alloy research center, broad survey court with three small bronze test vessels. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 1, columns 3 and 4: subterranean research center, shallow research dome framed by four heavy structural clips. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 1 and 2: underground alloy lab, thick low hexagonal laboratory roof around two amber sample chambers. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 3 and 4: space construction hypermatter research, open skeletal four-sided frame around strong blue science core. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 1 and 2: space construction alloy research, open frame with four gold sample bays. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 3 and 4: compact research lab with three large rectangular glazed roof test rooms and a narrow side passage. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-191242-408129-catalog-35.png",
+        "filename": "edit-20261208-191242-408129-catalog-35.png",
+        "size_bytes": 3653507,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10441,
+      "input_tokens": 1549,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 525
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2776,
+    "route": "direct",
+    "filename": "edit-20261208-191242-408129-catalog-35.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      null,
+      null,
+      null,
+      null,
+      "75430100-default",
+      "75430100-deepwater",
+      "75450100-default",
+      "75450100-deepwater",
+      "75460100-default",
+      "75460100-deepwater",
+      "71010300-default",
+      "71010300-deepwater"
+    ],
+    "audit": [
+      383,
+      384,
+      387,
+      388,
+      395,
+      396,
+      403,
+      404,
+      407,
+      408,
+      340,
+      341
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      null,
+      null,
+      null,
+      "512x512+1536+0",
+      "512x485+0+539",
+      "512x494+512+530",
+      "512x497+1024+527",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      340,
+      341,
+      395,
+      396,
+      403,
+      404,
+      407,
+      408
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: rolling mill, large open roof strip showing three paired metal rollers. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 1, columns 3 and 4: grinding mill, parallel broad toothed crusher wheels in a rectangular frame. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 1 and 2: foundry with central circular metal vessel, small left pouring channel and two triangular exhaust components. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 3 and 4: foundry with three separate overhead casting channels in wide square gray foundry building. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 1 and 2: vanadium forge with two large glowing rectangular heating bays in charcoal industrial roof. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 3 and 4: Beskar smelter, circular vessel set in broad octagonal refractory surround with short rectangular slag chute. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-191250-27cb8c-catalog-36.png",
+        "filename": "edit-20261208-191250-27cb8c-catalog-36.png",
+        "size_bytes": 3612241,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10448,
+      "input_tokens": 1556,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 532
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2776,
+    "route": "direct",
+    "filename": "edit-20261208-191250-27cb8c-catalog-36.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "SEA2L-default",
+      "SEA2L-deepwater",
+      "SEB2L-default",
+      "SEB2L-deepwater",
+      "SEC2L-default",
+      "SEC2L-deepwater",
+      "SED2L-default",
+      "SED2L-deepwater",
+      "SEE2L-default",
+      "SEE2L-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: landing platform, one broad circular bare pad with strong amber concentric marking and tiny access module. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 1, columns 3 and 4: space terminal, two connected circular bare landing pads with amber markings served by a slim terminal spine. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 1 and 2: cargo container depot, distinct three orange rectangular cargo containers arranged beside a small cream handling unit. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 3 and 4: plasma extractor with large violet-centered well and three low angular cream braces. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 1 and 2: solar reflector with two large pale shiny mirrors on a low fixed brace, obvious roof reflectors in both variants. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 3 and 4: solar focus, large shallow radial cream reflector centered on a stand with a single dark receiver. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-191512-992e60-catalog-37.png",
+        "filename": "edit-20261208-191512-992e60-catalog-37.png",
+        "size_bytes": 3376442,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10461,
+      "input_tokens": 1569,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 545
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2777,
+    "route": "direct",
+    "filename": "edit-20261208-191512-992e60-catalog-37.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "81110100-default",
+      "81110100-deepwater",
+      "81120100-default",
+      "81120100-deepwater",
+      "85900100-default",
+      "85900100-deepwater",
+      "86000100-default",
+      "86000100-deepwater",
+      null,
+      null,
+      "33020100-default",
+      "33020100-deepwater"
+    ],
+    "audit": [
+      417,
+      418,
+      421,
+      422,
+      513,
+      514,
+      519,
+      520,
+      200,
+      201,
+      204,
+      205
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      204,
+      205,
+      417,
+      418,
+      421,
+      422,
+      513,
+      514,
+      519,
+      520
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armored steel and graphite. Day. Row 1, columns 1 and 2: landing platform, one broad square bare docking pad bearing clear parallel yellow lines with tiny access node. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 1, columns 3 and 4: cargo container depot, six standardized rectangular cold gray and orange cargo crates on open industrial pallet with small handling unit. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 1 and 2: plasma extractor with violet-centered recessed intake and distinctive angular outer ring. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 2, columns 3 and 4: hyperspace telescope, large pale dish for strong contrast, long narrow orbital frame with two short wings, seabed version with short mounts and sealed receiver, no ground or surrounding water. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 1 and 2: repair station, open orbital C-shaped service frame with light docking arms and empty aperture, deepwater version on sealed legs with empty cavity. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space. Row 3, columns 3 and 4: production hall, one low broad dark roof with three continuous parallel cargo loading rows and broad central lane. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports; pure magenta wherever the structure does not occupy space.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-191525-a12698-catalog-38.png",
+        "filename": "edit-20261208-191525-a12698-catalog-38.png",
+        "size_bytes": 3229712,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10486,
+      "input_tokens": 1594,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 570
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2778,
+    "route": "direct",
+    "filename": "edit-20261208-191525-a12698-catalog-38.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "81110300-default",
+      "81110300-deepwater",
+      "85900300-default",
+      "85900300-deepwater",
+      "86000300-default",
+      "86000300-deepwater",
+      "100060100-default",
+      "100060100-deepwater",
+      "85190100-default",
+      "85190100-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      419,
+      420,
+      516,
+      517,
+      521,
+      522,
+      597,
+      598,
+      505,
+      506,
+      481,
+      482
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x498+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      null
+    ],
+    "acceptedAudit": [
+      419,
+      420,
+      505,
+      506,
+      516,
+      517,
+      521,
+      522,
+      597,
+      598
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte pale cool gray armored steel with graphite details. Day. Row 1, columns 1 and 2: military academy, three teaching wings around a rectangular yard with dark surface lanes. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 1, columns 3 and 4: chemical refinery, recognizable pale square process tanks and prominent looping pipes. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 2, columns 1 and 2: Beskar processing works, three broad cold-gray cooling channels and a dark treatment chamber. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 2, columns 3 and 4: drive module factory, three visible propeller rotors with a low rectangular structure. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 3, columns 1 and 2: two different open freestanding orbital shipyard frames, first a large rectangular twin-rail frigate dock, second a short open square corvette dock; both with large pale bright rail surfaces, don't close the berth with a floor. Both objects are free-floating orbital variants with clear empty berths. Pure magenta wherever the structure does not occupy space. Row 3, columns 3 and 4: shield battery, two broad visually dominant cylindrical blue power cells arranged in one low gray frame. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-191748-2f89d4-catalog-39.png",
+        "filename": "edit-20261208-191748-2f89d4-catalog-39.png",
+        "size_bytes": 3481766,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10464,
+      "input_tokens": 1572,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 548
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2777,
+    "route": "direct",
+    "filename": "edit-20261208-191748-2f89d4-catalog-39.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "51010300-default",
+      "51010300-deepwater",
+      "61030300-default",
+      "61030300-deepwater",
+      "37060103-default",
+      "37060103-deepwater",
+      "82830300-default",
+      "82830300-deepwater",
+      null,
+      "85130300-default",
+      "100020100-default",
+      "100020100-deepwater"
+    ],
+    "audit": [
+      282,
+      283,
+      296,
+      297,
+      248,
+      249,
+      465,
+      466,
+      491,
+      495,
+      587,
+      588
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x501+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      null,
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      248,
+      249,
+      282,
+      283,
+      296,
+      297,
+      465,
+      466,
+      495,
+      587,
+      588
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: Beskar smelter, tall black rectangular refractory chamber with a straight orange metal channel, shaped like a short rectangle with side rails. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 1, columns 3 and 4: high power transformer with exactly three thick square parallel orange transformer coils. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 2, columns 1 and 2: ion sail collector, two big flat dark spread-out sail wings around slender cream center, change to pressure-collector variant for second. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 2, columns 3 and 4: orbital solar collector, central service body and a prominent fan of four flat solar panels with contrast; second is underwater pressure-rated collector version. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 3, columns 1 and 2: fusion reactor, two large blue circular reactors clearly visible within connected cream casings. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space. Row 3, columns 3 and 4: current turbines, two conspicuous low horizontal impellers with floats in first and seabed supports in second. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. Pure magenta wherever the structure does not occupy space.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-191803-f51a8a-catalog-40.png",
+        "filename": "edit-20261208-191803-f51a8a-catalog-40.png",
+        "size_bytes": 3229018,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10481,
+      "input_tokens": 1589,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 565
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2778,
+    "route": "direct",
+    "filename": "edit-20261208-191803-f51a8a-catalog-40.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "26060100-default",
+      "26060100-deepwater",
+      "26070100-default",
+      "26070100-deepwater",
+      null,
+      null,
+      "31910100-default",
+      "31910100-deepwater",
+      "32010100-default",
+      "32010100-deepwater",
+      null,
+      null
+    ],
+    "audit": [
+      174,
+      175,
+      178,
+      179,
+      182,
+      183,
+      192,
+      193,
+      196,
+      197,
+      214,
+      215
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "511x512+1024+1024",
+      null
+    ],
+    "acceptedAudit": [
+      174,
+      175,
+      178,
+      179,
+      192,
+      193,
+      196,
+      197
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte neutral warm grey industrial plating and charcoal details. Day. Row 1, columns 1 and 2: main colony dome, one large transparent dome with clearly visible habitats and four heavy clips. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 1, columns 3 and 4: Laminanium mine, broad square shaft and compact top gantry plus two visibly ore-filled mining bins. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 2, columns 1 and 2: Ilum quarry, recognizable cluster of translucent ice-blue ore in shallow open pit with small hoist. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 2, columns 3 and 4: Vanadium drill, black opening surrounded by a conspicuous circular drilling crown with three braces. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 3, columns 1 and 2: Beskar mine, solid angular octagonal shaft rim, visible graphite ore pieces and short gantry. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 3, columns 3 and 4: underground Ilum mine, ring-shaped collector holding visibly icy crystal deposits. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192037-6960f4-catalog-41.png",
+        "filename": "edit-20261208-192037-6960f4-catalog-41.png",
+        "size_bytes": 3818951,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10483,
+      "input_tokens": 1591,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 567
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2778,
+    "route": "direct",
+    "filename": "edit-20261208-192037-6960f4-catalog-41.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "14010100-default",
+      "14010100-deepwater",
+      "SEA1L-default",
+      "SEA1L-deepwater",
+      "SEB1L-default",
+      "SEB1L-deepwater",
+      "SEE1L-default",
+      "SEE1L-deepwater",
+      "16060100-default",
+      "16060100-deepwater",
+      "SEB1U-default",
+      "SEB1U-deepwater"
+    ],
+    "audit": [
+      21,
+      22,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      51,
+      52
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      21,
+      22,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      51,
+      52
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has solid pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Matte matte warm cream and charcoal with restrained rust orange. Day. Row 1, columns 1 and 2: holo core, one large bright turquoise concentric module and simple square base. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 1, columns 3 and 4: holo complex, three attached hexagonal halls around a recognizable large holographic projection disk. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 2, columns 1 and 2: building alloy laboratory and planning workshop with obvious twin open gold sample furnaces in side wing. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 2, columns 3 and 4: underground research center with one wide and deep recessed roof laboratory cavity with glass roof across it. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 3, columns 1 and 2: hypermatter pump with two large dark piston and pipe assemblies plainly visible. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta. Row 3, columns 3 and 4: Aurodium mine: yellow ore pile clearly visible under a large pressure window in the sealed version, cream transporter rail. First is normal building, second is corresponding deepwater building preserving the visual function with sealed pressure housings and short supports. No illustration of surrounding water—in both variants empty space is pure magenta.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192043-659a93-catalog-42.png",
+        "filename": "edit-20261208-192043-659a93-catalog-42.png",
+        "size_bytes": 3280334,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10482,
+      "input_tokens": 1590,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 566
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2778,
+    "route": "direct",
+    "filename": "edit-20261208-192043-659a93-catalog-42.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "43010100-default",
+      "43010100-deepwater",
+      "44010100-default",
+      "44010100-deepwater",
+      "75330100-default",
+      "75330100-deepwater",
+      "75410100-default",
+      "75410100-deepwater",
+      "61040100-default",
+      "61040100-deepwater",
+      "61170100-default",
+      "61170100-deepwater"
+    ],
+    "audit": [
+      266,
+      267,
+      270,
+      271,
+      383,
+      384,
+      387,
+      388,
+      298,
+      299,
+      306,
+      307
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      266,
+      267,
+      270,
+      271,
+      298,
+      299,
+      306,
+      307,
+      383,
+      384,
+      387,
+      388
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has flat pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and painted materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Keep construction functional at 64px. Day. Row 1, column 1: two broad bright ion sail wings joined by a slender pale cream hub, orbital standard with no foundation. Row 1, column 2: ion collector with two broad gray rectangular collector panels and compact pressure base on short feet. Row 1, column 3: tidal power station, three broad turbine impellers set in square flotation frame. Row 1, column 4: same tidal power station, three obvious turbine impellers on short pressure supports. Row 2, column 1: same tidal power station with three impellers in a square frame on skids. Row 2, column 2: solar mirror: two low horizontally directed silver mirror plates with visible pale reflecting surfaces. Row 2, column 3: sealed solar mirror assembly: two bright horizontal silver plates mounted on low sealed feet. Row 2, column 4: current turbine installation, two wide horizontal impellers with pale compact side flotation hull. Row 3, column 1: same two current turbine impellers in heavy pressure shrouds on short feet. Row 3, column 2: same two strong impellers on industrial support frame. Row 3, column 3: geothermal power plant with huge central heat exchanger and two broad pipes on a low octagonal base. Row 3, column 4: submerged geothermal plant with the same large heat exchanger and two pressure-sealed pipes, short feet.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192332-7fc7a6-catalog-43.png",
+        "filename": "edit-20261208-192332-7fc7a6-catalog-43.png",
+        "size_bytes": 2923156,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10364,
+      "input_tokens": 1472,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 448
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2772,
+    "route": "direct",
+    "filename": "edit-20261208-192332-7fc7a6-catalog-43.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "31010100-default",
+      "31010100-deepwater",
+      "31020100-water",
+      "31020100-deepwater",
+      "31020100-default",
+      "33010100-default",
+      "33010100-deepwater",
+      "33040100-water",
+      "33040100-deepwater",
+      "33040100-default",
+      "90650100-default",
+      "90650100-deepwater"
+    ],
+    "audit": [
+      182,
+      183,
+      186,
+      187,
+      188,
+      200,
+      201,
+      214,
+      215,
+      216,
+      583,
+      584
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      182,
+      183,
+      186,
+      187,
+      188,
+      200,
+      201,
+      214,
+      215,
+      216,
+      583,
+      584
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has flat pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and painted materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Keep construction functional at 64px. Day. Row 1, column 1: Beskar shaft on floating pressure pontoons, bold open center well and compact graphite hoist. Row 1, column 2: standard fallback offshore Laminanium mine, long heavy drilling boom and two pale narrow service platforms. Row 1, column 3: standard Ilum quarry, two blue crystalline deposits in a square mining deck. Row 1, column 4: offshore Cortosis mine with large orange ore pile and a low surrounding flotation frame. Row 2, column 1: standard fallback offshore Vanadium mine, prominent circular drill crown, narrow service outriggers. Row 2, column 2: cryogenic breeding facility, two pale rectangular livestock pens visible from above, central low insulated shed. Row 2, column 3: same two clear fenced pens on twin narrow pontoons. Row 2, column 4: climate controlled breeding facility, two distinct rectangular greenhouse pens sharing small weather module. Row 3, column 1: exotarium with two clear circular habitat domes and visible vegetation inside. Row 3, column 2: wildlife preserve, broad fenced grassy area with scattered vegetation and small observation cabin. Row 3, column 3: long assembly conveyor with four distinctive yellow machine workstations along a central track. Row 3, column 4: sealed deepwater assembly conveyor with four visible machines under pressure glazing.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192333-6ae173-catalog-44.png",
+        "filename": "edit-20261208-192333-6ae173-catalog-44.png",
+        "size_bytes": 3597864,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10356,
+      "input_tokens": 1464,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 440
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2772,
+    "route": "direct",
+    "filename": "edit-20261208-192333-6ae173-catalog-44.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "18060100-water",
+      "SEA1O-default",
+      "SEB1O-default",
+      "SEC1O-water",
+      "SEE1O-default",
+      "21120100-default",
+      "21120100-water",
+      "23020100-default",
+      "24020100-default",
+      "25010300-default",
+      null,
+      null
+    ],
+    "audit": [
+      60,
+      67,
+      70,
+      71,
+      79,
+      90,
+      91,
+      112,
+      128,
+      143,
+      244,
+      245
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "511x512+512+1024",
+      null,
+      null
+    ],
+    "acceptedAudit": [
+      60,
+      67,
+      70,
+      71,
+      79,
+      90,
+      91,
+      112,
+      128,
+      143
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has flat pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and painted materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Keep construction functional at 64px. Day. Row 1, column 1: elongated assembly conveyor, four clearly distinct work cells around horizontal central belt. Row 1, column 2: same four work cells under large transparent pressure roof, viewed from above. Row 1, column 3: hypermatter synthesizer with three pale turquoise chambers and a broad cream structure attached to side floats. Row 1, column 4: pressure adaptation, same glowing three turquoise chambers surrounded by cream sealed piping and short support feet. Row 2, column 1: standard variant of three-chamber cream turquoise synthesizer on narrow skids. Row 2, column 2: Phrik excavation mine with wide dark circular pit, top-view overhead hoist and cream rim. Row 2, column 3: matching deepwater Phrik mine with black shaft clearly visible under unobstructed clear pressure glazing. Row 2, column 4: Kyber mine with abundant very visible angular blue crystal cluster in large cream mining-collar frame. Row 3, column 1: matching deepwater Kyber crystal mine with bright blue crystals under a transparent pressure roof on feet. Row 3, column 2: plasma converter with one conspicuous large flat violet ring set in a pale cream square frame. Row 3, column 3: matching deepwater plasma converter with visible flat violet ring under pressure glass. Row 3, column 4: research lab, two offset large rectangular roof lab windows and a conspicuous white optical sensor at one end.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192609-238d03-catalog-45.png",
+        "filename": "edit-20261208-192609-238d03-catalog-45.png",
+        "size_bytes": 3522854,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10380,
+      "input_tokens": 1488,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 464
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2773,
+    "route": "direct",
+    "filename": "edit-20261208-192609-238d03-catalog-45.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "SEE3L-default",
+      "SEE3L-deepwater",
+      "61020100-water",
+      "61020100-deepwater",
+      "61020100-default",
+      "61110100-default",
+      "61110100-deepwater",
+      null,
+      null,
+      "63010100-default",
+      "63010100-deepwater",
+      "71010100-default"
+    ],
+    "audit": [
+      244,
+      245,
+      288,
+      289,
+      290,
+      302,
+      303,
+      310,
+      311,
+      322,
+      323,
+      338
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x492+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      null,
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      244,
+      245,
+      288,
+      289,
+      290,
+      302,
+      303,
+      322,
+      323,
+      338
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 2048x1536 sheet, EXACT 4 columns by 3 rows, 12 equal 512px square cells. Centers x=256,768,1280,1792 and y=256,768,1280. Each cell has flat pure #FF00FF full-bleed background and 60px magenta margins. No cell borders, labels, logos, scenery, water surface, diorama base, or horizon. Match approved reference CAMERA and painted materials only. Near-vertical orthographic camera at 80 degrees above horizontal, only 10 degrees from vertical. Ground axes parallel to sheet edges. Roof substantially dominates, sides are tiny strips. Keep construction functional at 64px. Day. Row 1, column 1: rebel cream command center with 3 tall narrow low roof control blocks arranged around one amber circular communications plate. Row 1, column 2: same cream command center on two short flotation hulls. Row 1, column 3: sealed deepwater version of same cream control center with two short supports and one prominent amber control plate. Row 1, column 4: imperial steel command center, square low body and conspicuous segmented angular graphite radar panel. Row 2, column 1: same imperial center on pale gray pontoons, no surrounding water. Row 2, column 2: rebel cream game-world module workshop, three clearly visible rectangular assembly lanes and low service roof. Row 2, column 3: same three assembly lanes beneath clear pressure glazing, short feet. Row 2, column 4: rebel cream drive module factory with three circular machine rotors above rectangular manufacturing hall. Row 3, column 1: same factory with clearly visible three rotors under pressure glass on short support legs. Row 3, column 2: imperial long horizontal production shed with four matching narrow cargo roof hatches and orange handling lane. Row 3, column 3: same long horizontal shed with four cream pressure roof hatches and short compact feet. Row 3, column 4: free-floating imperial spacecraft maintenance yard, two long thick bright pale gray rails with empty open space in between, no connecting floor or ship.",
+    "requested": {
+      "size": "2048x1536",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "2048x1536",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192606-13df48-catalog-46.png",
+        "filename": "edit-20261208-192606-13df48-catalog-46.png",
+        "size_bytes": 3103316,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 10374,
+      "input_tokens": 1482,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 458
+      },
+      "output_tokens": 8892,
+      "output_tokens_details": {
+        "image_tokens": 8892,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.2772,
+    "route": "direct",
+    "filename": "edit-20261208-192606-13df48-catalog-46.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial/master-512.png",
+    "cells": [
+      "82010100-default",
+      "82010100-water",
+      "82010100-deepwater",
+      "82010300-default",
+      "82010300-water",
+      "82810100-default",
+      "82810100-deepwater",
+      "82830100-default",
+      "82830100-deepwater",
+      "84800300-default",
+      "84800300-deepwater",
+      "85120300-default"
+    ],
+    "audit": [
+      449,
+      450,
+      451,
+      452,
+      453,
+      455,
+      456,
+      463,
+      464,
+      481,
+      482,
+      491
+    ],
+    "grid": [
+      4,
+      3
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+1536+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512",
+      "512x512+1536+512",
+      "512x512+0+1024",
+      "512x512+512+1024",
+      "512x512+1024+1024",
+      "512x512+1536+1024"
+    ],
+    "acceptedAudit": [
+      449,
+      450,
+      451,
+      452,
+      453,
+      455,
+      456,
+      463,
+      464,
+      481,
+      482,
+      491
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact three columns by two rows of 512px square cells. Pure uniform #FF00FF full-bleed outside structures and generous 65px clear magenta margins. No cell borders, labels, logos, land, surrounding water, or scenery. Match reference camera and painted warm cream, graphite, subtle orange. 80° above horizontal, near overhead orthographic, align to panel axes, roof dominant, thin front fascia. Day. Top left large cream mine with clearly visible cluster of big blue Kyber crystals. Top middle same mine with still clearly visible crystals under large clear pressure window and short supports. Top right large durasteel forge with two glowing long hot metal forming troughs and wide cream housing. Bottom left matching forge with two strongly visible amber troughs under pressure glazing. Bottom center circular deflector shield generator, one wide turquoise ring in a neutral light gray octagonal frame. Bottom right same circular generator with turquoise ring under glass and four short pressure support feet. Always preserve the visible function, especially blue crystals and forge troughs in deepwater.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-192822-89ceb0-catalog-47.png",
+        "filename": "edit-20261208-192822-89ceb0-catalog-47.png",
+        "size_bytes": 1579204,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6745,
+      "input_tokens": 1257,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 233
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-192822-89ceb0-catalog-47.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "61210100-default",
+      "61210100-deepwater",
+      "63110100-default",
+      "63110100-deepwater",
+      "100010100-default",
+      "100010100-deepwater"
+    ],
+    "audit": [
+      310,
+      311,
+      330,
+      331,
+      585,
+      586
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      310,
+      311,
+      330,
+      331,
+      585,
+      586
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact three columns by two rows of 512px square cells. Pure uniform #FF00FF full-bleed outside structures and generous 65px clear magenta margins. No cell borders, labels, logos, land, surrounding water, or scenery. Match reference camera and painted warm cream, graphite, subtle orange. 80° above horizontal, near overhead orthographic, align to panel axes, roof dominant, thin front fascia. Day. Top left: underground Vanadium mine, wide black circular drill crown and three cream utility pods. Top center: deepwater Vanadium mine, same wide drill crown visible in a sealed pressure housing. Top right: underground Beskar mine, broad square graphite shaft opening and short cream roof hoist. Bottom left: deepwater version of the same Beskar mine, broad square shaft still visible through clear pressure casing. Bottom center: offshore Ilum quarry, two cream flotation hulls and a clear cyan crystal excavation in the center. Bottom right: seabed Ilum quarry, clear cyan crystal excavation visible through broad pressure window and three short feet.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-193017-398b0f-catalog-48.png",
+        "filename": "edit-20261208-193017-398b0f-catalog-48.png",
+        "size_bytes": 1732412,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6749,
+      "input_tokens": 1261,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 237
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-193017-398b0f-catalog-48.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "SEE1U-default",
+      "SEE1U-deepwater",
+      "18060100-default",
+      "18060100-deepwater",
+      "SEB1O-water",
+      "SEB1O-deepwater"
+    ],
+    "audit": [
+      57,
+      58,
+      59,
+      61,
+      68,
+      69
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      57,
+      58,
+      59,
+      61,
+      68,
+      69
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact three columns by two rows of 512px square cells. Pure uniform #FF00FF full-bleed outside structures and generous 65px clear magenta margins. No cell borders, labels, logos, land, surrounding water, or scenery. Match reference camera and painted warm cream, graphite, subtle orange. 80° above horizontal, near overhead orthographic, align to panel axes, roof dominant, thin front fascia. Day. Top left: floating offshore Vanadium mine with large dark circular drilling crown between two cream floats. Top center: same Vanadium mine with intact dark drilling crown and sturdy sealed seabed legs. Top right: compact colony café and lounge with circular orange terrace, cream canopy, and small side wing. Bottom left: blue dairy brewery with two blue circular fermenter vats in warm cream industrial shell. Bottom center: same twin blue fermenter vats under pressure glass in a cream housing and short support feet. Bottom right: climate control center with two prominent paired atmospheric turbine discs, cream and graphite low housing.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-193031-3deac7-catalog-49.png",
+        "filename": "edit-20261208-193031-3deac7-catalog-49.png",
+        "size_bytes": 1563252,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6740,
+      "input_tokens": 1252,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 228
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-193031-3deac7-catalog-49.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "SEE1O-water",
+      "SEE1O-deepwater",
+      "22010100-default",
+      "22020100-default",
+      "22020100-deepwater",
+      "23030100-default"
+    ],
+    "audit": [
+      77,
+      78,
+      100,
+      104,
+      105,
+      118
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      77,
+      78,
+      100,
+      104,
+      105,
+      118
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact three columns by two rows of 512px square cells. Pure uniform #FF00FF full-bleed outside structures and generous 65px clear magenta margins. No cell borders, labels, logos, land, surrounding water, or scenery. Match reference camera and painted warm cream, graphite, subtle orange. 80° above horizontal, near overhead orthographic, align to panel axes, roof dominant, thin front fascia. Day. Top left: technology research complex, large shared square research court framed by three differently shaped labs and rooftop dishes. Top center: same research complex under pressure glazing with visible research court and short supports. Top right: surface shaft elevator entrance, broad rectangular black hatch surrounded by warm pale metal and two bold guide rails. Bottom left: pressure sealed top shaft access, same broad rectangular dark hatch and two guide rails on short supports. Bottom center: bottom landing of a shaft elevator, large recessed square sliding elevator doors with two overhead guide rails, distinct from top hatch. Bottom right: seabed bottom elevator landing, square sealed sliding pressure door with two visible guide rails and short pressure legs.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-193233-d16168-catalog-50.png",
+        "filename": "edit-20261208-193233-d16168-catalog-50.png",
+        "size_bytes": 1787759,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6756,
+      "input_tokens": 1268,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 244
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1741,
+    "route": "direct",
+    "filename": "edit-20261208-193233-d16168-catalog-50.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "85800100-default",
+      null,
+      "90100100-default",
+      "90100100-deepwater",
+      "90200100-default",
+      "90200100-deepwater"
+    ],
+    "audit": [
+      509,
+      510,
+      523,
+      524,
+      539,
+      540
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      509,
+      523,
+      524,
+      539,
+      540
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original strategy game sprites, 1536x1024 sheet, exact three columns by two rows of 512px square cells. Pure uniform #FF00FF full-bleed outside structures and generous 65px clear magenta margins. No cell borders, labels, logos, land, surrounding water, or scenery. Match reference camera and painted warm cream, graphite, subtle orange. 80° above horizontal, near overhead orthographic, align to panel axes, roof dominant, thin front fascia. Day. Top left: game factory sprite with three long mechanical assembly lanes connecting short cream workshops, orange tool arms visible from above. Top center: same factory with clearly visible parallel orange assembly lanes under a shallow clear pressure roof. Top right: circular energy shield calibration station with conspicuous blue central test ring and two peripheral parts workshops. Bottom left: deepwater pressure variant of the same circular calibration station with clearly visible bright blue concentric test ring. Bottom center: spacecraft drive equipment factory, three charcoal rotor machines and rail assembly under a broad upper opening. Bottom right: same drive equipment factory with three charcoal rotor bays and transparent pressure glazing, short feet.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-193244-16227b-catalog-51.png",
+        "filename": "edit-20261208-193244-16227b-catalog-51.png",
+        "size_bytes": 1645838,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6749,
+      "input_tokens": 1261,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 237
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.174,
+    "route": "direct",
+    "filename": "edit-20261208-193244-16227b-catalog-51.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      "83810100-default",
+      null,
+      "83820100-default",
+      "83820100-deepwater",
+      "83830100-default",
+      "83830100-deepwater"
+    ],
+    "audit": [
+      467,
+      468,
+      471,
+      472,
+      475,
+      476
+    ],
+    "regions": [
+      "512x512+0+0",
+      "512x512+512+0",
+      "512x512+1024+0",
+      "512x512+0+512",
+      "512x512+512+512",
+      "512x512+1024+512"
+    ],
+    "acceptedAudit": [
+      467,
+      471,
+      472,
+      475,
+      476
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Create original colony strategy game sprites, 1536x1024 sheet, exact three columns by two rows of 512px square cells. Pure uniform #FF00FF full-bleed outside structures with 65px clear magenta margins. No cell borders, labels, logos, land, surrounding water, or scenery. Match reference camera and painted warm cream, graphite, subtle orange. 80° above horizontal, near overhead orthographic, align to panel axes, roof dominant, thin front fascia. Day. TOP LEFT: broad dark research court framed by three differently shaped labs and rooftop dishes, a beige shared roof crossing the upper side. TOP CENTER: the matching technology complex as a sealed undersea facility. The research court is covered by a dark BLUE opaque square pressure roof, with three cream research pods and short support feet. TOP RIGHT EMPTY MAGENTA. BOTTOM LEFT: module fabrication complex, three long dark mechanical assembly lanes connecting short cream workshops, orange robotic tool arms visible from above. BOTTOM CENTER: the matching pressure-rated version, three clearly visible orange assembly-lane silhouettes as opaque orange markings on three individual dark graphite pressure roof strips, outline stays cream. BOTTOM RIGHT EMPTY MAGENTA. No transparent glass or interior references to the background color, only opaque gray and cream surfaces and subtle orange hardware.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/.scratch/building-differentiation/catalog-audit/generated/edit-20261208-193435-2fd8e9-catalog-52.png",
+        "filename": "edit-20261208-193435-2fd8e9-catalog-52.png",
+        "size_bytes": 1366222,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 6782,
+      "input_tokens": 1294,
+      "input_tokens_details": {
+        "image_tokens": 1024,
+        "text_tokens": 270
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1742,
+    "route": "direct",
+    "filename": "edit-20261208-193435-2fd8e9-catalog-52.png",
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel/master-512.png",
+    "cells": [
+      null,
+      "85800100-deepwater",
+      null,
+      null,
+      "83810100-deepwater"
+    ],
+    "audit": [
+      509,
+      510,
+      null,
+      467,
+      468
+    ],
+    "regions": [
+      null,
+      "492x512+532+0",
+      null,
+      null,
+      "512x512+512+512"
+    ],
+    "acceptedAudit": [
+      468,
+      510
     ]
   }
 ]

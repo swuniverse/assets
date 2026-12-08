@@ -14,10 +14,20 @@ def magick(*args):
     return subprocess.check_output(["magick", *map(str, args)])
 
 sources = json.loads((ROOT / "sources.json").read_text())
-results = []
+export_file = ROOT / "exports.json"
+requested = set(sys.argv[1:])
+assert requested <= {source["filename"] for source in sources if not source.get("archived")}
+results = (
+    {item["id"]: item for item in json.loads(export_file.read_text())}
+    if requested and export_file.exists() else {}
+)
 for source in sources:
+    if source.get("archived") or (requested and source["filename"] not in requested):
+        continue
     sheet = ROOT / source["filename"]
-    assert magick(sheet, "-format", "%wx%h", "info:") == b"1536x1024", sheet
+    columns, rows = source.get("grid", [3, 2])
+    assert magick(sheet, "-format", "%wx%h", "info:").decode() == f"{columns*512}x{rows*512}", sheet
+    assert len(source["cells"]) <= columns * rows, sheet
     for cell, prefix in enumerate(source["cells"]):
         if prefix is None:
             continue
@@ -27,7 +37,7 @@ for source in sources:
             day = directory / f"{prefix}-tag.png"
             night = directory / f"{prefix}-nacht.png"
             region = (source["regions"][cell] if "regions" in source
-                      else f"512x512+{cell%3*512}+{cell//3*512}")
+                      else f"512x512+{cell%columns*512}+{cell//columns*512}")
             width, height = map(int, region.split("+")[0].split("x"))
             keyed = magick(sheet, "-crop", region, "+repage", "-alpha", "on",
                            "-fuzz", "15%", "-transparent", "#ff00ff",
@@ -46,7 +56,7 @@ for source in sources:
             alpha = [magick(p, "-depth", "8", "rgba:-")[3::4] for p in (day, night)]
             assert alpha[0] == alpha[1] and len(alpha[0]) == size**2 and min(alpha[0]) == 0 and max(alpha[0]) == 255, prefix
             if size == 256:
-                results.append({"id": prefix, "sha256": {
+                results[prefix] = {"id": prefix, "sha256": {
                     p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (day, night)
-                }})
-(ROOT / "exports.json").write_text(json.dumps(results, indent=2) + "\n")
+                }}
+export_file.write_text(json.dumps(list(results.values()), indent=2) + "\n")

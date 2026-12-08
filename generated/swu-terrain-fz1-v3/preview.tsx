@@ -85,9 +85,23 @@ const selected = (
         if (job) return job;
         const key = id.replace(/-default$/, '');
         const family = production.find((entry) => entry.key === key);
-        if (!family || id !== `${key}-default`)
+        if (id !== `${key}-default`)
           throw new Error(`Unknown preview job: ${id}`);
-        return { ...family, id, environment: 'default' as const };
+        if (family) return { ...family, id, environment: 'default' as const };
+        if (
+          !/^\d+$/.test(key) ||
+          !TERRAIN_BUILDING_ART_SOURCE.registry[key]?.default
+        )
+          throw new Error(`Unknown preview job: ${id}`);
+        return {
+          id,
+          key,
+          ids: [Number(key)],
+          name: key,
+          environment: 'default' as const,
+          pilot: false,
+          status: 'approved',
+        };
       })
     : production
 )
