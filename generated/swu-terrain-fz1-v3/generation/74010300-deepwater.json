@@ -1,0 +1,40 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Use case: stylized-concept. Asset type: transparent 64px strategy-game facility sprite, FZ1 painterly pre-rendered 3D style. Supplied image is the existing Forschungszentrum Stufe III reference for function and material style. Create a 1536x1024 sheet with EXACTLY TWO versions of ONE building: DAY in LEFT 768x1024 cell, NIGHT in RIGHT cell. Camera: steep orthographic top-front, approximately 65-70 degrees; broad roof surfaces dominate, shallow visible front sides, no horizon, no isometric rotation. Both versions IDENTICAL size, position, geometry, silhouette and camera, centered at x384/1152,y512, max COMPLETE object bounds 480x600px including every appendage. Keep at least 140px EMPTY MAGENTA on both horizontal sides of each cell. Reduce the entire facility uniformly to retain these margins; never touch the central x768 boundary. Materials: pale neutral-gray angular steel, graphite inserts, very few red status lamps; no beige tint. Broad matte clearly readable main shapes, restrained functional machinery, no tiny noisy greebles. Day soft upper-left daylight, night muted neutral-blue illumination and sparse practical lights, readable roofs and outer edges. Background outside and inside ALL openings is uniform PURE MAGENTA #FF00FF, no gradients, no water texture, no ground scenery, no stars, no planets, no parked ships, no text, labels, grid, checkerboard or shadow on backdrop. Create a purpose-designed DEEP-SEA VERSION of Forschungszentrum Stufe III. Preserve recognizable core function from reference while redesigning it as a sealed pressure-resistant underwater installation: closed rounded/angular pressure hulls, broad reinforced viewing/inspection windows where appropriate, compact seabed anchoring skids, short pressure-lock collars, sealed connecting tubes and protected original working equipment. No open-air courtyard, exposed living terrace, ordinary pedestrian door, cloth awning, ground street, flying space-satellite silhouette or surface flotation pontoon. ALL dry living, cultivation, recreation and storage spaces are completely enclosed under continuous pressure-resistant roofs or strongly ribbed pressure-glass covers. No uncovered dry soil, farm beds, sports courts, plazas or terrestrial work yards. Aquaculture may have wet marine pens, with all dry service rooms sealed. Habitat and research interiors are visibly enclosed in dedicated pressure hulls; production machinery is protected but its primary functional form remains distinct; docks retain an open WET maintenance berth surrounded by pressure-tight service pods. Function: Forschungszentrum Stufe III. Entire subject isolated on magenta; do NOT draw water, bubbles, ocean floor, rocks, fish or scenery. This is the building asset only, with underwater functionality conveyed by structure. Keep core function large and legible at 64px. Keep supporting float hulls compact and low-profile; the recognizable core equipment must dominate the silhouette. Pure magenta is reserved for backing only; any functional violet glow must be blue-violet and clearly distinct from the magenta key. NO separator line, cell outline, frame or border anywhere: the entire 1536x1024 backing is one uninterrupted flat magenta sheet, including the space between both facilities.",
+  "requested": {
+    "size": "1536x1024",
+    "quality": "low",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "1536x1024",
+    "quality": "low",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261208-092710-790673-74010300-deepwater.png",
+      "filename": "edit-20261208-092710-790673-74010300-deepwater.png",
+      "size_bytes": 1654151,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 1063,
+    "input_tokens": 905,
+    "input_tokens_details": {
+      "image_tokens": 256,
+      "text_tokens": 649
+    },
+    "output_tokens": 158,
+    "output_tokens_details": {
+      "image_tokens": 158,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.01,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-fz1-refresh/sprites/74010300-tag.png"
+}

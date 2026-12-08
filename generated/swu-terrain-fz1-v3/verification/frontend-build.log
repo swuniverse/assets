@@ -1,0 +1,42 @@
+vite v8.3.5 building client environment for production...
+transforming...
+Found 1 warning while optimizing generated CSS:
+
+[2m│   }[22m
+[2m│ }[22m
+[2m│[22m @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Share+Tech+Mono&display=swap');
+[2m┆[22m        [33m[2m^--[22m @import rules must precede all rules aside from @charset and @layer statements[39m
+[2m┆[22m
+[2m│ :root {[22m
+[2m│   --space-3xs: 2px;[22m
+
+✓ 1252 modules transformed.
+rendering chunks...
+computing gzip size...
+apps/frontend/dist/index.html                                       1.25 kB │ gzip:   0.50 kB
+apps/frontend/dist/assets/index-DmUhklZw.css                      167.73 kB │ gzip:  27.05 kB
+apps/frontend/dist/assets/webworkerAll-CJ7c0IXv.js                  0.05 kB │ gzip:   0.06 kB
+apps/frontend/dist/assets/getTextureBatchBindGroup-DkjkYehL.js      0.34 kB │ gzip:   0.27 kB
+apps/frontend/dist/assets/Cache-svbh6Czw.js                         1.10 kB │ gzip:   0.56 kB
+apps/frontend/dist/assets/canvasUtils-DBUeDDO5.js                   6.19 kB │ gzip:   2.09 kB
+apps/frontend/dist/assets/getTexelRangeRects-B1H3kd-H.js           11.44 kB │ gzip:   3.01 kB
+apps/frontend/dist/assets/init-B90uE2Be.js                         15.40 kB │ gzip:   4.73 kB
+apps/frontend/dist/assets/GCManagedHash-C1eGSCTd.js                19.31 kB │ gzip:   6.27 kB
+apps/frontend/dist/assets/Filter-Bcqzw_Tg.js                       42.29 kB │ gzip:  12.12 kB
+apps/frontend/dist/assets/browserAll-3K1ZR2RS.js                   43.57 kB │ gzip:  11.29 kB
+apps/frontend/dist/assets/RenderTargetSystem--1Bn59RW.js           59.85 kB │ gzip:  16.82 kB
+apps/frontend/dist/assets/GraphicsContext-Cbcza6-7.js              62.27 kB │ gzip:  20.81 kB
+apps/frontend/dist/assets/CanvasPool-BIGzTWqG.js                   75.48 kB │ gzip:  24.67 kB
+apps/frontend/dist/assets/index-CUn9bu88.js                     3,506.18 kB │ gzip: 990.42 kB
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 18.56s
+[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 17.3s of this 18.6s build (93%).
+The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - plugin vite:prepare-out-dir renderStart (89%, 16.5s, 1 call)
+Additional callback time came from callbacks under 1s.
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.

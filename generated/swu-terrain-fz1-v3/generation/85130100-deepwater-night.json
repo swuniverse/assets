@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Change ONLY the lighting of this supplied facility to NIGHT. Keep EXACTLY the same geometry, silhouette, size, position, camera and ALL parts, roofs, rails, windows, antennas, doors, hulls and decks at exactly their existing coordinates. Do not move, resize or redesign anything. Preserve the 768x1024 canvas and uniform pure MAGENTA #FF00FF backdrop exactly, including all gaps. Use soft restrained neutral-blue night illumination with a few small practical warm or faction-colored status lamps in existing locations. Keep the broad roofs and main function legible at 64px. No new equipment, no extra windows, no new panels, no scene, no water, no text and no glow or shadow on the background. This is a precise day-to-night lighting edit for a matching game sprite, not a fresh interpretation.",
+  "requested": {
+    "size": "768x1024",
+    "quality": "high",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "768x1024",
+    "quality": "high",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261208-100814-5004be-85130100-deepwater-night-corre.png",
+      "filename": "edit-20261208-100814-5004be-85130100-deepwater-night-corre.png",
+      "size_bytes": 703190,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 5756,
+    "input_tokens": 941,
+    "input_tokens_details": {
+      "image_tokens": 768,
+      "text_tokens": 173
+    },
+    "output_tokens": 4815,
+    "output_tokens_details": {
+      "image_tokens": 4815,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.1515,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/generation/85130100-deepwater-day-edit-20261208-095642-91dc2a-85130100-deepwater.png",
+  "daySource": "edit-20261208-095642-91dc2a-85130100-deepwater.png"
+}

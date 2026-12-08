@@ -1,0 +1,89 @@
+{
+  "id": "85130300-default",
+  "source": "edit-20261207-224625-ad7f27-85130300-default.png",
+  "nightInput": {
+    "source": "edit-20261207-224625-ad7f27-85130300-default.png",
+    "region": "768x1024+768+0"
+  },
+  "sourceBounds": [
+    [
+      680,
+      615,
+      47,
+      169
+    ],
+    [
+      681,
+      615,
+      46,
+      169
+    ]
+  ],
+  "originalCellBounds": [
+    [
+      680,
+      615,
+      47,
+      169
+    ],
+    [
+      681,
+      615,
+      40,
+      169
+    ]
+  ],
+  "sheetLineCleanup": {
+    "tag": {
+      "method": "isolated-uniform-neutral-lines-and-single-pixels-in-cell-border",
+      "removedPixels": 0,
+      "columns": [],
+      "singlePixels": []
+    },
+    "nacht": {
+      "method": "isolated-uniform-neutral-lines-and-single-pixels-in-cell-border",
+      "removedPixels": 0,
+      "columns": [],
+      "singlePixels": []
+    }
+  },
+  "nightTranslation": [
+    6,
+    0
+  ],
+  "targetExtent": 208,
+  "dayNightSilhouetteIoU": 1.0,
+  "originalSizeRatio": 1.0,
+  "outputBounds": [
+    [
+      208,
+      184,
+      24,
+      36
+    ],
+    [
+      208,
+      184,
+      24,
+      36
+    ]
+  ],
+  "nightLighting": {
+    "method": "day-geometry-with-model-night-brightness-and-lamps",
+    "rawNightSilhouetteIoU": 0.9290762554246745,
+    "sourceMetricStage": "aligned-keyed-resized-256px-before-relighting",
+    "nightBrightnessScale": 0.5127,
+    "nightChannelGains": [
+      0.4615,
+      0.5127,
+      0.5896
+    ],
+    "ambientShadowLift": [
+      12,
+      15,
+      22
+    ],
+    "modelLampPixels": 68,
+    "dayNightAlphaIdentical": true
+  }
+}

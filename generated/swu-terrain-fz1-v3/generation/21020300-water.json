@@ -1,0 +1,40 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Use case: precise-object-edit. Supplied image is EDIT TARGET: an Imperial floating Nerf animal-breeding installation that was incorrectly drawn with two swimming pools. Replace BOTH pool openings with DRY RAISED ANIMAL PADDOCKS for land mammals: dry tan-gray deck floors, low metal fences, a shallow roof shelter over part of each pen, one small feed trough. These are dry land-animal enclosures above water on the existing dedicated buoyant hulls. NO swimming pools, no blue water trays, no fish basins, no aquaculture. No visible animals needed. Preserve the pale-gray angular central service hall, graphite vents, current structural floating hulls, short connecting bridges, FZ1 painterly pre-rendered game style and steep orthographic top-front 65-70 degree camera. Produce a 1536x1024 sheet with exactly TWO versions of the corrected facility, day LEFT and night RIGHT in equal 768x1024 cells, center each at x384/1152,y512, full subject fits in 610x650 pixels with empty margins. EXACT identical geometry, scale, silhouette, location and camera between versions. Day soft upper-left light, night muted neutral-blue lighting and a few small practical lamps. Pure flat magenta #FF00FF outside and through all gaps; no water background, ground scenery, text, grid, external cast shadows or checkerboard.",
+  "requested": {
+    "size": "1536x1024",
+    "quality": "high",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "1536x1024",
+    "quality": "high",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261207-225137-f1dc1b-21020300-water-dry-paddocks.png",
+      "filename": "edit-20261207-225137-f1dc1b-21020300-water-dry-paddocks.png",
+      "size_bytes": 1476319,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 6035,
+    "input_tokens": 547,
+    "input_tokens_details": {
+      "image_tokens": 256,
+      "text_tokens": 291
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.1681,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/generation/21020300-water-pool-edit-reference.png"
+}

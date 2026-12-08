@@ -1,0 +1,314 @@
+{
+  "url": "http://localhost:5173/@fs/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/preview.html",
+  "fields": [
+    {
+      "label": "Feld 1",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tC410.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/11010100-water-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 1",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nC410.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/11010100-water-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 2",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tC119.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/13010100-default-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 2",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nC119.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/13010100-default-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 3",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tC119.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/13010300-default-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 3",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nC119.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/13010300-default-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 4",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tC410.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/21020300-water-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 4",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nC410.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/21020300-water-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 5",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/U401.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/73010100-deepwater-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 5",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/U401.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/73010100-deepwater-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 6",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85120100-default-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 6",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85120100-default-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 7",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85120300-default-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 7",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85120300-default-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 8",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85130100-default-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 8",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85130100-default-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 9",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/tOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85130300-default-tag.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    },
+    {
+      "label": "Feld 9",
+      "width": 64,
+      "height": 64,
+      "images": [
+        {
+          "src": "/assets/generated/SWUfields/nOO10.png",
+          "width": 150,
+          "height": 150
+        },
+        {
+          "src": "/assets/generated/swu-terrain-fz1-v3/sprites/85130300-default-nacht.png",
+          "width": 256,
+          "height": 256
+        }
+      ]
+    }
+  ],
+  "imageCount": 36,
+  "allImagesLoaded": true,
+  "groundShadows": 4
+}

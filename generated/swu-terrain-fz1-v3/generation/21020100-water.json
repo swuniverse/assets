@@ -1,0 +1,40 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Use case: stylized-concept. Asset type: transparent 64px strategy-game facility sprite, FZ1 painterly pre-rendered 3D style. Supplied image is the existing Aqua-Zuchtanlage reference for function and material style. Create a 1536x1024 sheet with EXACTLY TWO versions of ONE building: DAY in LEFT 768x1024 cell, NIGHT in RIGHT cell. Camera: steep orthographic top-front, approximately 65-70 degrees; broad roof surfaces dominate, shallow visible front sides, no horizon, no isometric rotation. Both versions IDENTICAL size, position, geometry, silhouette and camera, centered at x384/1152,y512, max object bounds 610x650px with large blank margins. Materials: warm cream rounded alloy and duracrete, dark slate equipment inserts, muted rust-orange details. Broad matte clearly readable main shapes, restrained functional machinery, no tiny noisy greebles. Day soft upper-left daylight, night muted neutral-blue illumination and sparse practical lights, readable roofs and outer edges. Background outside and inside ALL openings is uniform PURE MAGENTA #FF00FF, no gradients, no water texture, no ground scenery, no stars, no planets, no parked ships, no text, labels, grid, checkerboard or shadow on backdrop. Create a purpose-designed WATER VERSION of Aqua-Zuchtanlage. Preserve the recognizable primary functional equipment and family identity from the reference, but redesign the supporting structure for a water field: clearly visible engineered buoyant pontoons/float hulls, compact elevated service decks, short connecting bridges with EMPTY OPEN GAPS, mooring/anchoring couplings and appropriate water intake or submerged working equipment where the building function requires it. This is a coherent waterborne facility, not a ground building pasted onto a generic platform. NO dirt, rock island, paving slab on water, garden ground or terrain background. Dry residential spaces or animal enclosures are above water on dedicated buoyant hulls; water breeding facilities use recognizable water pens; mining uses sealed drilling hulls/intakes; power facilities retain their recognizable collectors/turbines. Function: Aqua-Zuchtanlage. Avoid making every facility the same pontoon compound. Keep primary functional form large and legible at 64px, do not shrink it to make room for long thin decorative extensions. Keep supporting float hulls compact and low-profile; the recognizable core equipment must dominate the silhouette. Pure magenta is reserved for backing only; any functional violet glow must be blue-violet and clearly distinct from the magenta key.",
+  "requested": {
+    "size": "1536x1024",
+    "quality": "low",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "1536x1024",
+    "quality": "low",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261208-004118-be5c27-21020100-water.png",
+      "filename": "edit-20261208-004118-be5c27-21020100-water.png",
+      "size_bytes": 1287597,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 936,
+    "input_tokens": 778,
+    "input_tokens_details": {
+      "image_tokens": 256,
+      "text_tokens": 522
+    },
+    "output_tokens": 158,
+    "output_tokens_details": {
+      "image_tokens": 158,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.0094,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-fz1-bestand-refresh/sprites/21020100-tag.png"
+}

@@ -1,0 +1,12 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const file = path.join(__dirname, 'inventory.json');
+const inventory = JSON.parse(fs.readFileSync(file, 'utf8'));
+const [id, status] = process.argv.slice(2);
+if (!['pending', 'needs-regeneration', 'exported', 'approved'].includes(status)) throw new Error('Invalid status');
+const item = inventory.jobs.find((job) => job.id === id);
+if (!item) throw new Error('Unknown job');
+if (status === 'approved' && item.status !== 'exported') throw new Error('Only technically verified exports may be approved');
+item.status = status;
+fs.writeFileSync(file, JSON.stringify(inventory, null, 2) + '\n');
+console.log(JSON.stringify({ id, status }));

@@ -1,0 +1,13 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
+const root = __dirname;
+const id = process.argv[2];
+if (!/^[A-Z0-9]+-(default|water|deepwater)$/.test(id)) throw new Error('Invalid artwork ID');
+const record = JSON.parse(fs.readFileSync(path.join(root, 'generation', `${id}.json`), 'utf8'));
+const sheet = record.images[0].file_path;
+const daySource = path.basename(sheet);
+const reference = path.join(root, 'generation', `${id}-day-${daySource}`);
+execFileSync('magick', [sheet, '-crop', '768x1024+0+0', '+repage', reference]);
+const prompt = 'Change ONLY the lighting of this supplied facility to NIGHT. Keep EXACTLY the same geometry, silhouette, size, position, camera and ALL parts, roofs, rails, windows, antennas, doors, hulls and decks at exactly their existing coordinates. Do not move, resize or redesign anything. Preserve the 768x1024 canvas and uniform pure MAGENTA #FF00FF backdrop exactly, including all gaps. Use soft restrained neutral-blue night illumination with a few small practical warm or faction-colored status lamps in existing locations. Keep the broad roofs and main function legible at 64px. No new equipment, no extra windows, no new panels, no scene, no water, no text and no glow or shadow on the background. This is a precise day-to-night lighting edit for a matching game sprite, not a fresh interpretation.';
+console.log(JSON.stringify({ id, daySource, reference, prompt }));

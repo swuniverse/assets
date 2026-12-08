@@ -1,0 +1,153 @@
+[
+  {
+    "model": "gpt-image-2",
+    "prompt": "Original game sprites, 1536x1024 contact sheet of 6 isolated buildings in fixed equal 512px cells (3 columns, 2 rows), center each with wide empty margins. Flat pure magenta background including gaps. Match supplied game's steep orthographic 65\u201370 degrees, painted matte grey Imperial steel, restrained red accents, no scenery or text. All daytime. Top left: spaceport, huge tandem square dark landing pads with clear white pad outlines beside a small long terminal. Top middle: life support, one huge spherical dome with a short utility annex. Top right: compact command outpost, one asymmetrical fortified block and broad radar dish. Bottom left: weapon module factory, wide horizontal shed with open front and large parallel assembly bays. Bottom middle: shield module factory, octagonal low building dominated by a circular blue coil testing chamber, no side halls. Bottom right: research center, elongated narrow laboratory with a single massive rectangular optical instrument at one end. Every footprint distinct.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-112232-ff2d1e-imperial-pilot.png",
+        "filename": "edit-20261208-112232-ff2d1e-imperial-pilot.png",
+        "size_bytes": 1629702,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 5951,
+      "input_tokens": 463,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 207
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1677,
+    "route": "direct",
+    "filename": "edit-20261208-112232-ff2d1e-imperial-pilot.png",
+    "reference": "../swu-fz1-bestand-refresh/sprites/81010300-tag.png",
+    "cells": [
+      "81120300-default",
+      "12020300-default",
+      null,
+      "82810300-default",
+      "82820300-default",
+      "73010300-default"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Style from reference only: original game sprite, orthographic 65-70 degree high view, matte warm cream sci-fi concrete, charcoal mechanical parts and small rust-orange accents. 1536x1024 exactly 3 columns by 2 rows, 512px cells and pure flat #ff00ff everywhere outside subject, wide empty gutters, no text. Top left original scientific research laboratory building: elongated asymmetric rectangular research hall with a prominent dark rectangular optical instrument at one end, no dome. Top middle same facility adapted for deep ocean seabed: elongated sealed pressure lab with rectangular sensor at one end and low supports, dry sprite no surrounding water or terrain. Other four cells blank pure magenta. Daylight both cells.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-112318-cd0506-rebel-lab.png",
+        "filename": "edit-20261208-112318-cd0506-rebel-lab.png",
+        "size_bytes": 855996,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 5895,
+      "input_tokens": 407,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 151
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1674,
+    "route": "direct",
+    "filename": "edit-20261208-112318-cd0506-rebel-lab.png",
+    "reference": "../swu-fz1-bestand-refresh/sprites/81010100-tag.png",
+    "cells": [
+      "72010100-default",
+      "72010100-deepwater"
+    ]
+  },
+  {
+    "model": "gpt-image-2",
+    "prompt": "Six different original imperial sci-fi seabed buildings for a game, 1536x1024 exactly 3 columns by 2 rows, 512px square cells. Each isolated on pure flat magenta, generous gutters. Match reference painted matte grey, steep 65\u201370\u00b0 orthographic view, sparse red accents. Sealed pressure housings, short seabed supports, no surrounding seabed, bubbles, scenery, lettering or water. All daytime with soft directional light. Top left spaceport: two large empty rectangular docking platforms and a small pressure terminal. Top middle life support: broad spherical pressure dome with one tiny pump annex. Top right outpost: compact asymmetric command block with bold sonar dish. Bottom left weapons module factory: broad horizontal enclosed manufacturing shed with clearly visible parallel assembly-bay doors. Bottom middle shield module factory: octagonal low unit with dominant circular blue coil under pressure glazing. Bottom right research laboratory: long narrow sealed hull with rectangular optical equipment at one end. Keep clear functional silhouettes.",
+    "requested": {
+      "size": "1536x1024",
+      "quality": "high",
+      "n": 1,
+      "format": "png"
+    },
+    "applied": {
+      "size": "1536x1024",
+      "quality": "high",
+      "background": null,
+      "output_format": "png"
+    },
+    "images": [
+      {
+        "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261208-112350-bef355-imperial-deepwater.png",
+        "filename": "edit-20261208-112350-bef355-imperial-deepwater.png",
+        "size_bytes": 1504569,
+        "mime_type": "image/png"
+      }
+    ],
+    "usage": {
+      "total_tokens": 5953,
+      "input_tokens": 465,
+      "input_tokens_details": {
+        "image_tokens": 256,
+        "text_tokens": 209
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      }
+    },
+    "cost_usd_estimated": 0.1677,
+    "route": "direct",
+    "filename": "edit-20261208-112350-bef355-imperial-deepwater.png",
+    "reference": "../swu-terrain-fz1-v3/sprites/81010300-deepwater-tag.png",
+    "cells": [
+      "81120300-deepwater",
+      "12020300-deepwater",
+      null,
+      "82810300-deepwater",
+      "82820300-deepwater",
+      "73010300-deepwater"
+    ],
+    "regions": [
+      "480x476+20+20",
+      "480x476+527+20",
+      "480x476+1035+20",
+      "480x476+20+523",
+      "480x476+527+523",
+      "480x476+1035+523"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "complete": true,
+  "checks": [
+    {
+      "name": "frontend-vitest",
+      "command": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--config",
+        "apps/frontend/vite.config.mts",
+        "--maxWorkers=4",
+        "--reporter=default",
+        "--reporter=json",
+        "--outputFile=/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/verification/frontend-vitest.json"
+      ],
+      "started": "2026-12-08T09:38:22.824501+00:00",
+      "finished": "2026-12-08T09:39:29.058500+00:00",
+      "exitCode": 0,
+      "log": "assets/generated/swu-terrain-fz1-v3/verification/frontend-vitest.log"
+    },
+    {
+      "name": "frontend-typecheck",
+      "command": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--build",
+        "apps/frontend/tsconfig.json",
+        "--pretty",
+        "false"
+      ],
+      "started": "2026-12-08T09:39:29.059156+00:00",
+      "finished": "2026-12-08T09:39:43.725588+00:00",
+      "exitCode": 0,
+      "log": "assets/generated/swu-terrain-fz1-v3/verification/frontend-typecheck.log"
+    },
+    {
+      "name": "frontend-build",
+      "command": [
+        "node",
+        "node_modules/vite/bin/vite.js",
+        "build",
+        "--config",
+        "apps/frontend/vite.config.mts"
+      ],
+      "started": "2026-12-08T09:39:43.726398+00:00",
+      "finished": "2026-12-08T09:40:02.608156+00:00",
+      "exitCode": 0,
+      "log": "assets/generated/swu-terrain-fz1-v3/verification/frontend-build.log"
+    },
+    {
+      "name": "core-diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "started": "2026-12-08T09:40:02.609645+00:00",
+      "finished": "2026-12-08T09:40:02.729599+00:00",
+      "exitCode": 0,
+      "log": "assets/generated/swu-terrain-fz1-v3/verification/core-diff-check.log"
+    },
+    {
+      "name": "assets-diff-check",
+      "command": [
+        "git",
+        "-C",
+        "assets",
+        "diff",
+        "--check"
+      ],
+      "started": "2026-12-08T09:40:02.729927+00:00",
+      "finished": "2026-12-08T09:40:02.766104+00:00",
+      "exitCode": 0,
+      "log": "assets/generated/swu-terrain-fz1-v3/verification/assets-diff-check.log"
+    }
+  ]
+}

@@ -1,0 +1,2518 @@
+{
+  "complete": true,
+  "scope": "current",
+  "productionJobs": 251,
+  "checkedJobs": 251,
+  "jobs": [
+    {
+      "id": "11010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "488262f09b380e84b3800872e4bfca55e34905de50a24a34717bc4725dcbd4d0",
+        "sprites-nacht": "acb9d33289e336a1058b4cc6fc1df1dba626160169be0474e4eff72ae65baf9a",
+        "masters-tag": "4c31c6ed93abe4cac30663ba59081b0dac7b66be488d1518711989d8e18f08f4",
+        "masters-nacht": "00999f30c48229ef75732c1bd5e4e16d51d97d415e4bb6094308d6cd05975b2e"
+      },
+      "sourceNightIoU256": 0.9967956325658676
+    },
+    {
+      "id": "11010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "bd28007ad0f7e8ed244d7f493f6d12554956093e56437553f37d11caa626b378",
+        "sprites-nacht": "a4d1046144a5febaf010a6c8b32fa0dfa5936d602a768826606d4d8b46a77559",
+        "masters-tag": "0d6a4708aeaa1a1e2d48cd5a2f5d493f0b52cc5ca5d1a9347f06d8aca6b37681",
+        "masters-nacht": "2928a63159b2c11bf43e845b76b93e4b6e6076aed994989816ada7f66ea43fc6"
+      },
+      "sourceNightIoU256": 0.996821546568525
+    },
+    {
+      "id": "11910100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a4d27f4ec11c09ee5ce6a1fdc467b5bd2391cd4fda2ad65c41591d9bab072714",
+        "sprites-nacht": "47e1ae1770748c21b09157a21610500d7126c53a55ba11da13986b1b26b997fc",
+        "masters-tag": "3f7fd666c0a8619a5d63d39e263b7f2bdae8c747899ab506c77608792d3f54ce",
+        "masters-nacht": "184cdf993b1ce3ec141e1357a8023e8b0925ab5f07de8a223623dab37910a62e"
+      },
+      "sourceNightIoU256": 0.98653962492438
+    },
+    {
+      "id": "11910300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6b1cc34d48aff20e0950008d7a72dd75482c4e6e82c11b98c92ed1ed9f74ad0e",
+        "sprites-nacht": "d101e07418592ad7fd461e9e66f64d2b5ca873ec168de913be94705eca136628",
+        "masters-tag": "e948e7c8364d5b2dbab843b8221266354f92b57abb80da690c67132343996db5",
+        "masters-nacht": "e7309d12be434adf71bd970889599d5cddb5619469b6d1bc3c6f2086e9df60b0"
+      },
+      "sourceNightIoU256": 0.9921214965803943
+    },
+    {
+      "id": "12010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "8efc0d9bbe6ad660fbbdbcf866d29a9b013a29ed45154338df729fbe9aec99b7",
+        "sprites-nacht": "ea44a9117d9d2d82519fd3e22f924bd8e0b5f0bb7e1241c55ae44b36ae4fe3de",
+        "masters-tag": "d24391f57495b7f3ae400168cb073e28b82feca507c8f1dbb6e32012c0a749f1",
+        "masters-nacht": "b9c03261b9b796cdd0df1cd48cde78cdaa1cb63f85403381dd804a748d0c4d41"
+      },
+      "sourceNightIoU256": 0.9962926202709015
+    },
+    {
+      "id": "12010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "aa8bb12f3c6e8686864191c36414977375efda263293de368c05aa134eb207db",
+        "sprites-nacht": "67c6eb390be6ae4477461dbc9eba76c0d04b12d3bb1bdcb144e01f871d3ff046",
+        "masters-tag": "f04cafbbdf00919d202e0082e924a622330147363e87374f7af0f7a4ba4dc209",
+        "masters-nacht": "0f5231a0e88165319fb82a1043c66ecf0c0a28ded2814459ed2268f809d328b3"
+      },
+      "sourceNightIoU256": 0.9956951891851069
+    },
+    {
+      "id": "12020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b2d1fa3905535842046960abfb97841374dec06f3e1f3af44c1df521075b0ece",
+        "sprites-nacht": "370e365fbaf702b9af9a9c3d793296afc0cc7407ca5f4f0aaf0f3d9bb3847c3e",
+        "masters-tag": "d8b4d99dc491c8b3506225db83a89a9c6337a0159a6968075032c5e232a2b071",
+        "masters-nacht": "0ed208b3bb2122f3a2988b3971ffbccfba8f3ecb6179b74d30ffada820e74974"
+      },
+      "sourceNightIoU256": 0.9946836601767419
+    },
+    {
+      "id": "12020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1debbe3ae4e2cb48ca4b6c42daa2ce947cd6e23dcdc054ce13313e090e2c1d2d",
+        "sprites-nacht": "e6fec06ea8c4f94a123f413df082f53c87d96ca63a684e16a0ea7d3bebead11d",
+        "masters-tag": "0d02253945a48df6f474e80cf757b3e03c605b2ab5470413ed256cd582eb59cb",
+        "masters-nacht": "ed18bc2d5a20099d6015ed84b896c94bd71a3e52da21f13dc76c6f933f34f42b"
+      },
+      "sourceNightIoU256": 0.9973596601997474
+    },
+    {
+      "id": "13010100-default",
+      "pixelHashes": {
+        "sprites-tag": "7d272098feb4258d5a21d321a77b82f14209a3ccaab43a36b5298a150aa47954",
+        "sprites-nacht": "e873f8fee8c02d8dfbce52ccf9ebbb6c54ee28c38949eb5f8f6e4e421a64c124",
+        "masters-tag": "e9b999c128bd06099cec5d224fd174d0db29b06eb934b4e0ae8631726c59b246",
+        "masters-nacht": "668cd67e0fa768d3ffab1703a6cf575a7f03e945c089eb229da394ae5b61f832"
+      },
+      "sourceNightIoU256": 0.9965164225792692
+    },
+    {
+      "id": "13010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7f35c0f029e2c07334875ed5ab7242dc4c8df000a3b1d765f6bf9ebc51e58f8e",
+        "sprites-nacht": "e51b3afea5339cc94c8ef171df04c3211fb1c0688d90beb3d61b2f2c26ae7e21",
+        "masters-tag": "b72d6eeac55d274526ed765e84bdf78f3cb6dd464960a85e2f6ebf46afe3dea2",
+        "masters-nacht": "baacba95ce2981b7d58024e6f973fcfa33500851c33761004925ba7639bc4dec"
+      },
+      "sourceNightIoU256": 0.9933202081282521
+    },
+    {
+      "id": "13010300-default",
+      "pixelHashes": {
+        "sprites-tag": "0ef631e8f04393bb192a789293b8fca300b8dbe442158437bff7bcb4dcfdea75",
+        "sprites-nacht": "e63441572799e5fb4408df7467187078ae0ddee874c85f54cd77da7b8819d217",
+        "masters-tag": "20da77e8668c0b570311a662841cccc7c225c6d4635b400434466c1446495554",
+        "masters-nacht": "266f3446a08952f1561d04a2ee99ac57ad236b340b4ede6dc7c50d762d07a7ff"
+      },
+      "sourceNightIoU256": 0.9636547044078988
+    },
+    {
+      "id": "13010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "df8f4329d47284feb526adc5eed5c75741b8dc37d190dbb4b6e6f1629b49ac62",
+        "sprites-nacht": "efa023601709e85180077d30906606dcec4d52cc0391218a904d3dbab21b5de3",
+        "masters-tag": "bb40fbc9ffcf07f806b57f891fc9abba71807939ec68495df1b416f75d7bc2d2",
+        "masters-nacht": "be9cdd282c1537e97637c56c39fa86336fb1d06060c1ac7a3b8f407dd6ab0c39"
+      },
+      "sourceNightIoU256": 0.9960074859638178
+    },
+    {
+      "id": "14010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ae3ba4ca31f5bd18944bdb8b6d227cf7940a0240d12400270ec96bbffb103df4",
+        "sprites-nacht": "7ddef90c53bf8bdb39331648cd44d6225da25cbd8b422188389a588bd686a87d",
+        "masters-tag": "f488c9742e0bce9d370a1294d3926280f0c3405d9f69db145d3bb0268846a798",
+        "masters-nacht": "62bf86c10f30724c623565fa769674610eb8aef8c4d1e72b9f60f39f1c51e6c3"
+      },
+      "sourceNightIoU256": 0.9904096875414328
+    },
+    {
+      "id": "15010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a039e41969add02881b1d2631286972022ca57a8818065fda5f91c3435a431ce",
+        "sprites-nacht": "a5aa0e7b256af0d64e6e8a5a6469c2413db53459df6fa7de947f837bf985d621",
+        "masters-tag": "b62cc72a7a0d458afe27a0b8316835d4c10e0fe5b3589dc790a70e9ac6e495ac",
+        "masters-nacht": "2379a2cfe6a5f35410ebda5f67de0783d3789e3eb7faff2fe7a97ca910ec38c9"
+      },
+      "sourceNightIoU256": 0.9828431372549019
+    },
+    {
+      "id": "SEA1L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "85cfbf2b254ac3a52c620e828cd0b089dac63087e2deab0378539339d2e9aa70",
+        "sprites-nacht": "46e15606514629c9621ce37552a1fc948c7226b5d03fe210229ac684e5f44904",
+        "masters-tag": "ca1e119d5cbae248aa94d153be4727a9244480f79f90a0c1269db888d6560a60",
+        "masters-nacht": "3a9c53a0ec48b24a54b18375cbf7432b9a97db0d5742a54bc654eb272365b216"
+      },
+      "sourceNightIoU256": 0.9925223479827334
+    },
+    {
+      "id": "SEB1L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7cc916957ed6157a99c79dc5769400988e08cd45cb29e4d9592a32506ee9cc7b",
+        "sprites-nacht": "07da30439a32d586fd603c07575d458a27e700ce9e21a7e1b740c7d4488feaf0",
+        "masters-tag": "0a4c8c3a352f07d22115e53f71302b981c54259bcbcd50d7282c2451736f533d",
+        "masters-nacht": "54923756b4d0a107a00deeef2703b0c7e42114f64624853c816ab71da6a2473f"
+      },
+      "sourceNightIoU256": 0.9666226360385322
+    },
+    {
+      "id": "SEC1L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f1e3bc7851e84bff59794fb30dac4a498400d598ba36c74dfb5c767da598e93c",
+        "sprites-nacht": "83f3f259ade90d790549862a47a29ee08dc2c11576219ceefd98486c5a66e248",
+        "masters-tag": "32ebc257ef055717513e66335b3cda36374c010444bb383ef752fb16a98eab74",
+        "masters-nacht": "00be952a242bf00fb3325ee4b49b24f22194346f1aa3cdcf323041ba61075e3b"
+      },
+      "sourceNightIoU256": 0.9929361536968756
+    },
+    {
+      "id": "SED1L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "cd2281bde31d578f587973ecb92fdb3676bf430a0f7406995edc4ac44bec1bb7",
+        "sprites-nacht": "1ce7152d37f773f6dcccea9519bc960c5fb0b17734fbf37f70c7fc6751517e10",
+        "masters-tag": "60e6d32f8cc9159e5495aefab95bc09dfd7db63bb967b92c8d23e15bbba039b4",
+        "masters-nacht": "14b9d5c68b872e2d86c62516527c85e15ecaa3f56291d323f732378acf37edd5"
+      },
+      "sourceNightIoU256": 0.9912531108183282
+    },
+    {
+      "id": "SEE1L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9394953c44bdf49fcdd66a2f80dadb48929f44642483665a5bf65334faa75d65",
+        "sprites-nacht": "3c63a12252d9ca2c8650abe6d4aef1ef124f7f9806cf0d1dee5043af791c5d0f",
+        "masters-tag": "1a2905decaba3c19fda562b5433a9f8ea16876157f9973ea2e862ef443bd524d",
+        "masters-nacht": "d59596ad26449c2ed5133c49334fd305c5aff787d7a189ac00821170063e42d4"
+      },
+      "sourceNightIoU256": 0.9949419920769667
+    },
+    {
+      "id": "16060100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "590a4a04765a1ef7f67a529cb03efb3a896ffb7ccfbfa79f9057a765aa5c7986",
+        "sprites-nacht": "eb8d863ea89dd7a1acd323b559ac76adc6c0371c3061c031ea7f4a0514a486ea",
+        "masters-tag": "b60ec5afc4330a9c3425fbf9012eb36705f6ea846ab37734d54835cdc467a4cc",
+        "masters-nacht": "5f15d18942ef90b462b3ff19cbd1b48ed17b908570c1f7d8cc50e02178b0952e"
+      },
+      "sourceNightIoU256": 0.980170957161316
+    },
+    {
+      "id": "16060103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "21b3dac2235e160db48c942829b8074267f6950c72c9a184533f15ac5bcab22d",
+        "sprites-nacht": "211e0407eb7350e541c3d202292f7ccb4111988a3bac62195125c489ae173de5",
+        "masters-tag": "c8e809b3eb6635d95049a81dfb4f521e8ea111321029c7fb35eb52b98e859b53",
+        "masters-nacht": "8ddb209653f73e0c795a9a4a8a564e2cff330d12eb3fb2c2495dc3dac7844037"
+      },
+      "sourceNightIoU256": 0.9952241441586066
+    },
+    {
+      "id": "16070100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9deae11a6e5f356ec5f954c9cc3f2104f997f9cb95bf3c7b9874a2c1ced987a8",
+        "sprites-nacht": "70716531740828a9f82eb3b0f61a9f129a35843729ee6ae5816e5d6e13e01be8",
+        "masters-tag": "63a9e5ca5ea6b98652f72dbd6563f83b4a7f205d5d1e16a0ddbf3d1c91489123",
+        "masters-nacht": "43f7fc2415737d2a689b7b9b7dfaebaa26ecf1b3d202e6cd81dc5e0ef3ace0d6"
+      },
+      "sourceNightIoU256": 0.9909139736818549
+    },
+    {
+      "id": "16070103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "57f505a98ac1f58bca097e69ff40ac073007ea242b85cd8bf87d3c3c366f82a9",
+        "sprites-nacht": "0892d40d8ecc2a4f97fe9e8509711e692192200e300bf429601067dbdf47fa38",
+        "masters-tag": "889c44453dc37453d11fbfbcacf570d2a66bad402e480402ff9053bcce110932",
+        "masters-nacht": "09fccf276f1e2a67c57c0e9de1d798e4d0e236148207010035c5f4f45548e8b6"
+      },
+      "sourceNightIoU256": 0.9935139610837666
+    },
+    {
+      "id": "SEA1U-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "660164d6ff51e4b83d03357f65f911749e3797ce6fae00654e6ffc911c650d72",
+        "sprites-nacht": "45b2a60d604731fedfa776261798dc66d9e3d4b2ff7822db4752e6e744b3796f",
+        "masters-tag": "12f6f4bcb88b46dbf91c6aefc04e05d42516ce1bb4e9265dc6e6ed24cd0a3490",
+        "masters-nacht": "385255d7bf0681498455d66c6eefbe39797d312c93ab0b5221102f66b82015ea"
+      },
+      "sourceNightIoU256": 0.9905862351237328
+    },
+    {
+      "id": "SEB1U-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "2fa4226c7e09a0d8b2033bcb9c3d09cb6d72d06ff4cc18daacd3bc117f7f099a",
+        "sprites-nacht": "8973c00533095bb41f497e2fcd4207b7025c9027757170a8d2d2f102d6e914c3",
+        "masters-tag": "a8fb46edea29dcf3985de56c93e66a731d3dfd869323534f364930e3182aab46",
+        "masters-nacht": "6794b33c887b933439f70245117fbfc930e171a2368d2b098a02c361230cb321"
+      },
+      "sourceNightIoU256": 0.981474769441424
+    },
+    {
+      "id": "SEC1U-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9b3ae8727aa1662f2603648b1ac5164866d630d717727c88a45a197ca0ee704c",
+        "sprites-nacht": "68ec12e7936f12aacc1689b28989b2b1e09d26e701bec4b56f5476a73e9d2eff",
+        "masters-tag": "f9b01b13f65dbd0e3bb3a3bbd370d455da5378dab85d508626373430bc27730a",
+        "masters-nacht": "5dd3d77730473c4a0120655ad45efb3e2c3012a3275531c29812780fb2678e2e"
+      },
+      "sourceNightIoU256": 0.9948901379662749
+    },
+    {
+      "id": "SED1U-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "438ad2937227cd15beb9925e227a4cbd3ecba58c11389a61ab3d438e063ec22d",
+        "sprites-nacht": "4700521123ebf199b845a34385bf55125cd836284a40442624d829808aca771e",
+        "masters-tag": "5a3426dd7ace16c395584611ccafb6c56943553c6569ffae4dc340fc932ab9f8",
+        "masters-nacht": "7a05833bfb2b350dfbc460613af0501e3040849155757acc0324bfa8cb4a8b91"
+      },
+      "sourceNightIoU256": 0.9969565337686412
+    },
+    {
+      "id": "SEE1U-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7c2d2812fe86b869c3a7b9fe5c27ea8c8ef45b8eaa22f4a18f271525efdccf99",
+        "sprites-nacht": "0319068613402e40dd51381c0e5a5706ebc52cb1d0c7adeb44af62f98e145a83",
+        "masters-tag": "448499260920ee06ba57bfb2442c76a10ac412926f16a93eae064c0478f09507",
+        "masters-nacht": "afac29e238eb493396c6c7b5efc5c4ad834b0b7536fe7968e7f151ecefd8c52e"
+      },
+      "sourceNightIoU256": 0.9947819934553817
+    },
+    {
+      "id": "18060100-water",
+      "pixelHashes": {
+        "sprites-tag": "0e530738fb2743055415bd1daa4b392cd783c059703e0a13847f2b44a9b6b635",
+        "sprites-nacht": "2f80784126592aca15a6e63c2306aa4a23bcbdba6024ed4e80ab8eff46e9f0a1",
+        "masters-tag": "da8ce14872c1f7c70fa09648039c370fe68a9c61e37b012331a2c29a4dcb2e0b",
+        "masters-nacht": "944ae3297cc53d8fb96206ef6edf2cf030c03a70887b70f6124b7e8ce476f1e2"
+      },
+      "sourceNightIoU256": 0.9718860312657589
+    },
+    {
+      "id": "18060100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "e291d8e0cfd9556c9f155c373b2b10a7634630935412192b9c92bbde7c5a4e86",
+        "sprites-nacht": "a95afa1527049bc219997c6896752cc40de731fdaa14a15d8b2297a5fddc4dff",
+        "masters-tag": "e99dfad5dc4b658d3f9a4d07ae8436bfd4c38d1d9fc537223ce0fcec59df76f4",
+        "masters-nacht": "f1dda903707be2ea020311336f1d4dadc78fd4b05245f2879d9196bc5dcbf28c"
+      },
+      "sourceNightIoU256": 0.9930434782608696
+    },
+    {
+      "id": "18060103-water",
+      "pixelHashes": {
+        "sprites-tag": "cc3ce71e565788727f99fbaf1838134313fe2b316b0338352c188f148292d834",
+        "sprites-nacht": "cd6fc8156e9c73452add0840f353945e35ca8ae234c3bf79381e6904683775ac",
+        "masters-tag": "79d3fcf0881ad1775c596c99900da94e65e765b6ff3cb0d21e5de3c955d7dd11",
+        "masters-nacht": "3b8ea1528100217c1221769399278c7216502903ceae95a7f872f4f94fdc1c44"
+      },
+      "sourceNightIoU256": 0.9537970601215331
+    },
+    {
+      "id": "18060103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c0328c16473c0e7e7c20be0d0f586af0e521c1ca87024d19147e67515b3bcd81",
+        "sprites-nacht": "b2ff1970fb8aa8b5bea6f01ad0a7f3827f5f8bd6738494172654743b3889f035",
+        "masters-tag": "8b97919f2594d9c7f6e3cd7599a75e719fbcf96b6db97cb94d6aeff9c032c84e",
+        "masters-nacht": "7803b6016ee4c19985aba6482ff95f3120832f962bdcaa10aee5cfbba3cb814d"
+      },
+      "sourceNightIoU256": 0.996765974127793
+    },
+    {
+      "id": "SEA1O-water",
+      "pixelHashes": {
+        "sprites-tag": "8b37d5be155b80d5146fb3ce3ad2253c185d49a06e325944e72eb0026422c223",
+        "sprites-nacht": "b14c1b52ac0d1cb54b4185843ba3059cc5dba4e211197ad616fb40c96df0d269",
+        "masters-tag": "008a0fe65bcab9989b8d19beff9bcc14ddeb2ce945b3d929a037819891f637d2",
+        "masters-nacht": "4fb842434b2e519589c31abd4a71487ce5612e94d088cc20bacac239ddd47b2f"
+      },
+      "sourceNightIoU256": 0.9601162066818842
+    },
+    {
+      "id": "SEA1O-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "bf207b19756a520cbfe737af207b1704b2a59ce2a0bbaeb3d4c69eb9e8e21e63",
+        "sprites-nacht": "d65e4a62d54a2ea38ed956846291bea1068f6d43490e3ad666f39c5c34167cda",
+        "masters-tag": "fe642d6a99109717cd144e2944c50e15b4938a1cba186b4a36b7c545b6544f6f",
+        "masters-nacht": "49928667ff4294285d450cf487678c8e04fad7ecd2a3eb616608e33b130c8526"
+      },
+      "sourceNightIoU256": 0.9944138184490996
+    },
+    {
+      "id": "SEB1O-water",
+      "pixelHashes": {
+        "sprites-tag": "3fea3ca1cf561c0e370ae08ab82eb66f4b30063fe30e06d70c5071378a16c019",
+        "sprites-nacht": "9f41fe4334b31c37dd00eab4c12f37229622bb7f9dcb202439b39786b3802f91",
+        "masters-tag": "347639c63004cc79b8befe863888f7aef3a448cc95847efcf7f3691cdeb9285d",
+        "masters-nacht": "c5e6b0e4dc2067141a626ecdfaa81ee67e5353f49f7f96ea8d8b64ade97ddadd"
+      },
+      "sourceNightIoU256": 0.9546965260742265
+    },
+    {
+      "id": "SEB1O-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "366175e6e49412ef393ffb4af722a108dcdd9fdfaf165c540313ef358162e565",
+        "sprites-nacht": "264da9d024eb5407d73a977e88f33f4b7542af0bd8520b696724c78e13238906",
+        "masters-tag": "5b402f10ce4f4074f9411e7b4ae583ebf3972eb853187107a3adaf4968c619f7",
+        "masters-nacht": "7cb5a007e7e224e70185733e017235113dd47e1397fa370851037aff39e3ba8f"
+      },
+      "sourceNightIoU256": 0.9808684137161974
+    },
+    {
+      "id": "SEC1O-water",
+      "pixelHashes": {
+        "sprites-tag": "61ede859dd0d07b804c7bcfb63763ef89bc294f5f74046683cb848b9e55bcf78",
+        "sprites-nacht": "59a74c7dad2f7a9c1c33cd1f67eb2ecb734f040c884a1ed83b25f1e5fa00967f",
+        "masters-tag": "91a2dffab027cfcf635eb531e5926eede18429b646ea1e43e6ab9fd7eba05692",
+        "masters-nacht": "e62fe254a2aa90f04ba887135f2a126d7bfa3bbd9d1d015ceba172107dacd1a5"
+      },
+      "sourceNightIoU256": 0.9807129058390976
+    },
+    {
+      "id": "SEC1O-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "19408885c838a95b80f4412cc1faf6dc49660d283ab4acc30291a8a208872d80",
+        "sprites-nacht": "39a9ec91d85d18a6194a39c87145fd163decdacf98524a26c5a72380c4671a9b",
+        "masters-tag": "8d1db30e6224e8ceca2526065e036acff63202144d109aa0b96a843d2eb5bfc3",
+        "masters-nacht": "19cd9affba50056e977d72226f0ae677a0d0449687c2e7b2faed778d2d3f6758"
+      },
+      "sourceNightIoU256": 0.9962735786835509
+    },
+    {
+      "id": "SED1O-water",
+      "pixelHashes": {
+        "sprites-tag": "9e81785082fb58e2777dd0a4080c5762b7be2b4ceaca4b4f0ea7ef683bc62363",
+        "sprites-nacht": "1d4697a63ae633b2668d0a658ea10a5a5fd6116c0d6582e2f22c15456b96e874",
+        "masters-tag": "dc3d9f120ce272658e13db0521f438bdbef22984f49a6d3eaa68b5d9a97fac0b",
+        "masters-nacht": "b0221e7516062bb775acad963a3321c79c8d2fce7d296cd000685b8be1caad71"
+      },
+      "sourceNightIoU256": 0.9409346002111463
+    },
+    {
+      "id": "SED1O-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1d7a0e5b068aa54e9bed57bd1441220f5e2e875f2a6b118da8a4eae22ef21cd2",
+        "sprites-nacht": "120407cffcbd26c4f1979666ba4c910f18e7830b04a3e2c9a0ffb27873a5c8ba",
+        "masters-tag": "55dbe52f38c26ee189de822261c5ae2c81c58cd6010f18c966cf4f02e29c11d0",
+        "masters-nacht": "4cd0d5d3ab46638dfb0b840d7c2bd381291a9bdf1a96d6543c25bcbf4120022f"
+      },
+      "sourceNightIoU256": 0.9924041598694943
+    },
+    {
+      "id": "SEE1O-water",
+      "pixelHashes": {
+        "sprites-tag": "d35191872e01817cb0ca9f4d63a6469196950354bb20003d112ead55b822d9fe",
+        "sprites-nacht": "a93c0a58d5cca3dd0d9e6743d4707456fe985914aecac4c33471176559f79321",
+        "masters-tag": "b3a14324e9925e89d07e91d7271cf8772ed8af39ef97db34df2f72dd29032415",
+        "masters-nacht": "b03a24dc5cfbde379a1442fad5d8c26ffb264735b6450d9bc6cd5ec6662d124c"
+      },
+      "sourceNightIoU256": 0.9874495305735272
+    },
+    {
+      "id": "SEE1O-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6c09a3ee3cc48f73da62eabf0ea3160090f290502b0e7568c98c8ac49d9d380f",
+        "sprites-nacht": "b9be13068e6cc1926faa955ccde6b5d07a8801814a4e4245f4a62ee627c46924",
+        "masters-tag": "4f26a962b9d41dea60c5b95936ebfea238de555c33c02f5a6f4dd369fc360183",
+        "masters-nacht": "c63b81c2ca30c694295b01fbc5d3fbfd1dc51187e5a129f96053bbd9fdb0b9b0"
+      },
+      "sourceNightIoU256": 0.9951967254197644
+    },
+    {
+      "id": "21010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "02c43cab9e745b00ea6b7a09e89111697a99c44f002c3129627a1b1ef0f93581",
+        "sprites-nacht": "52322111786c20b40022d524695331e7091795522c2eedb388858452a4d1bd3c",
+        "masters-tag": "aea5db29a990d3ad5a5e2a7d5bdc106adafc86788ec30f8310500d74459a1e60",
+        "masters-nacht": "44ad832f1141fc0ba6cba518c8a42984e8eb62ecde2b3782f0c579398ee513de"
+      },
+      "sourceNightIoU256": 0.9625041355732824
+    },
+    {
+      "id": "21010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "fdfbcbac86248d422dc0e01a06f724ed417b4b04860c6e388493a19861406e8d",
+        "sprites-nacht": "068c071cc7d93ca8a027db19af0b6345898086d00dcb647460e6d3d8ee3065e5",
+        "masters-tag": "fd968f429c268892b0f8ed443fcb8d9d4a50eec7797c4cc6cb0e7a9a41d12e8d",
+        "masters-nacht": "217873203c54677c3cf31636ab4252e68b9d8fc3bfbe3d0b338df9b950693a72"
+      },
+      "sourceNightIoU256": 0.9881502105120196
+    },
+    {
+      "id": "21020100-water",
+      "pixelHashes": {
+        "sprites-tag": "dbeb374c3fd16e7d8470a2c755cf105e4d93757a215d3496ba061f1c0b89b94f",
+        "sprites-nacht": "50e864ca2b0dba4fba4c9586f09d207eeda760acb4c855c5580055c998ec59ce",
+        "masters-tag": "89bd67d5640a4843154b710617556a584a70526bac1f7ad1a84cfd36c2bdfe6f",
+        "masters-nacht": "2938977887f7847b4555c59c6bc3d7d8a610f06cf0e850c9df7cf202cabbd906"
+      },
+      "sourceNightIoU256": 0.9809028349412269
+    },
+    {
+      "id": "21020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7bfc653793a61b2e15a153f6ec8e31e4df34c11a574dbe6a687fa009aa04df0d",
+        "sprites-nacht": "16daf87af5cc5cccab2a084ba4648b7120a8b22bdd9e5e0343e045f3163df3ea",
+        "masters-tag": "0ecb7bf602b88ff7a36502c51df5f52d6219cf3c233832e9eb9dba6b084c97af",
+        "masters-nacht": "44ec70b5d390c79ba18c438c97c7072a7c6c9bff80c40ea89111f2f9105bfb92"
+      },
+      "sourceNightIoU256": 0.9870449244498529
+    },
+    {
+      "id": "21020300-water",
+      "pixelHashes": {
+        "sprites-tag": "b447876969a6030a646a684219aa12197209fd967ec92c0c215082ad634cb29a",
+        "sprites-nacht": "02d414a5f9325823c06d15cc1d9664638950597631695d3f350b6f319f1f9d59",
+        "masters-tag": "8ce438a84c76d0fa52e187d3eb2183001260b9b68c6ea9789c0612fd15752b96",
+        "masters-nacht": "27c5959bbbeb8a116c81867037b29571439ce3d70d1a8fd8b61205739cd25712"
+      },
+      "sourceNightIoU256": 0.9967341086506293
+    },
+    {
+      "id": "21020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1ab3345ea4af55f417055a699d1ce06787cd730c0d16fcd37b66e139020db5bb",
+        "sprites-nacht": "2cb68eb6a09d3bc516219a8295e4da1322410f8c774c3f1ead77cabf5224ddc3",
+        "masters-tag": "ca0f9447f17f0799bc763bf6e73c9711c036d988dbc1e0ce44193020e23c0158",
+        "masters-nacht": "00be6afcfcf8c3251259cab19393040808ffada215fcf1e55ce25b111fb497da"
+      },
+      "sourceNightIoU256": 0.9953418576296621
+    },
+    {
+      "id": "21120100-water",
+      "pixelHashes": {
+        "sprites-tag": "f8c35eb03bd6746adbbe1ad6af5e12da536f2184f13a7ab2c87a63d9c525d141",
+        "sprites-nacht": "f1188dfa6e9b03f5c83c7b1ee29ffb037724abc2084c6acc84f5fa6919c3890a",
+        "masters-tag": "8503735218c82b7ff5c68afb29f674e0e05104949b0ff435b56f3adbaee10526",
+        "masters-nacht": "3a1c2f0aaa15c6bde81662b02d211eb4587266187c7a5526c90902b58ff1fcdb"
+      },
+      "sourceNightIoU256": 0.9805832276761456
+    },
+    {
+      "id": "21120100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ceb855a2a935216d964f4ad39c015c13e4817f8ab0b04b5934ffec76ba2c7985",
+        "sprites-nacht": "51fb811d766e53874c92c3a3d95f8c586331d215a8eda3793b66bc8c7f88324e",
+        "masters-tag": "dfe171de9491931ec545f22627be79bd26214ac1f1050459f635625f2fd64d9d",
+        "masters-nacht": "3b003bec4d434ed99490fd9bcfb43c6d3076cadbc7a5a97445d470d3e0c8b2ba"
+      },
+      "sourceNightIoU256": 0.9834806960133413
+    },
+    {
+      "id": "21120300-water",
+      "pixelHashes": {
+        "sprites-tag": "3f3807a711e78a0000d926daee570db6a2b1d76de07523869002a0faef91c5dc",
+        "sprites-nacht": "7495f012cfcebe487b0c026db5e2aec32374e62f78ea5e817a6a4731bdf060ac",
+        "masters-tag": "4c67dbdaf44ca0bf817f931fc65088ba3fc63591b04dd7b8021f1896f20be760",
+        "masters-nacht": "5b3d3ff44ac78556815a8c6522f744f4ea0bc099b87aeaced1d3153c063bbb91"
+      },
+      "sourceNightIoU256": 0.9935885523136964
+    },
+    {
+      "id": "21120300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b23dc2ad1de29e7583695fb27c9d7ccf1de94ed9de09727555a6483cd1daed7d",
+        "sprites-nacht": "1352462a0dd9c0055cd20387f7d32be003b995a4d31618e79cc294699a4f58de",
+        "masters-tag": "a6b272baceeee91821821bb4dd5be3c1f2a45c3a89db7aa56ce544acd8793f0b",
+        "masters-nacht": "2b1064f0fbba396f75b32148c0c1eb78fb92087002658beea4fc8d5985f00d6b"
+      },
+      "sourceNightIoU256": 0.9948961318051576
+    },
+    {
+      "id": "21910100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c5a27d7c69aac69cd5427d2e2178ee45d055eaf95548545a36290352bedba7a4",
+        "sprites-nacht": "f2c3e8bcb9ef0ffabcdbc17545ad739feeb0eb7480af6332a677fe57ca24a071",
+        "masters-tag": "0a3ed93fb434f8a2c2bd96fe0d138b19fbf9e8ff6e56176bd727b416ad8a9e3f",
+        "masters-nacht": "782b27105fdf059f7ecd4e31fd67dbd57c603d52451df7d5645fd99e47bc843d"
+      },
+      "sourceNightIoU256": 0.983678955453149
+    },
+    {
+      "id": "21910300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "eabfd0a9ece8105aa24224d7f8666c279b2bbb6a3814eb6f2d59e86f3c46c7b8",
+        "sprites-nacht": "206267f6eb59774b46a954b97305146f2ae80da708d70579ecd98bafdeb55135",
+        "masters-tag": "35f9d3b8d5d3661f9b93a80fd1bb3832bd1bee6d6dbbbeb4b8d63875c0cfc0fd",
+        "masters-nacht": "f0d8ec6cea5a3de4f61ecb54c6f1dc066f8125bb23caf24220597cbe528ea05a"
+      },
+      "sourceNightIoU256": 0.9965751272544461
+    },
+    {
+      "id": "22010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "30c19b732c562c7a95937b29579f6df31c5f6d20f095b0082022a07ae45731d6",
+        "sprites-nacht": "299b6320a32813e4687f28c53f26f96f370620ebaec71a2608362bdfee66c96a",
+        "masters-tag": "38f35bc6d167d83feb1cbe0b1a53a64d62b169908bb8dfa8540b4f9a2d824196",
+        "masters-nacht": "4b87d39743fd6c500076cefb01dcd459906863a05ca3a2b5c59c409d11ea2f11"
+      },
+      "sourceNightIoU256": 0.9961903239556692
+    },
+    {
+      "id": "22010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ad033dfe7be4ab522c592778c196769210cc1bbaaa72222311025dcbfc76936d",
+        "sprites-nacht": "8a4f0cf1ac105832b3047b69c5b0a892303d23dcad14ada7ea5b42174440a62a",
+        "masters-tag": "4ea1c92c450cdf3edd912c07a2c9892ff1fcbb9720ec430f6b59274471ccad12",
+        "masters-nacht": "ef1a5528473795730c52d32614e426583aab176b2dac0540fd17b07752e857ec"
+      },
+      "sourceNightIoU256": 0.997658144916223
+    },
+    {
+      "id": "22020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ddc3260c7f3d140c6c9e209e216cf2e105de2648c8b0fdf5d910cb843c53e534",
+        "sprites-nacht": "66b4737970833fcd5cf8b6232cc953b3cfba1458d07b9cb39320401a06a572c4",
+        "masters-tag": "8088772214a394aaaab2ba7127a0a7912e93bc08a3c091fdf9d97d22448f55a9",
+        "masters-nacht": "31f2c0c85ee923a9c78b05dab81e118f0f8c44c0bedba1479a204f977347bda0"
+      },
+      "sourceNightIoU256": 0.9779824667717044
+    },
+    {
+      "id": "22020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "365556fb58a660ba993646b9d4a8f839515e8785c726c2d142e443a4b62413fc",
+        "sprites-nacht": "e8220ca77a1fa2e715b2b5719bab40f824d4dbce5d0a3d9f9dc1ed37af86d7ba",
+        "masters-tag": "333f808bef62060b266a708e38e2c5061c264251d3ffcb2ba0176dcdbd1eb108",
+        "masters-nacht": "ab06028604d7a081c2dd9519b06fe8e1fee6347dcf53b546fa29456bbd573385"
+      },
+      "sourceNightIoU256": 0.984878545766529
+    },
+    {
+      "id": "23010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "0effcfc5af5a0b99448031343a24ad24af32ea8d8b156ac52ed72253478bf4e0",
+        "sprites-nacht": "fe8b4a4e1c9352b3c871f27533ff5e5c53b4737c0942026b2eefb4a04d1668c5",
+        "masters-tag": "ae9a1489d76cf77edee6cfce9b58347a3da0cc08e790dbb914546e9010e207ab",
+        "masters-nacht": "61fd0986123019d7364896443b34b2700c6e5a4a963b73e449f574ee592892f0"
+      },
+      "sourceNightIoU256": 0.9945589225589225
+    },
+    {
+      "id": "23010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "26531498acf7a7c94b58face796c364a6b7002c25752a5e006a1a9c0e3c83c39",
+        "sprites-nacht": "dd53467263367854a527cb97e59658b5f76dca87dbbb658d0adab1b0f7720bf2",
+        "masters-tag": "f05d9f0bad5c8f8f6ae7c2c2ec01992aca04050153816da7f7f58c17c6f052eb",
+        "masters-nacht": "05fb6ae99a70e33d1b7b8c64b67feff7233dc8eefd9e92ad981a93a58b803fde"
+      },
+      "sourceNightIoU256": 0.9977250771292343
+    },
+    {
+      "id": "23020100-water",
+      "pixelHashes": {
+        "sprites-tag": "e17438916c730bfc9c38daef4111b53bd81d89cff89bbc5aac0fa87d98fdc958",
+        "sprites-nacht": "8155c39c2ec75ac34e695430ba1ef74e4a743d56c4b8db4b80e7272daec62863",
+        "masters-tag": "09a1361b6e8ede57110f9d1d13e681e28133fcb2bb152306913ee45b42cbc3bb",
+        "masters-nacht": "be650db09b39a6aaa98670f058193e86f63dd42e1a82c769841c4fcbd34a38a4"
+      },
+      "sourceNightIoU256": 0.9927409480496764
+    },
+    {
+      "id": "23020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "74cab1ff219af228294bb92f65ee4ba0374d2edadca45db0972ce3c6d6349833",
+        "sprites-nacht": "72bc0fb378d501d054a2d7737fb380e0568252b04c6f8b69c4952eacd5d9f0db",
+        "masters-tag": "308ba05af70008c435d697f3292022edb90bf19bda1db86d87285d2151e9d4ce",
+        "masters-nacht": "234eeb8f79c3026041dd2e2fc30504aceb80d2e902f3a7195248ad3a4bd0a4eb"
+      },
+      "sourceNightIoU256": 0.984408679407961
+    },
+    {
+      "id": "23020300-water",
+      "pixelHashes": {
+        "sprites-tag": "de8c6478b880ac8002066d9d9633274f74846db2213e63fead15ff6b13a4609c",
+        "sprites-nacht": "4ff145c938591f30e8c412b5bd99a8f02dc66a0cbef6dfb4f18135be4a8a7e87",
+        "masters-tag": "d68228468abbd345b77538153bb409c31df7187becdad6fb41d0cb8d47ad9b37",
+        "masters-nacht": "463e86e90b45eb69e0284eb89a737333aa01ed9f72e3d0c915cf028a42f099bb"
+      },
+      "sourceNightIoU256": 0.969319888435958
+    },
+    {
+      "id": "23020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6452334bc0a5eb5eb6d2c5f62471065dad58aa19ebc6b84451381c7cc74a0431",
+        "sprites-nacht": "0560bf1563f43740bd36da2c3b940dae9ab5802ffea7070bf6c1fdbb57f782b0",
+        "masters-tag": "008263a97ca4945731c23f5b6c5549c78743c1e2682c214cb5c48d9d8aaabfcc",
+        "masters-nacht": "911ff8e4d152ec79cd3f9b711aa9dd4a5a5b739eca2641b02c38b0c7b1ec3ffb"
+      },
+      "sourceNightIoU256": 0.9909701609123575
+    },
+    {
+      "id": "23030100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "3b8913845e8e94b80b554afc7acd4000c08e897817588c2b748f10e708955702",
+        "sprites-nacht": "ea4768d56628723fce8f25d6c71f8cfafd24a24178344fe708a78fb7cba32209",
+        "masters-tag": "bc74a69334db84377b38abfa32b02edec5c779b19ff262fbf224432cde0b07f0",
+        "masters-nacht": "15271578265683535263ead9caa6a258b611164061686ba30f46aa04d936e50b"
+      },
+      "sourceNightIoU256": 0.9957793186614411
+    },
+    {
+      "id": "23030300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "68638c2263c986224c619cf5f3a4d9c126a6a5122629b6c5a0a5f2269aaa6d0a",
+        "sprites-nacht": "9f6870c2ec5a202379f527595d55639cefde60e477873ead0c6bf77abe168ac0",
+        "masters-tag": "4b1c865ff3af1bed9bf4444a82faa464771d5355af5bff6631612aa6dcdea3b4",
+        "masters-nacht": "32a1522843721f8e5dae6564df8907f8afb8570667fd46061eee49278e6e9141"
+      },
+      "sourceNightIoU256": 0.9912836270144855
+    },
+    {
+      "id": "24010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "be5315d2317887d5402c03ec99c6b057ee565aadba81cc83964e3b177bc34ac1",
+        "sprites-nacht": "b6c3902b10dbf6388b24bcf284a7e018901c279e51cdceadec5f6dd86dffb3ba",
+        "masters-tag": "d1e322f12c411af622fbb5c0b0881d8bb4b6cf200a4b58d1cbe78ad6f7554f32",
+        "masters-nacht": "b8c0a4a54ce2728b4a19f6758c68e8f7a68df2e36a36419eddceaecd64462f14"
+      },
+      "sourceNightIoU256": 0.9942446043165467
+    },
+    {
+      "id": "24010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "56faa9a09c935ea9cfe399e9d5c3c509cdfa33d37a3eb7999435dbf25ff240f5",
+        "sprites-nacht": "428fe6b0d7c0343ef2c2626db392bc453abe865a420a0252da6b52859438dfe1",
+        "masters-tag": "bf0b7162a20a67434e7a87013237fbd8d87841f08bbeefdd5a9132efaa543ae5",
+        "masters-nacht": "ff5b02bb2c8e90f2be97a2e7320cd43c0efcdaefc12b73e7fb7a2f8d442ca3f9"
+      },
+      "sourceNightIoU256": 0.9940191387559809
+    },
+    {
+      "id": "24020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "05d27f55f5cde555e0ddf41b1f69e2abd7167009a80d75bb1deb1a7b9eba4d10",
+        "sprites-nacht": "19fc96876d7196bca9feb1a50d0822a61ddf2e7789b9782825a3bc0f9fbd2c93",
+        "masters-tag": "467d83c12a96c12ccef9a7268bd7524412d0a1f3daa19f4b231e42f47f0c8f6f",
+        "masters-nacht": "7208ca9359a467d3bdafffb323719213b6ec5a221fb857865f56c7b465969f3b"
+      },
+      "sourceNightIoU256": 0.9930001794825773
+    },
+    {
+      "id": "24020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7f88b1fd75a2a2fca8f798ead48eea273824bbe9d025b419c9327f47961d650d",
+        "sprites-nacht": "4002e79ca8d47bb85216853aae12d7d3be6db60c43097e0c54156e33c9303e54",
+        "masters-tag": "6574cabc99ba98464e8882713b45b77ea384bab924fef3ab36f8d4e4dfdc6980",
+        "masters-nacht": "b59a6a647e02e43c89c155db7eef0e9156180da5ec6b2615c27b6c466136c45a"
+      },
+      "sourceNightIoU256": 0.992796410014171
+    },
+    {
+      "id": "24030100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "07e337661da6f71bae00ee3ca25e0249afdff01d81310c39226cd749e77cb5ac",
+        "sprites-nacht": "026ee66d57653a7319f5b8b57c2685d8eb66db50fd8bcdd28be44bfd84badee3",
+        "masters-tag": "be0728ef43f676808ac0429ea1c28088388e90339ac9735dd696db645fbfb08f",
+        "masters-nacht": "cc43b6e04642c4ebbcdbff8d29264b59c54d8cd62274754921131805f609c62f"
+      },
+      "sourceNightIoU256": 0.9741205596177097
+    },
+    {
+      "id": "24030300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b31eccb230470c5cb48b3d882ce0f298deced9c29d888c014b2f58b2c0de6027",
+        "sprites-nacht": "ddb32fb070a595ddd25f59e1ca0a472452aaae4bc2b82422062b24c6c41ca5cb",
+        "masters-tag": "ddb85276adfda9c5ee068f62fa218f78d6b09754814bd1221483b152c4d26c9f",
+        "masters-nacht": "9a86d20da14266baa2c862e5d1625644c69b125227dadf88a7fed29a0a125b93"
+      },
+      "sourceNightIoU256": 0.9970560493897733
+    },
+    {
+      "id": "25010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "4835512786d30e729e167c195213d00040730ef371cbf24c79ef9cc328c9b6c5",
+        "sprites-nacht": "93b1d062a56d25e4e73306b28b0c3f386bb06248c72c77ace5a5df0c873f267e",
+        "masters-tag": "426d3f484030353e81cfc0b00df254320914387e11fe43df0d7871f4099c335f",
+        "masters-nacht": "1472f770ed4329d087796638681433d3df538d1771bbeac8b275d9736e867266"
+      },
+      "sourceNightIoU256": 0.9955149114631874
+    },
+    {
+      "id": "25010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "cc833d60881f754fea6d6ed7dc86bfca82ce234e315db1be088b4c61f67b618d",
+        "sprites-nacht": "b8517f22b12a2972d977e99edd5e5e1258b0338301fae3f7f61bdee20909d4b3",
+        "masters-tag": "9e2402e087bb7eef9506334057e8715eaec19d8be77717395ffaa83b04e78c4a",
+        "masters-nacht": "35a8508b03912db4998f76fbd2718bf1def4a24d79664c183cf86744142605b8"
+      },
+      "sourceNightIoU256": 0.979140901970484
+    },
+    {
+      "id": "25020100-water",
+      "pixelHashes": {
+        "sprites-tag": "cd9ebf87a97585007a5a66a54f050414c0730a744aa8c039a07e946af3485ed5",
+        "sprites-nacht": "ef1ed28cdb6cd5f802a0c4b1ca08fa482e9608e05d786c8adf4a50fca63f7c16",
+        "masters-tag": "f7dc992dbfbcd54609f1a587aead219fe461387a19244c3e2407e8f80beb01a5",
+        "masters-nacht": "9c91dd182d61ca918af30d61791d746071a5478109ac53d4a0f1ce3ee532e2c8"
+      },
+      "sourceNightIoU256": 0.9798190384855939
+    },
+    {
+      "id": "25020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "0f0d86f811268a5690efd14cee3560db84344fddcaef25a4b382cbc90efe1c0e",
+        "sprites-nacht": "68518ea21947a87c3b5c65917bf42dcc85ec6cbeb048bdb3742505ac997c58b1",
+        "masters-tag": "2eef6d37290e6dae24cfac9bbf636b4647d0910cfbf9fce9e1f0e5abe14d6c54",
+        "masters-nacht": "c24d8f64f13de82d9821955aac7ba0333ec69355f2042958dba65cbdd43c979f"
+      },
+      "sourceNightIoU256": 0.9920168463400069
+    },
+    {
+      "id": "25020300-water",
+      "pixelHashes": {
+        "sprites-tag": "aab27ff9b073a514635028abf8e8edef79b24f3bf5552c8eedd9f35edd73d3bc",
+        "sprites-nacht": "787b0f5492f5405f9f1e2b126c04271c20811c88154864cbed2c054c817c0e69",
+        "masters-tag": "6991649662372451b566f5e0e57fdf3337f9ef701e86acda733cdcf08d6dc81a",
+        "masters-nacht": "2a6abb7786325ecf7fadbbad98f70c15cc3ac7810b1e5a0357d0ec3f41e6583b"
+      },
+      "sourceNightIoU256": 0.9836510413133437
+    },
+    {
+      "id": "25020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b9c7306ddd43abed805790b0cff53256aa0ab35250d1df80aca0298c34a35f9a",
+        "sprites-nacht": "5e00cc11045d067af2b66fa4a55a302325618ddde992d3beea7a1a81ef4f1bcb",
+        "masters-tag": "feb7a340d66a033cedcc37c797ec5d085f1d08adc1808252e924cc1251cc24f8",
+        "masters-nacht": "6b20510098e56fe54dd69e25c2c53e70700ded457a95d1dcd53446cddf2d3070"
+      },
+      "sourceNightIoU256": 0.993865948533812
+    },
+    {
+      "id": "25030100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5f08db514f1b34984bed04425f2199f42ec80e77695576a93091936e9f9e0c9d",
+        "sprites-nacht": "369069da4217d0f318ccff573b349811bbd72a51351d29ed9d48f50456e526c7",
+        "masters-tag": "8bd1a1427a0d4f7b5e74d9e07dcd1dbf461d2db6652787476001991d627db311",
+        "masters-nacht": "8625ca0902a28633d4b9e9566e210b5fb51272f99b125b36fae4da838b4f4abb"
+      },
+      "sourceNightIoU256": 0.997130407057073
+    },
+    {
+      "id": "25030300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f5c6d11bc5de5e651238fe0fc8d615dfd1e4e1a54e896f83635059d2b1b6bd29",
+        "sprites-nacht": "11a6985d20fe5df5ba9d87a1cc933d6b993e721450ee164add239b2971ab53e5",
+        "masters-tag": "4c2ef0b88a71d7e0f598468ab309c53e136e9d733788de72d2fc53d3501dbba5",
+        "masters-nacht": "edffe3f9a4349bc6655e258398df2037202947c4ade12310750298d612e42ca6"
+      },
+      "sourceNightIoU256": 0.9853242320819112
+    },
+    {
+      "id": "SEA2L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1a0329011055c2545b547626a059607aa151d7d013b6257f0d14effbd15cf7a7",
+        "sprites-nacht": "b5ccbf93027d92ee48c2aab16164974bcfe98ff4231c88a319b7e7a42d67c0ac",
+        "masters-tag": "1f42673ffa0e3235d7b2dcd517ce46b158eddf43747df94b3d8726c26c7c4a85",
+        "masters-nacht": "ec5443a4078dd7e4422dc81c2fab6c77032f9016b0b5ecf0b7cd71276cb144e0"
+      },
+      "sourceNightIoU256": 0.9960207175341081
+    },
+    {
+      "id": "SEB2L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6b5a847fd52c6c791dd64c66f5f4b44e30a8af0106f5bfac76381516cb2767ed",
+        "sprites-nacht": "187b652f65ad44408ae341cc10d4b40a08cda667af6b26e752852f9d9afdb4f4",
+        "masters-tag": "485e66a6c4bd528107fec44b34d194b45f76bae1ba2516880f0e4df4763cbf13",
+        "masters-nacht": "96d98d5e68f786d64aa2f48c521e0d64f42a4b4b28f4d829b1cf42d18655dc4d"
+      },
+      "sourceNightIoU256": 0.9926976666107101
+    },
+    {
+      "id": "SEC2L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "0f76c5057626fb0b005d9023ff848cae0943fbab9ae67d2aec76323db45b26d8",
+        "sprites-nacht": "342a5405b9b7a9eb8e1d170b440c64f8a09879e27a0faa6dd6ee805c04c247fa",
+        "masters-tag": "c895205a9f5c16cb666948bae9f11e7e9af26ccc37437c424221ec6ec7f7ba17",
+        "masters-nacht": "45eeb5382f1c2049c4d07ccb80e494b8481e89aec6bfd7d5d7054543ec98c4ab"
+      },
+      "sourceNightIoU256": 0.9765414968346198
+    },
+    {
+      "id": "SED2L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "94a75f222d588db2cb8bd7a5e50443941f50485c9e794addcfa4e8fe6050efbf",
+        "sprites-nacht": "34c5d179209f74a2d60481f0cbb78b3d4755551d09a8a66d7307466c090b6457",
+        "masters-tag": "b4f2d4dc19bf28508a60b811aba38452ed773010b7fa667b57aca89ca99bba7d",
+        "masters-nacht": "7508eb509a156b85c82373ab214b7b8b1cedb28c4ce459783f3331365d964c78"
+      },
+      "sourceNightIoU256": 0.9906904330696152
+    },
+    {
+      "id": "SEE2L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1d1e70575f397f795c474b47d79e12496e6faa92da74166a848c7df3ec4af5eb",
+        "sprites-nacht": "47ae8a19561ed8623b8a7104afbbd164c0a717095c924066d7b9d04ffc5addb7",
+        "masters-tag": "9295c76af0f05bb5ee5973bc2e1c61bdbb0ee47662589356b87aff45e2f7b8f3",
+        "masters-nacht": "88a0a4c4f564a35357e97f725e82d246341b96a7c00080701443bbbff9f06b45"
+      },
+      "sourceNightIoU256": 0.9968719997522376
+    },
+    {
+      "id": "26060100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "fa87da51584083885361665e1ea9dd0e34985b0d24656abeac67c1fdc0d43e56",
+        "sprites-nacht": "7a1c033d74e657e4dee093a1df37a890f16306bb7f61e6eb29f232a71a6889a7",
+        "masters-tag": "554a5983d4d9b7131916f920188e1fd8ed30515772a145d66ae31b361990264b",
+        "masters-nacht": "c08eca6fa79cb0d0c33182f50b197cdf720fdf8d80393fe0eb5608f79cbe8f24"
+      },
+      "sourceNightIoU256": 0.9929172045636928
+    },
+    {
+      "id": "26060103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "876d46907c6e92792dd9aa4c2ce262a547b140a70f84742887dd556ca2559706",
+        "sprites-nacht": "d062d69d74a8aade43458763bb6fe781c318ce69e6c31a058883588da831c0ec",
+        "masters-tag": "cac2d8855d235c0ec8c8dab1208ce82ec2dda6e3e956b0ab45a80f7e620b7bbf",
+        "masters-nacht": "ebb9ed8842a64f1b8e02f1c99e2c45f448003772009be997daf8a738b8676c18"
+      },
+      "sourceNightIoU256": 0.99690414924413
+    },
+    {
+      "id": "26070100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7a8925260bf6bd6a51a9dfacb05f9ee5f01d62bec4cfd8b39ffb894d53dfce8a",
+        "sprites-nacht": "24bb5d790fe35404f0fb66686f9e5fe73d8fd8190adf9c2fb3f93fb73af1e351",
+        "masters-tag": "fe4e940a18d53e699e8f052a3436b4d8c1302f62f949fb9c939e1eecc51d1eb8",
+        "masters-nacht": "e7e4f520f28877d7b0fcd6e00ef818d97e50998c66b112a5a05eabd820ad43a6"
+      },
+      "sourceNightIoU256": 0.9898304160532199
+    },
+    {
+      "id": "26070103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7f53e7e2fb97d9dffa707332e0e92cb64d44d0f1f5d64c1c795b653f66cce9e7",
+        "sprites-nacht": "0317a7c9d6108bd18a479ddd4d66ef60193e3fb13b5220059dfa59d0ec344246",
+        "masters-tag": "0565449d0a63c96ee5636ada8b2ead7a732d885b8089d964a21c299b9a6a5d62",
+        "masters-nacht": "942f993bb15f21c762601b7f626da63224cac8fa3750be6783201f0806ddfc8c"
+      },
+      "sourceNightIoU256": 0.9936428772127002
+    },
+    {
+      "id": "31010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b2592a7bd72390a15722facd66abbb946b59ea29fd58b1977b3015782d7a3a16",
+        "sprites-nacht": "175eab228696b41a90910b4109b21d8fec644d4d9fdc2eea4e4bbfe545ae88e4",
+        "masters-tag": "0e3c1ec53534082de37dccb5f8ee5e4dcf8513edaaa38852f3e246b6063298b7",
+        "masters-nacht": "8ae7aad562343eb3b3c536ca457ab6c941f70facfed23d524535f40ddc38028e"
+      },
+      "sourceNightIoU256": 0.9896214896214897
+    },
+    {
+      "id": "31010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "28b6d40e4a3078b9a32b19dd8d4952403f496fea9e11daacdeb4587fa99c8b3b",
+        "sprites-nacht": "8ef18243b6f4686b97ed1cbd7651646fb67de7139961702c8679e9ff054a7938",
+        "masters-tag": "0378b78451b51168e6c75e88d2ffbfc2ac2b4b05bfe3c43a38845828bfa97ba3",
+        "masters-nacht": "7129586a74472d0caa9123491fcb15c35ef5dbc94686a4eb8632ee796c37b3bb"
+      },
+      "sourceNightIoU256": 0.9942044685172647
+    },
+    {
+      "id": "31020100-water",
+      "pixelHashes": {
+        "sprites-tag": "f2d6c1e7b715f6fdcdf07837607fb72ac72c89339fa2f1e5d6f328ecb4a97094",
+        "sprites-nacht": "0f86026ab9319432b152d2d01449e9e3e4f7a8732f282ce93cbec45a9a1dc17f",
+        "masters-tag": "192236371b2fa8ea8222d41122f1d1d22c37a642c51317d54ddc6fd1e7ffd88f",
+        "masters-nacht": "92175418753d00938835c061ebaa6f67a8899d66a79ea7d997d7220e5db69efd"
+      },
+      "sourceNightIoU256": 0.9878692202235054
+    },
+    {
+      "id": "31020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "64e29cfbe9e6847504e296f547fdc45b23edf10cd57ce0a3e9a603fc8c940cb3",
+        "sprites-nacht": "8748e0375053e2282ddf4171954d6a9371d0b873df9740ede5f7bab70f4a3202",
+        "masters-tag": "924417fa4d61941b2b3b72fcb627acbc93167065d70198b732971ab5efcb2f99",
+        "masters-nacht": "bf5f2550e347149a07fda24cdfa97d115c83626706daaf5017131d531dda63e9"
+      },
+      "sourceNightIoU256": 0.9764497450522859
+    },
+    {
+      "id": "31020300-water",
+      "pixelHashes": {
+        "sprites-tag": "c6ef28d9e79ca4c53502626e1fe3bfaa4019c1c2db741e570d56b9df3fc91208",
+        "sprites-nacht": "515408286bf849ff5bb11e7be3f47f939ddaee69a4542c0785e9cc738e1c76ec",
+        "masters-tag": "f66425a9e8aef5baa04b24465f33da992189785ee16495aa66556618ef683f6c",
+        "masters-nacht": "93fd1136310eaa0856842a5a3dff4e9f628b81963a03a3cd8846d822aea45fbc"
+      },
+      "sourceNightIoU256": 0.9756810588537651
+    },
+    {
+      "id": "31020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "0994223af80a8f5833b85a2c8857e444af7088fe6fbb6ba5a07bd8529b724790",
+        "sprites-nacht": "a31448f567f00d9a04ffa77ba18007fb7bfed8a4a1ad4032a60f8dd4090a6c81",
+        "masters-tag": "48b1b3b70e98c08f18ac650e1ee92c2f5abaf83175c75a85b4add674cead1b45",
+        "masters-nacht": "2008c795c6fc67dba5f88d7545fec398dd74150c4d069a12a2719ae0a4380749"
+      },
+      "sourceNightIoU256": 0.9945798755186722
+    },
+    {
+      "id": "31910100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1f3859c74b64e28552d89c5a230361b2f70f8b1a7502333e0c4541d9cc8138d6",
+        "sprites-nacht": "a608cea64756a840282d4ced707541029c1310a12adab7906cd8180e916e665d",
+        "masters-tag": "49d7e98665e3bb4349d75c538ce1df42a420d2878b52f4efb17c9e0b54447a80",
+        "masters-nacht": "b0ec50ff06828f0f1e8acc51f7b0201ecaea39b78ddba73de6ad5db295abc91e"
+      },
+      "sourceNightIoU256": 0.9782185077729182
+    },
+    {
+      "id": "31910300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7ff404ebd0917ad23f2c6f6f0af6db75b575973e1b960d59782e42ad78ce1a07",
+        "sprites-nacht": "192ffb622b64dfb50e85f600d42c6683fb406bad9488b4de3ecc43833fb01153",
+        "masters-tag": "d4337e0606fb6e022ca212cf6d2269af23e3b122ba3a718cda55fce4e30cc788",
+        "masters-nacht": "0db59c1abcbb820559a1518c659be216d742e6de4aa104c137ee1d26b9cef77c"
+      },
+      "sourceNightIoU256": 0.9703198687717859
+    },
+    {
+      "id": "32010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "feeea1d6565c489ca38f9a7bc51a1d7c66d97305b9a8ad0d16ea05dc21a6152d",
+        "sprites-nacht": "c135e128134329ba994cb0eae49abf9b2ffa9b0c44ba92204ce6ce6442db1dd4",
+        "masters-tag": "5984714f117b96ef07ef82a31f79ba572e9eff0a14f943289775911a1896f35d",
+        "masters-nacht": "8ef68f336a768e88b1de5888eea1da801797df765691081e5ec7b6a7f41e667d"
+      },
+      "sourceNightIoU256": 0.9941566346544028
+    },
+    {
+      "id": "32010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ea935e582b21241d4ffed8d95b731740732f73f3cc88f77e65499debbea21922",
+        "sprites-nacht": "e50c1ea921e81740223d4ccbd45712a6d0f5d11e4f4dcbd03f02cc4e2fc9fa4f",
+        "masters-tag": "47fc44ec10b80974d17b30952a89a4ddfb0f814d0889bfb2d22045b295bb6cc7",
+        "masters-nacht": "d72572e901aa011e47bebb863f387177798d2f3f4a9ef7ba9e52e329e064977a"
+      },
+      "sourceNightIoU256": 0.9918438452706181
+    },
+    {
+      "id": "33010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c63a31f9f36f15c1195b5ef37a755fb0f2165b26872e5ec25515b09be270cc63",
+        "sprites-nacht": "8968c3eed0387d902e5507a252548e53eaecae5872a350b789ec9279da924f6c",
+        "masters-tag": "2a7748dc1c470611d5f5497a54cb931f63c24e3ca592c85e31a8475cf7f4489b",
+        "masters-nacht": "6b1a69e5285d505b81c6347c91c01fad4b3ed469eac51b4ddc40a00fe1413558"
+      },
+      "sourceNightIoU256": 0.9838251670378619
+    },
+    {
+      "id": "33010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f4977e78827c38ab13f9ee81a44b060ff550699206e0cd2d30bdfb26873a909e",
+        "sprites-nacht": "3fb0770b2952c55224763e547c03262ac4a40d929ae49b369b16ae1ead2b7d1f",
+        "masters-tag": "29a20bdae6ab062b35354d11aa39869ae44fa0d4ac234158b9c6d6bcdb779241",
+        "masters-nacht": "c86cd53ca1a01a95df4a032aa80f2ddb1d4a57abd5e77bb836ea9f0578364241"
+      },
+      "sourceNightIoU256": 0.9951548710849628
+    },
+    {
+      "id": "33020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "23b67855691cd8a7b870d19e6d7a2f1c972a04859e01de67bf3b3b0b3aa30a21",
+        "sprites-nacht": "6723accbdadbda3c0e0736c70c8bece3937b7bb6c18d9c875617bb979d87237d",
+        "masters-tag": "fc44a5cf06c694639f68d689e764307f94320b6cab9bcc088ac9ee56d47f1ae3",
+        "masters-nacht": "828b9e35b6ec3c4caab042f70ef82ce4c24258289ac0f406516629ea104d53e9"
+      },
+      "sourceNightIoU256": 0.9957925999257518
+    },
+    {
+      "id": "33020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d0730c67c29f18bf34785435354550b1d6cac607e412865cfa2bb3719960faee",
+        "sprites-nacht": "232cf5656da3fab692ea32841112f7ec27e09a0fdbbc3c779e297fde2071e0a3",
+        "masters-tag": "6b718ef9ee62ca1e3ee711519ba2fa0ca0b42e464d95bdfb7c9070f266ee99be",
+        "masters-nacht": "0634d6ca64bba3fd7349a4001aa4641478fb560b29a01a71c2337b7689f55c16"
+      },
+      "sourceNightIoU256": 0.98608934169279
+    },
+    {
+      "id": "33030100-water",
+      "pixelHashes": {
+        "sprites-tag": "ccfa0a6845bc7ecbcb9a4c800766e4c5000da2a373e3a14602b6b63035ffa8d6",
+        "sprites-nacht": "643ecea6a2ac59a556aa404174818c30958442d367ffab107454624e9428f2d8",
+        "masters-tag": "7c843f2b10802f314fa43ca7edb1c49a3a26e52ea8f3c6898b126a7f0b68d251",
+        "masters-nacht": "291b2d71938021f95377ebc6c193d18938a7ccba6aebcc0fa74d88f2e528cb92"
+      },
+      "sourceNightIoU256": 0.9867449990289376
+    },
+    {
+      "id": "33030100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "028649b8216f6922a1298fe1725f174232129fda4c6a5ed16a8f44a2cd15601e",
+        "sprites-nacht": "f0bd7f1d6579c2d42ad83a66e8d52da7290a5d5f149b21e563ed10cd866b2f5a",
+        "masters-tag": "f217a8f2279053280103d0399c7541152d076b96d5d2528fee48b96a30e027c9",
+        "masters-nacht": "8859ad347c387e485948398fd1cad7e4fe7cea62b3d21d1e34d676fd75a1eade"
+      },
+      "sourceNightIoU256": 0.9913854037815869
+    },
+    {
+      "id": "33030300-water",
+      "pixelHashes": {
+        "sprites-tag": "bc92b81d66648c3c2dd535a420b2099bc5c82b87b52c091e6ac01fdc6173bb92",
+        "sprites-nacht": "826334ee3ba3fd589b6fbcd136aa6ffbae4ddb18343e11273651b6814e6ee1cc",
+        "masters-tag": "4b53f0e212584ba87cd9ed9b573e050d9dd369d029f50ce83e1b74f3a0230abc",
+        "masters-nacht": "86b94849240a96274b5dffb7b7b80bf1c06224210d99cf77e3482938da364959"
+      },
+      "sourceNightIoU256": 0.9604103056708635
+    },
+    {
+      "id": "33030300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "410bc40ca8b9b37adca92bac7760c2bdc62be72173f50aec654b652a10e5ebe3",
+        "sprites-nacht": "8ad02b73663f3e87d96cb70708e07f7050bb90af29c70bf7d23a9f2d18bfdd82",
+        "masters-tag": "c1af458867a987a18c57e5ea4114bc62fd62c22fa16d59fe44479c56143f3161",
+        "masters-nacht": "18cb8809569f2ae1b95bf9d1975f86244cee55729e5f448f73710f332d25e516"
+      },
+      "sourceNightIoU256": 0.9882501866337758
+    },
+    {
+      "id": "33040100-water",
+      "pixelHashes": {
+        "sprites-tag": "75a41905579c60c7a915557c1687a828d078bd1763945d2dfa627427de20f4e1",
+        "sprites-nacht": "97c725c14173aa463c3eb558e0cfb5f000344cb7fa4dd61a7b9ba67b2c3b4a16",
+        "masters-tag": "1872f1da9dd07d2dffbf0160dbb2265e22a3e66c4440ebe85a1f42f11a494072",
+        "masters-nacht": "b6ba8ce0775bf56e557162eb62abfc23270cf04800f068bc91cfcb1c70d3aa90"
+      },
+      "sourceNightIoU256": 0.9582679953462492
+    },
+    {
+      "id": "33040100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "10691b0a08fe7ad1ffbe05714df9aa149bd3380353423435b61bb67f47a8b63e",
+        "sprites-nacht": "61f874b7d84a5566bc96e09fbda9eda8a84319386a1fa13579ae94fc6e27012b",
+        "masters-tag": "9a782e24690cca9d4d52eb84f0046f72fd39568037712c0df0523c5e6c2545ca",
+        "masters-nacht": "221c0ac3115519c43729a7fe936d325837aedb44cae734d89dec7b57d71508ab"
+      },
+      "sourceNightIoU256": 0.9965760425183974
+    },
+    {
+      "id": "33040300-water",
+      "pixelHashes": {
+        "sprites-tag": "c91c360c763ca3aab11ed5d8a2b386796175bfb3adb7182d0d36bd2fbc17851a",
+        "sprites-nacht": "5a5d1e2ba17e2cf954bf72b9722187f2697afea59cafb6476938e84f35b13c67",
+        "masters-tag": "90c1101bae0d289ee0be8d7f9901368a788f70d71bb3f594a5c1bb5946946780",
+        "masters-nacht": "d73a01c0d8696f1e99c786b2b7c3879d6355c2b922ba84d85f79ab204d9cb15f"
+      },
+      "sourceNightIoU256": 0.984530996052937
+    },
+    {
+      "id": "33040300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9853ac3f035ae99d2ceb129bac66d06eb889e3cfa3f95496942468db699d29b7",
+        "sprites-nacht": "4af2a2c8c338f1f6040ce39c59f1f9da4cb237c7fd72a24ad44dc891b1272522",
+        "masters-tag": "661ac86cda8743c1fd1a8b65c7b89107097bcf2a225a436b70f9a24f73377c5e",
+        "masters-nacht": "1879a32092f11cc1b4a20aebc2dc03ddcc568c392a3bcc5383bf53ae93bc5f48"
+      },
+      "sourceNightIoU256": 0.9847153094002612
+    },
+    {
+      "id": "34010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ae68f17987a6b49a13017fb0cd584bd116a89dab294676050b840bd905570dbb",
+        "sprites-nacht": "bd2226af6c9e8e01ad978c36606c2d198655cdf4c788930a0ccd7fce41739143",
+        "masters-tag": "3ce27230050565910780a3de51eba9a2f4ea9b361b048cb2d9025b2998ce1452",
+        "masters-nacht": "7eed5ea754e6a17a9f344186920da6ab1bc929d7d95eb412722b2f93dba6c81e"
+      },
+      "sourceNightIoU256": 0.9952081696779261
+    },
+    {
+      "id": "35010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "718ea1e6f4104f1dc95dbca410761f48748bcb58c8a4f212fb866540ce1d5496",
+        "sprites-nacht": "af88f42328945525daa8c7c0d9c87c57cec254dcd1302fe7b83cb9e6b28f3013",
+        "masters-tag": "153bbe9024b429af95de6168d0897b288f76910cac3c968a8b71cc39b4bd1767",
+        "masters-nacht": "a2adc201993c03bd7fd896e346dab5b55f60a62b640f660cf944fc977b0c10c4"
+      },
+      "sourceNightIoU256": 0.9964511478318732
+    },
+    {
+      "id": "36010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "e0fc068649fca779709873de2fe79e50ad6c70af45ab11b23b18dbb1c317009c",
+        "sprites-nacht": "0787c417f600ae32ecb5b3c9f472eb29a300565b1b7f5fef60af24a2568823ff",
+        "masters-tag": "5a1706dff35734ac9b8ed9049f306f8c422a66d37f86f5bd5a20ce72ca01706f",
+        "masters-nacht": "77980b3d46711a18a3faa5dc0f06d41b746c38cc3ec8b42cadd36063d5e0f96a"
+      },
+      "sourceNightIoU256": 0.9988388969521045
+    },
+    {
+      "id": "36010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d5451ebe91a75ba3235337e72e5fee4a2a0f7a985866155a86d1a8c20edd9ae3",
+        "sprites-nacht": "049a99c3c3b469dd0c185f88297295e5581ba38d3550a2e6f516cb03fc42299c",
+        "masters-tag": "1052b4d26b5f1575518b4010850c47eb4066fe271499ebeb9cd40eab2a64d0a2",
+        "masters-nacht": "b1805df8597ba5c8dd12816a121e301bfbb64a26cc3ae6fe52c8ebc7fe93ee11"
+      },
+      "sourceNightIoU256": 0.9966348568558513
+    },
+    {
+      "id": "36020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c321a911a036b87796c99cd8baed4a0d9a02175e0b684b5711dc1fd8d158458d",
+        "sprites-nacht": "cc345c1e171d2d31dd329ede9cc3f516bd1fd0ff2d8e28a19ef08aad0c81bb5a",
+        "masters-tag": "84370c136bf50ef5896ca8d3be18b71eabe2888204aa06b0e028e2ecff31d00a",
+        "masters-nacht": "b886f79a9195eb9005a480471c0338b31c0ccb0906bd893f5caa5c41e735cefd"
+      },
+      "sourceNightIoU256": 0.9964438122332859
+    },
+    {
+      "id": "36020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b9e34a616c21597bf1cc313c3330b0b5068b97836d0280e389c28ebde75e872e",
+        "sprites-nacht": "a60e74f597c4b3e667e9ad2f87f4d68ea9a2dabf8e3c9d7e4c832e62ca4f5e7e",
+        "masters-tag": "6dbba9d8ad9a3b6b93f320d8e42f6920d4218aec41b122ba3383f64ac5683271",
+        "masters-nacht": "e6951e0cb0a0f51d73b8dfbc20d3cb55d340de892b914d8c044bba1c71dea994"
+      },
+      "sourceNightIoU256": 0.9950441109275596
+    },
+    {
+      "id": "SEA3L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "40d06cc3925ba763c78de6b1d8bfb47bf2d76a088bf629d307e822babb4afd74",
+        "sprites-nacht": "77345b48318c4f8540bf1cb330c209c14867053d182ae209654a44ff07b540e6",
+        "masters-tag": "656be62b3958623bbc1fb01c03ab7e49628a4ba17b38c47e2ed2cca98eed0a33",
+        "masters-nacht": "bf950068e00a3c9cfa4f708ed1a02e776b7daa208904b994ab20826b092224a2"
+      },
+      "sourceNightIoU256": 0.9940137140369336
+    },
+    {
+      "id": "SEB3L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "3558aa13e3bfa6a447bd78c370c87d21b3e8dcea48ea482baf59bc9a2dfa56aa",
+        "sprites-nacht": "cea7028021375e9a765fe7e2c06bdd21c42406233534683711d0467954bcb06d",
+        "masters-tag": "c2af1ac66eb89feb2f8ad9d4f1cbae23e044511ebcb9df2c64628193217a6378",
+        "masters-nacht": "96366d91c31ed9c008506545d1bebdfcd6f69d7396a48a7cca8e7f9d1ec89dd6"
+      },
+      "sourceNightIoU256": 0.9923494997749853
+    },
+    {
+      "id": "SEC3L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f8a5ef888768faf202b577b82d8e3c6871dfd306eca0eeebdc876ee900140fbb",
+        "sprites-nacht": "ccde3ac6a7f4b5923c7924e342f0b29e9116be5553fbbdbc1500fbc589f67ef4",
+        "masters-tag": "d6bea1e4fb1ebed8edab6563b4c790f79a561a9c28ee25d67c700026c9c526fb",
+        "masters-nacht": "67fb90c7bea054c1a221c2dc5b7bf717e81f3adfaa53cadde1bf5f79a17eaa42"
+      },
+      "sourceNightIoU256": 0.9959402910499032
+    },
+    {
+      "id": "SED3L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "12272f4989c8ccb0444dd3b2f9e080b4aae1331a1a0531adf524f705c8cef07a",
+        "sprites-nacht": "0bbabb02fef005b36a525c08387041470b5cd149648cc4ce4d44a4bd059cb8de",
+        "masters-tag": "b799b8cbdc06347aeed4c580518d0275d21aa9dfcc67b32928b2c4ff37d2fe52",
+        "masters-nacht": "35d3e69ec80fb80e9c21fc63e4f7b87470e509cd4b17a6b507849a872cdeeba9"
+      },
+      "sourceNightIoU256": 0.9788485556585149
+    },
+    {
+      "id": "SEE3L-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ee471bd5a83b8efe4ae8fafbe02be1abe5e37ae95fc178b01916a453fe71053c",
+        "sprites-nacht": "34430c89380ebf44046bd375450e20df761ac564893d1bcd317ea60dd1ea5b86",
+        "masters-tag": "a0c48aab84d9d84bd6e19cf738c400e1d77bc07395fed21d9f9498bc86e0f176",
+        "masters-nacht": "069c28bc790e586c5f47c8ea751120537156e67ce8ccfa35fbdf07c8f092f96c"
+      },
+      "sourceNightIoU256": 0.9897588678893958
+    },
+    {
+      "id": "37060100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5455ffe150ef551775d2dbd27cbdc33caa889f2153e2e1b032a845a296774773",
+        "sprites-nacht": "c92ac6f30664144da9c9c5bcf3eb83064fdebdf3752c8b26cf2499ed40d258db",
+        "masters-tag": "e0030d2fc7faf58f787a55966d73eeb366ec87fbbdd3d8767a1a508377b0adee",
+        "masters-nacht": "a6088b5254fba7980903fdaf02201a3409557713f2d9c5127cefa259b70802f1"
+      },
+      "sourceNightIoU256": 0.9948104046610844
+    },
+    {
+      "id": "37060103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "83aae7827ac55524ee912b1fd997eda30d55a436a4531086ad50ff7b9be69a19",
+        "sprites-nacht": "c32add2d42bf4c0145f4c92b4e9a343c4ac53a3aa4f8ce3939c3a7645878a644",
+        "masters-tag": "0b50af1bbc2104ee4881d1da1c4ebdcb36be8b296fe1f7e6221c47790763b193",
+        "masters-nacht": "669a406e39a5c7f5e167aa1230d3cd60b756270e9892229e26ddb77e44c96ae5"
+      },
+      "sourceNightIoU256": 0.9952628954512716
+    },
+    {
+      "id": "37070100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6fa517d0c65b79c1ab76caccc9dd16438a0934adf3f300cf2ccb3d5a3292400c",
+        "sprites-nacht": "e9a627d92daa4d564b3732a5f260ce8469f57c1162d16c1dbb62bc1110c4e1b0",
+        "masters-tag": "defa54003ade251eee04aa8a8da5dcc13c5d3ae7128239f5b7b5a318f3bd0d30",
+        "masters-nacht": "1c29c74cd2c7e96273bcb67d21f5c3f7f140f8c43c39d66277704436d6f48e0c"
+      },
+      "sourceNightIoU256": 0.987822447859495
+    },
+    {
+      "id": "37070103-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "87919e6b90e446457e909aaa5e38fccb98ffa4b51645dfcfbe0dfd188cbb24b7",
+        "sprites-nacht": "a6222f1708ccdfd0f922c0e44639ed452bdbf159d57002dcfe173193ae22c844",
+        "masters-tag": "c7dc273ba8ded38972f348e6b758be99bda8f2e9bc39ad7bd035cec40ee25f50",
+        "masters-nacht": "984414af4a0eec303d343a92e4d5d9d392548128588095b6350d61fc03b7588c"
+      },
+      "sourceNightIoU256": 0.9911814345991561
+    },
+    {
+      "id": "41010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "61c6f979ae117304cf83fe44cacfbae05322ae2b1add9757f4a1c3c7f48d74cf",
+        "sprites-nacht": "d94dc58f47090cf04bbd9fbb1b5175cac218d49284c6dc0d5b66ce767f5b1f1d",
+        "masters-tag": "bef0f6bfd997a5057a3603a2f72d2b73741494c733cb1f1b6470eee9d15f6f93",
+        "masters-nacht": "d97446d05fefc60769bc3e123acaeb04e148872eafdb826e1b91a63c6a1850f2"
+      },
+      "sourceNightIoU256": 0.9914952787478981
+    },
+    {
+      "id": "41010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "24b3e819ca08543be26536f736210164e796ac15aed2d93fac1dd3eed6bb2e9e",
+        "sprites-nacht": "d2eba90ceae0e372fc4e39df53c0438019d6e54c4ebadb4dc52033aa2516bb93",
+        "masters-tag": "3591837c7ddb8e0264dea500608577789e5ad84a9da87aa503cd2b0dccd68ba4",
+        "masters-nacht": "0f1d93c72701e12bbd6e4d523172f02cda04f55f891ce0eb16702e337c6df935"
+      },
+      "sourceNightIoU256": 0.9969071585221841
+    },
+    {
+      "id": "42010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "4221eb1d171b5bb3fe125bb6bd71672a1c66500e166eae35971419c18e0dcfee",
+        "sprites-nacht": "c090e119fef49cc47cb5173615a990f9f16e6586037241d3baefec39f2944d1c",
+        "masters-tag": "c211dce7500ceedb6903e522292ed34debd935d5371968b2a78f9ea9f22417fd",
+        "masters-nacht": "8402f2d704e029f60076bec1bae26e326da1bd9cee07b3dc7199b0e621f25cbd"
+      },
+      "sourceNightIoU256": 0.9895947426067908
+    },
+    {
+      "id": "42010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "43f495437a8e29a18ca181d840f9968295e680365e7d5f03328b8722d2ab14a6",
+        "sprites-nacht": "985f22392b7ea7f94cc19f226b45551d30dc88d280313dfec553fc31a666665b",
+        "masters-tag": "89bc683b035e511df9b826955412752fd057545a20d1e2af37d33a88a175ec47",
+        "masters-nacht": "5b4b2695139605dc2b446bc873b99902b842c6737770afe01547ee6deaf2f5b6"
+      },
+      "sourceNightIoU256": 0.9966645820304357
+    },
+    {
+      "id": "42020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "96c563c6732be16a2ffcae5cf96a637470d65837947a6631dec9f5193ee7602a",
+        "sprites-nacht": "383b2563a6b3c81d962b3d3b2ab25ee550dced973e6039ed8dd2616bac22b9ce",
+        "masters-tag": "37f3141b8e2d5f64883c1a2d5cc46b35c8ec9891dbd0bee86fbb34b949b659d4",
+        "masters-nacht": "31a0113f2a7cda3331a05537aaa8537d94992d5518e20b5af6d865930cd878c4"
+      },
+      "sourceNightIoU256": 0.9930723645772473
+    },
+    {
+      "id": "42020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "3453cac613b04d34c59b82028c7c5d53e91b07e59b0d823a68fea6d96fd7467c",
+        "sprites-nacht": "e99b6d21de9f1383f303e27c5687e20c1fd4173805e048e488e0bee01a7e2940",
+        "masters-tag": "540efe62d69db39a2b876d3f5b50cb85036de29fb1e69cc8491f1c9776ea617f",
+        "masters-nacht": "f307b5e3694f1e30da8129529c87dd3ad3ca7e87303cb9db7ed50647fffbb147"
+      },
+      "sourceNightIoU256": 0.9975434618291761
+    },
+    {
+      "id": "43010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "77299bf213bc8148abdff23aa0439dbdd6496c2811b9308ae822986c435a29be",
+        "sprites-nacht": "dcfbdabf5fa8962f1671c3fde531a3df1c8ddd2a5d741a6086d2637167af0791",
+        "masters-tag": "325464af7dafe6f0d81965d23e95bc4d7e53568396c20f9501508bee6d295af0",
+        "masters-nacht": "1359757b69901c80385ae1b3be864aa7c5e0b2514bca7fcdcb0770599f7f3c5d"
+      },
+      "sourceNightIoU256": 0.9945425361155699
+    },
+    {
+      "id": "44010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "39337eb3260ae9f852238576f18c57d42a6ae6a9fb6a330e86308ff6c48de381",
+        "sprites-nacht": "2c6094b6c16ab0920d2eafb5fc2742e61c172fcae6087ad624e1eb5f04037f40",
+        "masters-tag": "b766f55f722a2099ee37b7260c524313111e635caa6b6f023dcbcdc6324e9428",
+        "masters-nacht": "420f4d6f83257df46c28988b6d885760127f863dc55b327e798ef6a9c14a4843"
+      },
+      "sourceNightIoU256": 0.9901044101605111
+    },
+    {
+      "id": "45010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9f2cb1ebff18d74007b21d0b767b374f457e0fa895d30e5c34e332057a092233",
+        "sprites-nacht": "0ee6b0eb1249e7c6227f6c798a8b9d3492f8235e0937f0a11a5cfdebb787ed3e",
+        "masters-tag": "8fab48a36a514585e358ac540e0ea970546513d28fa6d76f832a2aafd726a316",
+        "masters-nacht": "f766596958c8c6fcd4c3a6a087784fb244237a72ed7c35555f7f48611159a553"
+      },
+      "sourceNightIoU256": 0.9923877101129788
+    },
+    {
+      "id": "45010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b6385fc6023593dc6e9809dce19569dc57c7146daaccb1759a67db6352d4db3c",
+        "sprites-nacht": "39fdcbdd2635fa05dcf12cd04a7a884420038a61381823cb7f2a9c0f2d34b174",
+        "masters-tag": "d518915cadd745683acf9ac6a49934033fcc00351993dbb87dfa48d665f943e6",
+        "masters-nacht": "a49e55f5347fcf4e266ca7dc905fddd9e59fede4af7af5c3e89fe6ea0814b0bb"
+      },
+      "sourceNightIoU256": 0.9927818073513438
+    },
+    {
+      "id": "51010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b65f91ba68524a941fcef2994fb81cf544ce4dc936b70c2bb3933110b2898b38",
+        "sprites-nacht": "2cde3f2154d653bb41a1ea2195c30ef1d7a65c89e49911928db4b6a20246dd0e",
+        "masters-tag": "fa10fc0261f060cceb89c59c336ec2700d490b4cd5817720e5ca664696977bac",
+        "masters-nacht": "44e24a2fe69eaf934a4a83091272d641a6922436df89c7c689af46318c9a3d1f"
+      },
+      "sourceNightIoU256": 0.9961953309692672
+    },
+    {
+      "id": "51010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "df2b466bede87c77bea061d88c48e623305c0108eabff84ef2dcb4ff7f3d3cb4",
+        "sprites-nacht": "2067e979e18b6fddf589311d03e69197d5992aca4b367a4818b74a3cd7b9cbe5",
+        "masters-tag": "09a39d399a13a238ecf25232a04a88626ded5f4b6e2411a819fe8ad20a752012",
+        "masters-nacht": "b78a2afa2087dbe28e14fbb2cedc4556af4e6e1e6d962a0a0375df8483036e75"
+      },
+      "sourceNightIoU256": 0.9966890158099495
+    },
+    {
+      "id": "61010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "981be3ba2f4ac6d043574350c7fd97ba43adf4e18adeb9d7aad6cfe0d677614c",
+        "sprites-nacht": "7c3963fe7ab57ac9066c7678480f18b271db54972be05dcde98b4b88cc0622c9",
+        "masters-tag": "7ab8770e0e01fe2a286a9f336483cea25ebecba1d1a953f0bfee16ef6b984fbe",
+        "masters-nacht": "525d39599f4bd688704598492445bfed315728afc360b59dcc34e08ff1decb20"
+      },
+      "sourceNightIoU256": 0.9741167335317718
+    },
+    {
+      "id": "61010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5279a482cdd5a5452bdc3ef049f6013dbf09eccaa006acfca3331145cfb4b24e",
+        "sprites-nacht": "9a8ed6b2dce17e1ea2e046222697abcbdecd0e40591e832f3676df5b2bf91109",
+        "masters-tag": "432429224ceece9a9804191d4d618439781d5b658c3d7b4f702d9efae644703d",
+        "masters-nacht": "0385a5bb0da40f221c11793c47ecf47cdb9235de87b1dc3b37191e6557c56f6c"
+      },
+      "sourceNightIoU256": 0.995497226950744
+    },
+    {
+      "id": "61020100-water",
+      "pixelHashes": {
+        "sprites-tag": "2c14c4f9ac73adc540114207bc3a9806c2870c8a971912b1400effacaf5d5215",
+        "sprites-nacht": "7b8f1d2477f57133251e44ede479c5aff52f9e5dba0a83be73dda0902861f816",
+        "masters-tag": "bc7774994dc2f8a55774f7ca344689f4b666434fd4debcd86de9e747e722075b",
+        "masters-nacht": "8bbba6d6bdc4de8680fb2220775b0a5fec5bdce1d994efcd536522e4c319a24c"
+      },
+      "sourceNightIoU256": 0.9751262336470048
+    },
+    {
+      "id": "61020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "34ba6c4b23a8f16aa73a9971f59ed41dd5d511dbefde4ac458808db3f8071020",
+        "sprites-nacht": "4764e867ce9a4715564bd19c9a41fa7cbc1627355dd82d062011435c5fcaef32",
+        "masters-tag": "e1ff37f44f09cfa2a07eb88633adb3259267e961df3bd77ed2a134dab15d5982",
+        "masters-nacht": "e069f8e9c2bfd91369bbce3a8874eee51a0aa149a817bcee70ad0fc5f9f576a8"
+      },
+      "sourceNightIoU256": 0.9848087316996379
+    },
+    {
+      "id": "61020300-water",
+      "pixelHashes": {
+        "sprites-tag": "adc85cef63d0867f84fede1f293abf78c8bccef5ef71fd491d295345ca749d5a",
+        "sprites-nacht": "0c97d96478190cb21f4dbd44e654e3e4230ab0d16be6b18d8f8983ef11bfb2d5",
+        "masters-tag": "0ba3d4a1e178cdca56bdaa01411930f9c58e68fcfc3f77c07dcab4727e71c501",
+        "masters-nacht": "09c93854b60a481b97a6bc9116b6369b7fdced8fa0aa5d343373450495a072fd"
+      },
+      "sourceNightIoU256": 0.9896907216494846
+    },
+    {
+      "id": "61020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "488ff062fc550401080d0f1d33b9aebf1cbac5c821cda20aec454e0817808d3b",
+        "sprites-nacht": "8c036ccf362c9688adff016779c189a15a3f520371523bbdd7fe2970e36b79f6",
+        "masters-tag": "b4143128c1c56ec677282a268bb9b51ba647031fe1e5044a436f42f04e331f0f",
+        "masters-nacht": "34a671e6608d9bbc9ee6f500c19ba688cff03cfbd384fc8995a0e7cd10fde3b0"
+      },
+      "sourceNightIoU256": 0.9899120204339638
+    },
+    {
+      "id": "61030100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "72dc626f4a2ec511c287165c77b2a0bc2d3c3f1a87e8395b7c319cf22e76a5ba",
+        "sprites-nacht": "4511609d695378264a68c2d36b3a0bd66a1cd6514023ca29f5c3a398df6ae038",
+        "masters-tag": "407cbc87fc450c6f95b3cf3fe5b51dbe828e554371cef2e5476fedf2648845b3",
+        "masters-nacht": "b14433e856cb35892effd734f8645d2954b31e2f6e264d76536e17d5c4ee4b62"
+      },
+      "sourceNightIoU256": 0.9859717577108882
+    },
+    {
+      "id": "61030300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d733fc8abb2ce48055fe0b517af04b4180ee164fbc3e369a0e895c904f630509",
+        "sprites-nacht": "8e417f6ff73d6cda48be1b5d9317abd8e3f727efb14d90253c6856d9721460b3",
+        "masters-tag": "7921c07dd14d1083906cffd976aa748a3056bf6791552d7325c59ce2911f817f",
+        "masters-nacht": "62338eda4f29d0a42b3b124e4305f3c3c28b8b7b5acc019dc312ee29a7adf61a"
+      },
+      "sourceNightIoU256": 0.9955631646210605
+    },
+    {
+      "id": "61040100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "15a3846978009e34315b0d3f70d3b0893eeeb8a042f575d2156da0a1c6262f05",
+        "sprites-nacht": "af28c68fef9e2bb8cc236ee790eb976f4a92dc060c0710eb7f4f668e77d67748",
+        "masters-tag": "29ca1860efba16a9402b9a666c52dd4dc2eab7e7ba744838c2371102f6006e16",
+        "masters-nacht": "fc5d1d5ce9f5029b0018afeebfa13f73bceff021340439407550055bd36f17a9"
+      },
+      "sourceNightIoU256": 0.9948139220627442
+    },
+    {
+      "id": "61040300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "47811cf00b595143f431bc0f593b0da0a0d25b968d3531571a21ac5aa2fd67aa",
+        "sprites-nacht": "3044dac5191ada9d9d52ec09c0cef086454bfd3b17bc721933798bae35863e8f",
+        "masters-tag": "788541f06085037698e191ac1851671b79262cbb92100a325da1ac757c67d360",
+        "masters-nacht": "c21a74ffee6f17e0bac8c6801f70bbe176adfaee07d99ae69ba01bbec04c92b3"
+      },
+      "sourceNightIoU256": 0.9956024626209323
+    },
+    {
+      "id": "61110100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "eb1bbb64ec8f9cb57c80f0306357b234344e3274695309f2bbe414492dccd09a",
+        "sprites-nacht": "2792a3dd64cc6e52a8490985b0db003f7aca7d54ea0ceab65b20d876ed08945e",
+        "masters-tag": "ba38b88d3889f267778772d5a065f45ebae3fcc4f57417ba67449291cbd88ca4",
+        "masters-nacht": "06b63731affe139d1923ddb0a136896662386b67a00876a19c477cfebbd987f1"
+      },
+      "sourceNightIoU256": 0.9958507342044995
+    },
+    {
+      "id": "61110300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1207de452b4c538e02b6fbb6c62dff4c85bf4aa787a1aec344767856611bffb8",
+        "sprites-nacht": "7b1900bfbcc59910d2e98a5d6e3b6bcb85465fac911f4b6371bea33c4ccedc3f",
+        "masters-tag": "8902bc21404f37219e5084d134b8dc9ed2233f20ec918d5117ddf8f9150557aa",
+        "masters-nacht": "794b31ece99195ae7fedd3a4c372d397371b543f0f7f4f0fb3936e442a27adf9"
+      },
+      "sourceNightIoU256": 0.9971887420428475
+    },
+    {
+      "id": "61170100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "dee8aca3fac1c6316a251d480e500864b1c2c13ed2d81d9c3cbc10c04eccf89d",
+        "sprites-nacht": "e6bce2d23b6a0b731ff0f7d52deefac8bb68bd413c699025a3b62abb382cff97",
+        "masters-tag": "2049657146865cf6c84ffa5591da3da19c197171356131ddca6b2634ccf399aa",
+        "masters-nacht": "45c9db780d3d761820036a1fd00c573bb6e9625f473a6b3b321da84515f2a927"
+      },
+      "sourceNightIoU256": 0.9850428770856877
+    },
+    {
+      "id": "61170300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "372e9e6642c5da8d977dfa2e0427f08b0e65e5dd45c2afb3e044ede119a751c7",
+        "sprites-nacht": "60a785d2e010228d94ef48e7b99a44964041fb61d5f01698e65404d80fefa48e",
+        "masters-tag": "69cde15d2a083187ec4f63a99b312805dcb8bfb9037937d118cfbad6a716003e",
+        "masters-nacht": "3f02802aa4f89cd65fb31efef8c3dfb302870470a926f07bd110d1509a5f30a9"
+      },
+      "sourceNightIoU256": 0.9943247144010372
+    },
+    {
+      "id": "61210100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5cac7dfb00338e6c67e09d7c7c556ecc37eb669027ed72b2b5b19a86da9fb794",
+        "sprites-nacht": "6d05c36afdf6cc28d873c01ce2ce420a01c7d46620886952730bfa73eeb4411d",
+        "masters-tag": "dffe550439b18658d8035d9ec192d7dc8c5507f87a6424b03de2a0cfc25f4ab3",
+        "masters-nacht": "b3d273572093bdb57d7ce25127d7abce9d85a952e54189511db52511e6c144f2"
+      },
+      "sourceNightIoU256": 0.9932438573635896
+    },
+    {
+      "id": "61210300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "dbbc467036ee404f38a584368ae9f65733b407340defe6bdbd73f927b516c9bb",
+        "sprites-nacht": "b97e89faeabcc1876d953508dde6db9ea1cafce2c6427d4d507e57b9779ba0b9",
+        "masters-tag": "97f0a039d28f0f072ebd83d68ec9af95ca8b20d323a0ebda9aecac71c9e77eb5",
+        "masters-nacht": "e1fd32209f4cdab8ebc345ea089a6a3f7b40e6220e2126a691f63855d309460e"
+      },
+      "sourceNightIoU256": 0.966273959223538
+    },
+    {
+      "id": "62010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "328478c28ba899b8ca2ab28130c631d43b3258d1365b42f125a26a6b031e4fbe",
+        "sprites-nacht": "8b463c1382c5d05f2de513917e6eefbba4d59a40ab29e81dd9c73428a61034e4",
+        "masters-tag": "afd2c8e8557e8eebd9905d11707bfd20cd8d79f9c331cc644332b4062ee30021",
+        "masters-nacht": "53d673e4faa79056e81621d30c1ba383a8dd8d4d74943e8618c1da8e887c430e"
+      },
+      "sourceNightIoU256": 0.9560900573346385
+    },
+    {
+      "id": "62010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7d282b808373093761869d63a515d71e3ed5a62897dfb38f49b7d3f08ad29485",
+        "sprites-nacht": "f4458d7518c79d423131ecaa1be877225561c42fb919185c92eda9d7b98e6833",
+        "masters-tag": "78dd33dc29a4aaea15936949716905978c35db1cd2517a44ea90cec48afe9002",
+        "masters-nacht": "9ed423f23b6301e5bec075d7c3c0e8f6d2b04f5517570703f66e5d3dbee1a6fd"
+      },
+      "sourceNightIoU256": 0.9822346323499656
+    },
+    {
+      "id": "62020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "3a23e5169f75ea4e2e8d6205a988ada0d1afae30ec87fa4cdf44090763a6579d",
+        "sprites-nacht": "f489779b51b8b5b5547cee4eedacc5ba40e41479050441583c68f2fa3a3e829a",
+        "masters-tag": "912f35bade8021e90075406f5aa2d42dec372de609298ca11e96013e9975935f",
+        "masters-nacht": "17a78d23fdc22ef841e0bc81ce2ebed5d7c607c045491edd0b77feaa9e721638"
+      },
+      "sourceNightIoU256": 0.9940607958533556
+    },
+    {
+      "id": "62020300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1170787f3bbf30d570ce415e6f37b7af8a38dba9976cdbc252c9fdadc1cc4351",
+        "sprites-nacht": "2a2731d5a25eacaf3e0dc71f2c13011c35936f52127f008aae16ce62388e7ee4",
+        "masters-tag": "91829f44dde245124b115edbf64a3d9f9608967fa2fe943092b493101aba0989",
+        "masters-nacht": "59c897919a059c24920facdd8171f83e60e1a888122ba969ae19c7e4384d5b84"
+      },
+      "sourceNightIoU256": 0.9961693548387097
+    },
+    {
+      "id": "63010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "8c6121bb8a6ebc41eb31dd9ea4f036b02d659fd5f374a09c24c7d94c986eaff0",
+        "sprites-nacht": "68268d56593ee06e33791dc3eca076ea754380bd1b1d2ba1f03e3e1a105ead89",
+        "masters-tag": "702b0ac613a0bfa8e89c10020a0948b015a3b286d35ea98d2392d50e5f6470c0",
+        "masters-nacht": "e9bcdf80063bd50527c10c18a45c10ea5997af1251cf966cda0c631685242ed4"
+      },
+      "sourceNightIoU256": 0.9670108781333754
+    },
+    {
+      "id": "63010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "06e59f645c009c98c59f0117b93629d6b3090462647f545d9b343b5dc439dfbe",
+        "sprites-nacht": "0dcdc2bc3559f560e0ba01b6c529d3e43bcc161978244a4956782c2601865765",
+        "masters-tag": "a9543f09c21fbab49887ddc4a1aed67228c7c29fd2b790e802382f796249af88",
+        "masters-nacht": "1e1c4156c46b480f6b4fbca75ad6472a3607de88bcf94d86769ead98d53462b3"
+      },
+      "sourceNightIoU256": 0.9969679742277809
+    },
+    {
+      "id": "63100100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "960dc24ea9986ec9b3ab53ccbd95af25173ddfeaa7311363d6210c8764001eca",
+        "sprites-nacht": "f385f463a9dad4304b28765819459729b4a5e7810eaa1c2d51d7042298848d18",
+        "masters-tag": "aad66f4667125c4a1212e51bf1b4718a4d331b5c8a4ebe92f96ab7f2b99e5d54",
+        "masters-nacht": "f20429ef4c35a592b13131105277ee158087721d2a2b95b7f896bdd0e6c56901"
+      },
+      "sourceNightIoU256": 0.9931442019902279
+    },
+    {
+      "id": "63100300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b0253b2683e4779a372465c4ae280e9dab2af4a5e500407baaf94132b87c5ebd",
+        "sprites-nacht": "79c955d4c60980a1e7466ae79a581263e6f46b5730d791175c4ff1f44cd2143e",
+        "masters-tag": "941fec3118ed2700e0e4f32e7e693420f05699e58045d257c7a738d7cb3d142e",
+        "masters-nacht": "e55b0d1f32b537592b8a73d282f6b6478540aa8e3ff9ff4b7923b47f2e1233cb"
+      },
+      "sourceNightIoU256": 0.9838601571087696
+    },
+    {
+      "id": "63110100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "4beeb72c250d455b5976dca6fbb04939ed724748943ca3893d995954f8e11821",
+        "sprites-nacht": "11ce46fd893b851ff50dd28e81a74ad999af35926fecab48c92750965d5ee858",
+        "masters-tag": "6e535f5efab0bfba1cc898610424ca4b6c27c86f860b117434f06f21230509e3",
+        "masters-nacht": "9d10f7e4ffee068a1e72f1a4b5ba25c056afd245973ae1af6dd2965e074e23cf"
+      },
+      "sourceNightIoU256": 0.9901856546986179
+    },
+    {
+      "id": "63110300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "da935525632901690462abd23daecb2fcd3522005fbd933939af7395d6cf163f",
+        "sprites-nacht": "80de162c39e05825a320002872ac4522cc019a10f7264adceb1f27eb4eada1eb",
+        "masters-tag": "87d18204627f447d21491e750ec933c466cc0eb7866fcc8a40ef8b9be3ab40ac",
+        "masters-nacht": "73b73782dd230f179119ca91e81a92f21328e5f020d11ae6e4f1971afddfc9a2"
+      },
+      "sourceNightIoU256": 0.9878329675094166
+    },
+    {
+      "id": "63170100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a93691931448c2385a5c753f0a6cb4f38b6e4f2ec3f7a6da7d154e60fea1243e",
+        "sprites-nacht": "aad4ce2d156c0f36c3763b27eb2977280592ba4ea20623b1e8f3ad224a401430",
+        "masters-tag": "ea9eb9ea8297c7c091286b2aceeba492ad3b784bde3d2b0e71fe438f016e8f3a",
+        "masters-nacht": "85b71c533aee9d3e11716ac7079ca09c9313f3407fbf35eb0155c2dd43963530"
+      },
+      "sourceNightIoU256": 0.9925962856786739
+    },
+    {
+      "id": "63170300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d5732420059a55073f16808f0347be6f21b64351e19033b69f1cad816f94626d",
+        "sprites-nacht": "faaf6dbc08b297e039bc2dd96617101a5f4ca00fe8b551233c1b6d84336efa4f",
+        "masters-tag": "831217aec559b4ad33dfaead5e61cfe16d8a2dfd2b4f24e93b1f0b3d5907d867",
+        "masters-nacht": "faa832bdf3824c81d38f993d771de70f2f826e08901e0ff2c7dc2585cca923f2"
+      },
+      "sourceNightIoU256": 0.9968530218142806
+    },
+    {
+      "id": "71010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1b998ab64c98108159b8ebb482d8ec16958ae39dca53176f22361687f56358dc",
+        "sprites-nacht": "37ef6448056aa229879c99a8d4d13fbeeb3f2a9fb28af8016a7e438c5c59751c",
+        "masters-tag": "9d01dd45ef03109be8bf5e7237303b8d47e3efd4fb0a315f70574efafc671222",
+        "masters-nacht": "273ed2fea9320e618fd9477038788c1010dba0ead97d515b771b8f72e00ffa4a"
+      },
+      "sourceNightIoU256": 0.9958342468756851
+    },
+    {
+      "id": "71910100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f6f2be3fad49aa92758ba198e889b6542b2727d5e499ad0d76a8ecfe0cc99817",
+        "sprites-nacht": "68886859acf0f245d45a9dfcfae97df572cb23159d3d4830e390b19585ecb438",
+        "masters-tag": "b9a5cd706c97fce5e8d0b07d46b64a58778fcc2dc4d1f9252af39ffc9c1abdb9",
+        "masters-nacht": "fa3697b374cfe0a3d40a2c14a943d345d24ea269d35c85842c32b929477709fc"
+      },
+      "sourceNightIoU256": 0.9649810366624526
+    },
+    {
+      "id": "71910300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "fb579da9cfdcd4fd6ad36d568dd736dfe751cf7194f6fb1050844ebfda36398b",
+        "sprites-nacht": "a6d108eb35eea0e08c49f396b0c7a85d7f5473fedb099355d5cfd9622010418f",
+        "masters-tag": "81139b62223a922438ca6df77a578e712cddef313d331cd6a30cf4a91adb6c25",
+        "masters-nacht": "f6440eded7090bad73b55b3505de130a0af28e1ac5db26e999b86b16797a1079"
+      },
+      "sourceNightIoU256": 0.992843783036513
+    },
+    {
+      "id": "72010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "fcc974a39ce2b03cd95637e906e60d4f3c3bcbf4a99624a6f9cc2bea8aec91dd",
+        "sprites-nacht": "7adfd8cbae89decc67414a48aecff46334fc153de5ac2191ee1e924f5970f88d",
+        "masters-tag": "f67fda217a56324c95bda56011102a3bc0c63a1bd6eda56ed6b892593032b3f8",
+        "masters-nacht": "c8f39fbd8c96424369e8b59417bfcdb855bcfb633e9c7e8499fea4dfa9912e12"
+      },
+      "sourceNightIoU256": 0.9943506557864482
+    },
+    {
+      "id": "72010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "90f5ca23b6ed9e37a4b57e5bfd2c81407d5a96e90df696d67516925212cdebed",
+        "sprites-nacht": "074a48c388be7595dbf22e6eb5b3530253b1453df5d2cadebb1598464bdeec3a",
+        "masters-tag": "b839873b0647cffd7b2419a4eaecb4f3bd4db66f8c10242aca481b61a928b2f5",
+        "masters-nacht": "ede0958a207d2c7638f3cb1774e225bd34f8c233b7d4728d4ef76b666b0a0ac5"
+      },
+      "sourceNightIoU256": 0.9951398387706993
+    },
+    {
+      "id": "73010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "cf17590920073f5146df7ecffed3135a8c89afaa8d75854c48f23f5852110933",
+        "sprites-nacht": "ca211f011cba633a25f5e031900c1ae5b5a2d397765860473d35a3eaf6811190",
+        "masters-tag": "6b1106cbe38b3faaafba0a581950211ccf1bf88e7d31b8ec1c3f3c4d1e7f96e7",
+        "masters-nacht": "01217c3240a3b2ebb96bfdceba4f013be3e2fbf822d22b383c8d93a39ef04574"
+      },
+      "sourceNightIoU256": 0.9961017068202571
+    },
+    {
+      "id": "73010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "0d2cc271cec013fc3a81ff3bea4ffc0a106f875819b7dc6713e46eff12a3054f",
+        "sprites-nacht": "882ba629c8f326f199e7a3799b76f599ae6a65744244bbf7ead81d2401859de0",
+        "masters-tag": "b8984f5ece7bcac569bbbc7957ed8bc0f45af89a47b4116a0e11f86a2c0363ae",
+        "masters-nacht": "cb2a8d68441b7f68c76883f3f928223d5c83a1ca434c38fc5165760a25c41be2"
+      },
+      "sourceNightIoU256": 0.9977654820174505
+    },
+    {
+      "id": "74010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a54fb5499e62b2641234e55d086493d853c3ccec453156670ef639d6aa599967",
+        "sprites-nacht": "bb45f19d1da329be05ad2e4b8a242f62696c2f082fed6a10edf39760a2d2e026",
+        "masters-tag": "7afa3ef1cdc866d2d02fec0d6e5ad0ad6264666ce878618aa8d550ed1b2019c4",
+        "masters-nacht": "d2e5f6c9d51f51507ecbbb486a853e4477acaa37ae4cd698dc626dbf1d6e8b00"
+      },
+      "sourceNightIoU256": 0.987597953500421
+    },
+    {
+      "id": "74010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "dd278684c9b9176fb0ae3848bc8b447683c035e375ea306726f7b714bf3e33c9",
+        "sprites-nacht": "ccc895552c0e536ef6427a0f042a9b1d83e5520dac76ab5fc4484665b8d7f277",
+        "masters-tag": "b44a5fbc3fc9d0ea68cd5e72fffc2961dd7b9ef9181f1f2635fa757140b3411b",
+        "masters-nacht": "32512c892a77b814e97425f5241171f4e2a67f1ef08d589d526e3fef08c28850"
+      },
+      "sourceNightIoU256": 0.9967079530638853
+    },
+    {
+      "id": "74020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c343fe484b05a963f978ea80196479675b54a297d77766db23d910b78c6fab2d",
+        "sprites-nacht": "3b5ae57a17fb3956ebe4798cf3e798d6918ae33c15d5e182f175f0eef847c2e5",
+        "masters-tag": "7741ccafb729d02ec0a5b2294986ed07841d18aa41f4a436e94ca6370b96889c",
+        "masters-nacht": "f7c36cb502dac5fce1e7dd52dd253f487da1c3d37db573e0bc3afb7d009347ef"
+      },
+      "sourceNightIoU256": 0.9941849756610972
+    },
+    {
+      "id": "75210100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "4fc258def9f3f26c3eeebf72076cacc1a4eb7e440e651f5f09de1ad955418459",
+        "sprites-nacht": "cec20cb8ebfae76b7de744b4ec07ed2264a1ed7fbdbdef108622363b4ed9fc51",
+        "masters-tag": "778c693ad7997fd9dc2c4ac6214d8845dce2034d3439f8dcc6a8e470e1a8e428",
+        "masters-nacht": "0a089d76ac2c8aa9096bc6afb99f366a252aa0e1b59d3fd3cda3c5c0e7a71e17"
+      },
+      "sourceNightIoU256": 0.9884642200671864
+    },
+    {
+      "id": "75220100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1ddaff4be8e1fb25bbf6e4eecbd560cbaf446237d49fefd37c3a7d9bea263886",
+        "sprites-nacht": "300d34584d8312ad734b6898951784adcbdfb76aa084ce6b864c6c53ab82a562",
+        "masters-tag": "0da64c73d9c6b0db7e9439d309e9d4019343e20aa3de5f9cd26d79cef96e1a67",
+        "masters-nacht": "9016d0b9fa602e8a90d5f77eb30457308be8f95d676366bd27855221dc3182b5"
+      },
+      "sourceNightIoU256": 0.9317180616740088
+    },
+    {
+      "id": "75230100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "07898b2ab388231e7ffd4bc50d806eea760e9fad24549550c42aafea103aaaaf",
+        "sprites-nacht": "485b856378191edd935085a43fb604ede56fa87efb5397f47745bccd88d2695a",
+        "masters-tag": "404b927e4943bfa179573f87515d3982141aa53b93cb0aebe2e26a6fa93a4cc9",
+        "masters-nacht": "306ad7f27b2d1b095686aefd5c11469a76e2256a51aa5354ae47e10d49d27d53"
+      },
+      "sourceNightIoU256": 0.9832288226781938
+    },
+    {
+      "id": "75310100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "609f91556018bfb5f33036cae42376faa882b888598a4bc4a16c7726271fe8dd",
+        "sprites-nacht": "4ada7c8cad41ae4e082dfe5254809b55b42626b9978b87531fa50d2b067e656c",
+        "masters-tag": "455f12e687454eb95f24901a87bdd8ffc7b98a43ed83af1aa17e508966638516",
+        "masters-nacht": "b2ff65661068b89f77408af129cf5026f4a2201f5322959625fd08874e50b646"
+      },
+      "sourceNightIoU256": 0.9688468691878487
+    },
+    {
+      "id": "75320100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f8ed807331e28c04efa5da091dc2f6d4fe7cdab6adfcea9e28f878fe9b545890",
+        "sprites-nacht": "1c14b67ba949e42f7044dc877b3bb0834fe6c1c93941387538df951ce58a2082",
+        "masters-tag": "b98d4f447b6c53b2ff80d34c975e83064a9c1cdb32db54b2af86accb24c5f825",
+        "masters-nacht": "ec72eaa4b6b22a1c2fa9aee19d2beb5992869867a23bf39c27a1f84beb2209f5"
+      },
+      "sourceNightIoU256": 0.9937603993344426
+    },
+    {
+      "id": "75330100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "cf9d0f84966821b19f42ce8118faac8e195bd4fdb6f8a70128cdaa02c1d62a1c",
+        "sprites-nacht": "abd5614cf5c80656ae4a135f7a4cdf20f858d912f444fce96ad801350c0df579",
+        "masters-tag": "d33018cb4f8f97e0086d2789a98fd12349dcba93579a17e5dffc8498d1268279",
+        "masters-nacht": "5cda254526185fea7253ac9d155c4c9fe715af65f15aa74920745e17cf3ebe9b"
+      },
+      "sourceNightIoU256": 0.9799266134254263
+    },
+    {
+      "id": "75410100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9eb094c3f2f2846eb486aba27e1005f388e1a19f12b5c13c5938aae06104dee8",
+        "sprites-nacht": "bbf73d9b2948568c4fd5eeb8f3d6d75e1f80c959d9ab9cbd38896b33c6412f70",
+        "masters-tag": "6d5d6134f0b2a5327f1dfa1161d5954af4d9e1ad20bd05b09be170a42084d0ae",
+        "masters-nacht": "979e04324c86dfba5dc4e2be1f4d351aaefa5635276ecdce86f2926549d5f516"
+      },
+      "sourceNightIoU256": 0.9938364725658376
+    },
+    {
+      "id": "75420100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "e3f64ef3cb876db4c765ed2f043c328035643c7c94be14959e8332a261d7681a",
+        "sprites-nacht": "1e895ec2f214178c1958a7a58f16b3e50710311e1b59186e89a12c4c19033be5",
+        "masters-tag": "7f0e1847488829202e709f3814d1b9971a802018673f158518f122595dae167e",
+        "masters-nacht": "be93f9991799e225fb8b433084ffe9b579e2d3a34b2344381a1f976a93affe5d"
+      },
+      "sourceNightIoU256": 0.9896465825938036
+    },
+    {
+      "id": "75430100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d0fc509c3d186124c64f3915c7d3604f3e6049635af8842354f83074cc84677d",
+        "sprites-nacht": "c00c12068ac21dc3dd7c0908de22d506d8c76804ad5ba9d1d4928e2768b88cd1",
+        "masters-tag": "c449ca4837ef8b5a4de5b1bca89ecea2a800429b1208e8caccc02731c7b094da",
+        "masters-nacht": "1c7be77d065a6afa92c61edc66a364597c078bbcb257dae91e2f299b0303c82e"
+      },
+      "sourceNightIoU256": 0.9973854310407437
+    },
+    {
+      "id": "75440100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "995487a76d739a7539f3bfb1e81f952f758f418a9cf71727ef9c16dc19e4fc39",
+        "sprites-nacht": "5af4eb827980b2789d2998fb423cdecd5233f8d2807bba6d0d3ca61ddb18914e",
+        "masters-tag": "a645b18483f78088bc020a55e37ade3f45a2c5da280616e9d02ecbfe1afebca6",
+        "masters-nacht": "9fb09c644ff4d548e8d4a8148bbf51f12bb52f34f2444f62cee3f72586041015"
+      },
+      "sourceNightIoU256": 0.9959261374452694
+    },
+    {
+      "id": "75450100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7417b1c90ad66edd5aa4fe35d903256da631bf2b0c7ac6304aebf1ac95a1df8f",
+        "sprites-nacht": "6b87e5d6dbc29c89aacd1539aedd117c38a1d7af464c2cf0a2b6c28b15ac59fe",
+        "masters-tag": "3f1dbfb7f05637ac071f22b6dd573b96376a4e9137a8747c0c82c9af3af38e40",
+        "masters-nacht": "1f6117e89cebacd1fba8cb9a57f3649b73236872a4938b64d5ebf7fecff9e474"
+      },
+      "sourceNightIoU256": 0.9896208946496443
+    },
+    {
+      "id": "75460100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "df6e892f6ce713c9a9192a512328d5ccac4c67cffe0f9ac7f1ec9d729510ed5b",
+        "sprites-nacht": "1d459f68d155f097570b14334190afae03492bf1b4a0f20ab2404437fbae6d43",
+        "masters-tag": "4d35cc1a20cc681981a0d1a0d099c22c12f04c55deb22ea24c3312d2e4890f86",
+        "masters-nacht": "e718509b32240e70ef13635ed1edb563fc67abe8990d14b2b05b339214c1d85f"
+      },
+      "sourceNightIoU256": 0.982873234235066
+    },
+    {
+      "id": "81010100-water",
+      "pixelHashes": {
+        "sprites-tag": "709fcf5d78457d852923c13cfa4d3cf434e7c9f241a63685c4511b3bbb5a0a88",
+        "sprites-nacht": "1cb673b21c2ecb0167ab42fd5ef828705d0e4f4412a249deed597cd6c22469d4",
+        "masters-tag": "10fed1e6ac322ac21d2b0bf3b00328cbb54cbcbc2ccf5cc7fa4ea2d6a9846ea2",
+        "masters-nacht": "01a0e6060ee99857981f73a313b11d1875011001a5f3e1bc982d4300a4e4791a"
+      },
+      "sourceNightIoU256": 0.9899258430110536
+    },
+    {
+      "id": "81010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "8abe365bac22c8380fff993ba0db5fe9814a642c6c60cc881ef9a094e7b040e0",
+        "sprites-nacht": "9c91f2973d03cc7d8d9dffce958b41ba7f6dc91963c1260819d643b68f190c86",
+        "masters-tag": "0d87169e2896f2e1320b6af4e4550ebfa5b0d6c2526ca3811cbb1361da63e857",
+        "masters-nacht": "1c775eeb66adc56d57cdd70ae6935b4cfc334758d7570a85efb78a53fe406ab6"
+      },
+      "sourceNightIoU256": 0.9945134051908635
+    },
+    {
+      "id": "81010300-water",
+      "pixelHashes": {
+        "sprites-tag": "5b3d98829f47b4b5473a79ccfb21edc160203516a7bc6e0860f06265643dc185",
+        "sprites-nacht": "0d037e0643213aea1a296b1d827901b41ff6cc5ce42074428deaf11b5875f7ec",
+        "masters-tag": "c9e213120fe730b1661cc119f19df1acf9b61e3bd1a9d254000ba46823ba7f77",
+        "masters-nacht": "6db80c8657ccf718a6808ddd85e93d0a80297ed20ba1ae045c395aab2eecafb9"
+      },
+      "sourceNightIoU256": 0.9866415895061729
+    },
+    {
+      "id": "81010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "be561843f8afcb710125357934c72106639b38d462023c16d8cf4b2b9e126c81",
+        "sprites-nacht": "88327f7dba0fc9ed54498b3c20d78d630f82c509e6b230e972b6e07c9359dab8",
+        "masters-tag": "ed6bb6f7ca194a7ffce0b86dba7d97b6e92225c448b525a67cc3f56a81c97aef",
+        "masters-nacht": "329df1a4c8004e09bffb91d51b086dab8b9a35a1062f080d9e9b62eee63783f0"
+      },
+      "sourceNightIoU256": 0.996155392501759
+    },
+    {
+      "id": "81110100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a5a1b2d421b554ab22ae9b7c0da91dd2dc4cf139f515a806afc388a06ca0f6cd",
+        "sprites-nacht": "7c6a326b1006bf4dfa18af3958cdb1ac63f5a6c9657469a9eaeaeeea06cc0930",
+        "masters-tag": "99516394d141096713f968c0bb30f7244c4a99d72de5c982e6063a4aea133e20",
+        "masters-nacht": "ee67bb24a86be64ccd914df45c68eade0f4944ea7935ac37aff38444ec6f1c8a"
+      },
+      "sourceNightIoU256": 0.9961247745846602
+    },
+    {
+      "id": "81110300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6f4fa823020f45c2686a6c8d094044fde7fca02a4d19d2fd0dfe8392abb73b98",
+        "sprites-nacht": "afb4334ec96746d768f013500ca4918c31f0897cdbb2bab8bfb22d418c9110f2",
+        "masters-tag": "f8d740dedd6ae922b9e15e508ed15290f54ada943ee56334171c938094eb12c6",
+        "masters-nacht": "4d8c262e46bdc9b2d73f990d1d43c9d829602d9781b0918257e45b9c9cb32c80"
+      },
+      "sourceNightIoU256": 0.9946574941451991
+    },
+    {
+      "id": "81120100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5eaa3cdc7a23a247df3da1a3733f0b41f15d1dd364a9f457e0ffd59517e8c3fd",
+        "sprites-nacht": "332a3269e31a524737eaf5c2ac66945e07957c91bd72441bb7f465a2f54ab462",
+        "masters-tag": "03bee749c0465c1f9815a2bf35e1fdeb79892f928c1822fda17c408ad59b8cd8",
+        "masters-nacht": "7fbd75d2671af316a9ecd4e5c130c6ca42093e4d6848c1f18bf3b776670babd5"
+      },
+      "sourceNightIoU256": 0.9803783019893467
+    },
+    {
+      "id": "81120300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "4b8b6f0c994183f035bced281724369c56a1e88536d6b8d6057f858e91f50420",
+        "sprites-nacht": "7408074bdaac59f6a4575f37032f33104198cd4e8aaebe02300d7e546b4fc905",
+        "masters-tag": "0c1aa6019a673fde2e610ee79db684cd6e36e6fad2d75ffb2948f3aef1512234",
+        "masters-nacht": "7b10e69a1328ba3ca8e454d4e39579db578e62a4ddbe766e8dce50d10e4efc20"
+      },
+      "sourceNightIoU256": 0.9925767358353762
+    },
+    {
+      "id": "81130100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5025beac2a9f454028e020da8ce4f2d969a32bc60c0f7d2799f2504dbe2a4246",
+        "sprites-nacht": "6896f4a652407924a66a1499b605975847a4002937ca4f1ae89da2f8bfcd53d1",
+        "masters-tag": "e112bb94b5129a0748f721bc311304dbb4b11d0e97566983db94271aefdc1e78",
+        "masters-nacht": "2c6966ebe279d4a68a759773c5089429b05e1b5e28182f274f8015fb79061609"
+      },
+      "sourceNightIoU256": 0.994703728717165
+    },
+    {
+      "id": "81130300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "8ade39cf700accd8fc5ca8e06e2073ad1a00e492b0943163bb31b41c060c83ba",
+        "sprites-nacht": "f21dc548c3307457b04071e0432a1f82b24864f4ba4623be43daaffe75307168",
+        "masters-tag": "f1483fc0c49c94f4738ecf4e060d85be3673cd0238a23b18eeb6ce6af9db07bc",
+        "masters-nacht": "ab0753cbfdcffc75c25c20420e0870c9e6a1526dce2f06ae0598d6247882b5a6"
+      },
+      "sourceNightIoU256": 0.9957614873326269
+    },
+    {
+      "id": "81210100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1289342ece630ede11e2e4e80f377e983591321a9a56c0dd1ed4fa06631070b6",
+        "sprites-nacht": "37ec3218f455381b7d966df5e305cefdb558a55f5505edbcf6911d4bdf33d5df",
+        "masters-tag": "71164ca5a8c2d2a874d696c07c2af3ec448923695722dbfbe1c981ff5b5f8027",
+        "masters-nacht": "a2100e50ca3a592f02ff8f3da779254144ae96e2bfc5cb70f5583039f1b5d430"
+      },
+      "sourceNightIoU256": 0.9946236559139785
+    },
+    {
+      "id": "81210300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c24ce44d71c71d767324100272188f162dfc46f048c332d1937e654f37f20806",
+        "sprites-nacht": "932fa8a66ec88349275c6b0500d5760bf96a780b279870f0f7d09d92ae41c1c7",
+        "masters-tag": "2849a3525dbfbada0ad87349d4195a1a9746e92f38e862691bcc6c5151400059",
+        "masters-nacht": "5618ce9c4728c4e5865ee4e883026791fbe4bdf8ede5b341c7cedbb8c62f45bf"
+      },
+      "sourceNightIoU256": 0.9947373696872494
+    },
+    {
+      "id": "81810100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b63adac0692dfb381c08e23f16540fa45f750e48cb571fa9c14e2e945153a297",
+        "sprites-nacht": "8c65f04f7920d89336c8c086f288b3262d5be2b378243149b852e72c71eea386",
+        "masters-tag": "9bc48d516f9baf72fb99a1bad862514a3aefa1b0ff04fa93017cbddb2122027f",
+        "masters-nacht": "58d3e28b46c837aceda7f96758454d8b5c3affe96e5101a2e7a5b2cca3f22cbf"
+      },
+      "sourceNightIoU256": 0.9918113624816951
+    },
+    {
+      "id": "81810300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "3cee369597b6fef400842b626ac9d135558840ecc8bc20a4082cf7e58fb0576f",
+        "sprites-nacht": "9bc0729c8e1092628697a565653abe9f1250492199063f2b0304e3dd95e93aab",
+        "masters-tag": "ec9df38a7785de64afb048cdc97d86339a22abb4294099f95676f3443bc88708",
+        "masters-nacht": "743f5f1b341d6b7a26e3e97bf3b224aaa5d6a440df701f8ca5dc5b23d2cbc471"
+      },
+      "sourceNightIoU256": 0.9942228668116992
+    },
+    {
+      "id": "81820100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ea784470c47d2618676f6893b736a017e22004feb0031dbb00397b841fe6f2ec",
+        "sprites-nacht": "b252396c314397a31624309b408fab1b871fc65340c00106cbf401383cc0efe9",
+        "masters-tag": "4ab46609f63f02e47fc812a33b70ed708d97e08f76fa653abb073b0d35db69f1",
+        "masters-nacht": "0489a1a1984575fd0a816db1d15c0bfb06c082417556bd957acd245f72f5b72c"
+      },
+      "sourceNightIoU256": 0.9951881014873141
+    },
+    {
+      "id": "81820300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "34a4637251dc0065d0b83a81c443317a1e9c0362e096b791093957c48ed1f20e",
+        "sprites-nacht": "d354216f49ea9826a81a095e5dbfc05651c8b81563d281cfcc207b15fdd19d76",
+        "masters-tag": "ac3afa8f344b02891592e34145036ee518f9ea0096366cda1c4790e18f0442df",
+        "masters-nacht": "4781479de6bc6be3e66ef192868479632fba7b3500fd110b35866a8599710c88"
+      },
+      "sourceNightIoU256": 0.9835577975538952
+    },
+    {
+      "id": "81830100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "0048c34897cf97a7118754f4e0e32e9a63e9fe65c8ebe174846a9d7b44a9c3d4",
+        "sprites-nacht": "b31111cbad60fcf318faf50eca0b1c95ae722f3260367da11c442a66b339ce61",
+        "masters-tag": "5f0d6299a410f99a977f1a598b3676188b83d0f5ec9abaef3ac71353c99241d9",
+        "masters-nacht": "f9baf50aa1e2be2276173394e4d51817f9e03ad6c36a81da4c29ee145a5f989b"
+      },
+      "sourceNightIoU256": 0.9859335038363172
+    },
+    {
+      "id": "81830300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "cd33da5370f48606fb8a838a6e2e72c5011865cd8574313d3e743b28c28c2b11",
+        "sprites-nacht": "12a61c94addd4199f18eb9d4814f66ab53ed1673591b4387d9c0b2bdb3cb3339",
+        "masters-tag": "5bea452114be20f73c312b98e492871ee6ebcbd915d85b011bfa14a497926cb8",
+        "masters-nacht": "697482a7df5f3d69105a22ecdefc2df933913d1fa90b49f1ebbc34519570a05b"
+      },
+      "sourceNightIoU256": 0.9916841687006869
+    },
+    {
+      "id": "81990100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c87ba9a51cd880b1050bcd717415c2ea9f4b40c7cadb17f1e2b94be40cef46bb",
+        "sprites-nacht": "18864b4379e54516e4fe6bdfd8e263baaa9a887b72d75c9af1aaf73b999f7466",
+        "masters-tag": "cb7dae59e37b16c46eedd98d2e19e14303312bdb0a01b999922406ef13e14dbf",
+        "masters-nacht": "289454929994a03177a2c34b751a26d033037e638a93f65f64b753e76035f73a"
+      },
+      "sourceNightIoU256": 0.9812526781888302
+    },
+    {
+      "id": "81990300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "4eb91dda7d311c2ec1c3995ee0fbe96f4d9aaa40f027262ea94814bf8fe1aa2c",
+        "sprites-nacht": "cb2fe6e08507c57d7c7ede3ff709669b624c0b4ef1ab8e58e3e60e5b2fb0e7d9",
+        "masters-tag": "2077636359a5f5e0b55ad60ffeab370e114094ef66d65aa0112a83438743c6f7",
+        "masters-nacht": "a4b3535f848813a5a8738948d2e087312be9a955a813a71d9b18530b1aa9b3ea"
+      },
+      "sourceNightIoU256": 0.9943618413227072
+    },
+    {
+      "id": "82010100-water",
+      "pixelHashes": {
+        "sprites-tag": "9edda8983652700f2fdfa90ce31f09c90b4757d0925756c29cbe9c796f1d7267",
+        "sprites-nacht": "20b3bfca42c65e0393c9e7e7a0f1476fc1428eb398a190010848bcf533a942bf",
+        "masters-tag": "f85866e30062c88b7f31efa908e22e2fb62729979df050993f6427173c2816db",
+        "masters-nacht": "6469ed65e6b4c37d0ab75ced5ae28e0ce371f1aba6536b8bec87805a628e323d"
+      },
+      "sourceNightIoU256": 0.980842574664085
+    },
+    {
+      "id": "82010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9fdb26c30eb1809f037047250ee6a66975811c6b996a127fc2c256d372ddb466",
+        "sprites-nacht": "d9e683d0803fb574fd6745e45d48d47b099fbdb36a27d529b4950b96fb7308c7",
+        "masters-tag": "24246fe092aa651e850e38093e8ea8278640b6aaaac01c9c8d2b2ca09e00084f",
+        "masters-nacht": "37eee22871354c626470e09f77f234ddc483f37b05675ab5f591e764297ce30d"
+      },
+      "sourceNightIoU256": 0.9864997993213412
+    },
+    {
+      "id": "82010300-water",
+      "pixelHashes": {
+        "sprites-tag": "81f2573c9182f3115ef912b864766e987ec49c0928bc5dbef929203357c4d38f",
+        "sprites-nacht": "ab8e59b3837d6970aedd04fce2dac9ec5f8f3d30d8b8a1644ef5d56f4d9b014b",
+        "masters-tag": "0c5706295cdcf413282fcecb4e1bdbf644d610dff1c6fb52b5ef67263ea6dc78",
+        "masters-nacht": "b7b2bc4edefa2b94a19f16e7f50d5358a412a88dcadbc322538d54b30fc4d4ed"
+      },
+      "sourceNightIoU256": 0.9315406854352036
+    },
+    {
+      "id": "82010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "371fd6ed8e90673e5b1c480fe04437ebad7e152bc028b9807b4ac0171203284d",
+        "sprites-nacht": "ce30027b5d3ba1b3b6e1c3b594fda1b421cf174d9c066879b6fce436dd2f32fa",
+        "masters-tag": "ba620384d1ab302925f9f092534b6bb26a2e3958dd5059403474810b62f57fe7",
+        "masters-nacht": "676978c0dcd58d1bd5286d828d5c0042c1517132f6df14a2b72af8f7a38918a1"
+      },
+      "sourceNightIoU256": 0.9918503626050118
+    },
+    {
+      "id": "82810100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "61d8e64ee2b1092fab8aee493bb20f8de6699cb8398c42adead7db343c9d6453",
+        "sprites-nacht": "8de9ff3cce4896ff0d440866c50b525a7063b3f56f963823538237270af4c273",
+        "masters-tag": "78a3a8a92e0e152bb2c577d30d895b509d02b8416e109fc00879813a7c104880",
+        "masters-nacht": "47074c30a9ba298bfe74f51b645fe1292e2dec4f43b012e85ec5cbddb73318bb"
+      },
+      "sourceNightIoU256": 0.9955828361633777
+    },
+    {
+      "id": "82810300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5c8d8ad858f22f9e2df1c411c138bc52d76e45f5f5f06e3c8b60748a2866a74f",
+        "sprites-nacht": "f4952c0c434f86bbee568e3f07e18b189f177a1160e6f5344fb9a1209c381e10",
+        "masters-tag": "0d2a2255d27eb14abf2706f4ce9dc1776d7157b6a5aef328f861ad47a87d6f1c",
+        "masters-nacht": "1581bbd9cfcf1edaa6fe38cc76778b50b3c512cd73ab7738fe8bdaf30432e794"
+      },
+      "sourceNightIoU256": 0.9954614655444806
+    },
+    {
+      "id": "82820100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "82fb52688db5f0a602478cc4375d10eb45607b701a0f69af3ae31b1868f38b64",
+        "sprites-nacht": "7eb383968851a096252735daed4f315136551a0538ecced075231375c7a33624",
+        "masters-tag": "04026e50dabaf49b2108b9b4f1a6ae3858a34bb2bc134a31d2667782d39e6dfd",
+        "masters-nacht": "00d5b3ee4ee41d843b9d649a1c2183ea43dbe68d99920aea7a0aca95beef5c5a"
+      },
+      "sourceNightIoU256": 0.9974510983188705
+    },
+    {
+      "id": "82820300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "9fcc3f2e670373d7aa5241dcf595a0e53033a6c55e0be243422a27d2f4954830",
+        "sprites-nacht": "f9f29e3f0e9e81ad23f3703c374c8d8883a86b141c9a3349f9bfe8d18d7dc2bd",
+        "masters-tag": "91c38842f80bef4897b7f3990a417f1c84cead11a100d3cb2f5e20fc776e6c08",
+        "masters-nacht": "2981c347acdf71de49f34bc9ad6d6ad7221b7d863145c6a5c6d4fdbc1ecfee99"
+      },
+      "sourceNightIoU256": 0.9910178669866079
+    },
+    {
+      "id": "82830100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "747a6016db2825fd6d5c237cfff68a0e9458e9823b67dd689a8a5e1c34673569",
+        "sprites-nacht": "706b1818ff6fa7c9616af2ee184d889c498959d5e5b07d8e4bd14d9cb81852e7",
+        "masters-tag": "75e5fc1854343b546814dad3cdc89a375d895df818d760b86051f639984823ed",
+        "masters-nacht": "1111a7d66f2fec75cb43978ced7c7644f695c7d3ab0290deae31c5d884b92c88"
+      },
+      "sourceNightIoU256": 0.9971649798805023
+    },
+    {
+      "id": "82830300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "953f33d4dd35eeb456e5fa58ea551508db747471aec559fde8278c6509034864",
+        "sprites-nacht": "adbc684d8b83eaa80a2cee4304e37f637a5e41355bfb54417ffbf6dcd5a7e024",
+        "masters-tag": "a9eb0ddad9c2c62442ab97088efd3fac18d6528a9a0daac21b3a10f42102ac7e",
+        "masters-nacht": "32bcfcfad282282aae5519190a8cf6d7f0f90178b3b8a934a8f4d8d6e1edb145"
+      },
+      "sourceNightIoU256": 0.9955542479814324
+    },
+    {
+      "id": "83810100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c655e237d9a74609576bf56fb01866b0de551168e180410944cd017c26204006",
+        "sprites-nacht": "61608d097608b8cf9a7d703d54301473edfd349b7a74df6202fc15c8b46cece5",
+        "masters-tag": "4631be6494361e1ec19631386450ee162b217f2e16f2f6c5d2603faa409828bb",
+        "masters-nacht": "337bcde30e9f967402b89152c213f73d455086ef57787223cd3944cbc2cc75ce"
+      },
+      "sourceNightIoU256": 0.9951019291284717
+    },
+    {
+      "id": "83820100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "1a929956c58f1284cfc72697af645fa9f83553a0bde26836dbb87ee89fa06a41",
+        "sprites-nacht": "8734c3df767cf9a23b1cc498ecb1e5997aa8e609a5d8384289545744e4fb580b",
+        "masters-tag": "76e83e82f9fc1c5858cde82ff17c6f5498ee6ccc93477382259962a9c0f3bbcd",
+        "masters-nacht": "fabac7120051b0b5f051e82eb70920a8e6019cb5a4fc028a06e547bef62ca3db"
+      },
+      "sourceNightIoU256": 0.996164115678237
+    },
+    {
+      "id": "83830100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "616a4d0100bc71bf895429b6739471b8533db24ca9f48ce39000b56870881df1",
+        "sprites-nacht": "81774653543b46b55c74290456a54e505e0e75d93e5a378cef04bf82df818252",
+        "masters-tag": "a42b85ba84c2572f617b8bc38eb12cf5e2a27e329ae249e910248a16b79740eb",
+        "masters-nacht": "6d75af54eb1b2ea3bae7cb92eff8eb29dd88b7e6333faafb73957445c21986b7"
+      },
+      "sourceNightIoU256": 0.9790452951044685
+    },
+    {
+      "id": "84800100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "80e8e358bb61d4f9417f02a47a60959c51bd42c5cb8adc546cb1613ef73b6b40",
+        "sprites-nacht": "88dcbb4b0ce6944ca5cf6703e2011f02e177e2be916403c6bc5b952de3c80cb4",
+        "masters-tag": "53a688cf8744cd306112e2db9bad08970b3310bfe6b72f5ffdb5c858b33ffbea",
+        "masters-nacht": "1cfa41f93d868f8ca5e77e5286d044d6f934b1f3902413afd3b420515fdfc24a"
+      },
+      "sourceNightIoU256": 0.9937388446610194
+    },
+    {
+      "id": "84800300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "90bdfc71d1ad0247e2fa558ab0021516ad5a07933371c5a410db061793fd8679",
+        "sprites-nacht": "5b3a0678e49e92f16a3a108aff267e8e2bcb5e6bbfa1e8bb1eb40d203ccf6a56",
+        "masters-tag": "3541c8265dfc8845ad2517a8c867ca6622c0bde796930e4dd716a9d572b8b812",
+        "masters-nacht": "4733f31034d150fc6f1b247ee591d0391dc892766473fea513b71c248839ca1b"
+      },
+      "sourceNightIoU256": 0.9972269383135257
+    },
+    {
+      "id": "85010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "15ccb888b122e5d1d7fa14a326d87debccd9d24efb113e94f187dc5be5069d29",
+        "sprites-nacht": "430150737f98acde095efa40fd061bde612710f2aaf3b4841bf0f78e5c442e7a",
+        "masters-tag": "a4fbfff8ca1c53c2ccb73eb27aa4260e206e6003067dd59d900f13bd48812e01",
+        "masters-nacht": "7cefefe618ac2f739eab83a35ad16b21c86e51de1a00da3e985176ad4c9aafd3"
+      },
+      "sourceNightIoU256": 0.9848922461675184
+    },
+    {
+      "id": "85010300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d15dd0970c3d58b9e272ff88a068fa036040187a174997b0b10e0c288fe061ff",
+        "sprites-nacht": "b7d1d0453b03cc7f67b83240044f19e049937fcf47c89660579c4ac6b4b7387d",
+        "masters-tag": "7a9bf77cdb70728b33b187dbd46eb5693e7464705aae7abca97fa3438d89b724",
+        "masters-nacht": "53a19096a09af5d6574b77738c8f5abdd5f3abeef8211d58de42d33d6613d5c5"
+      },
+      "sourceNightIoU256": 0.9828416616496086
+    },
+    {
+      "id": "85120100-default",
+      "pixelHashes": {
+        "sprites-tag": "00122f504c379e8ed2e4e8488676f909bee028335a7421d46ff615b664bd5e45",
+        "sprites-nacht": "e9361663ed280d6dcb40d0960d3b4b106cc3a70fd194ebcc5f12df6c6cf3bd1b",
+        "masters-tag": "03d8516c9eb2a6fbc7c630ecd7e669f68100c4741b724f1c186417066268ee85",
+        "masters-nacht": "9816d1103f5bd57d52ec5c442c0bb035181040ccd930637b2ba0c290022facbe"
+      },
+      "sourceNightIoU256": 0.9595013278253172
+    },
+    {
+      "id": "85120100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a89ba73115d755922ac6a6e2ad5de190802cb8fc7efe1accc96466533434d3c4",
+        "sprites-nacht": "c0e7ae75a980042cbf8480dda5184ee6627ed9b541f0c85e598cbbe587deaa21",
+        "masters-tag": "ad6073ffef317bf652a0ac7d40f0f4b98d6e184488b7b1bd2f64b605e07a10b3",
+        "masters-nacht": "19b9aaafe5f40e6314a2b6a311982feda298c044d893a04246d671a33f9d2484"
+      },
+      "sourceNightIoU256": 0.9921859738230123
+    },
+    {
+      "id": "85120300-default",
+      "pixelHashes": {
+        "sprites-tag": "cbaf41485c020f3fd705ee45549f4565b790a86199d207d951f8c4cb997f4cd2",
+        "sprites-nacht": "ad337edd4e74d01d874938dcb0789ba7747d1dcb2439df9e3389dd8021e6162b",
+        "masters-tag": "4c1ece8fa7a6e777f4b2669637665741af73cc7a9c653c450db1c65554afa2c2",
+        "masters-nacht": "f08ca571d8ad957d3da893f8bb516c5e9af35ef420ed8f98a58cddcabf73bde6"
+      },
+      "sourceNightIoU256": 0.9225255697833615
+    },
+    {
+      "id": "85120300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "b17e0b1c396177710a7640b17378fde1f0614e4cca0a2eb5970f0f6b256c7a90",
+        "sprites-nacht": "725cdecb26224c663a1f06d2781805e1cd9d21a89575e21fbad2ae8d10ba00b7",
+        "masters-tag": "7b2f56c0bd428ccefa7fbf21e832ac5c0ec87fb400e9d35e4c4f1b8332d4dbb8",
+        "masters-nacht": "98a6a52cf6eee8859d2b2e29a27e8f56092cd9beaac3018b1da8fa73d56a110b"
+      },
+      "sourceNightIoU256": 0.9617015578270768
+    },
+    {
+      "id": "85130100-default",
+      "pixelHashes": {
+        "sprites-tag": "f3b447b42c3dfe149fac5c831e8ea86170d614077e8ef897b4732945cca01ebb",
+        "sprites-nacht": "f418df1b70d0545f546f547bd68fdad69ae59b2ebf91b375f3a23dc2d56605d8",
+        "masters-tag": "cfa3bc863c25c37f4ec3ddaff9d7f0b9dee3dbbf718658d1ad7bc5c778cd1652",
+        "masters-nacht": "5ffbf5e10203c82d845c354f360778441cd3f016adb639d065c22519d769c7df"
+      },
+      "sourceNightIoU256": 0.9425203480213303
+    },
+    {
+      "id": "85130100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "8c3f08d294de99c58a9f6d4c30ffba37d909ad425bcc5762dadcc4e4c89debd3",
+        "sprites-nacht": "20e6c8c18f59581a618056ed1c0fb108477aa5584748b6af5ccdd5365c4607e7",
+        "masters-tag": "f0a7e6db3dd7b25b17e8efeef85c78db9bee19ba87c673ed98f5bb180a662ebb",
+        "masters-nacht": "ce2b321e7d8a87a5d260594df9ec7c667d29d1b38f6946809cde0e7bf3b7c928"
+      },
+      "sourceNightIoU256": 0.9884356507205132
+    },
+    {
+      "id": "85130300-default",
+      "pixelHashes": {
+        "sprites-tag": "a3d60ef896a6b5dbfd38ac35664962e1b719eb4f1ba884efe03505cd71b3609c",
+        "sprites-nacht": "108b98f844dbf0bd7f3bcf3dc23780282d8b3ec030fd590d2ee2e9f0ff04037a",
+        "masters-tag": "760a5370fd06f0d66496bfb551da2f76117be133f8920386ba3b0a828d0d2e27",
+        "masters-nacht": "1872110facefdd01429ca073bda64502526de265b602dff7158b015a8446ae4a"
+      },
+      "sourceNightIoU256": 0.9290762554246745
+    },
+    {
+      "id": "85130300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "398caf7c357d13aed8b31cfc80533ccdef94d4f353c4b1606321770dfa25ddbd",
+        "sprites-nacht": "ba7e7cd2ec1f43480552edc725b2373f4dd5221648b1e3703dac27bd2dfdd154",
+        "masters-tag": "778e82fbe19215b67eb5f3449e4f5436b53b089b7a2bbc124f20b1eeafc7a36c",
+        "masters-nacht": "afef10480d3aac40d82d88fc5c6e7e7312602fc4c0a3e08a4c3641a957dfbfbc"
+      },
+      "sourceNightIoU256": 0.9869902545179298
+    },
+    {
+      "id": "85140100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "6b5c99eb26c89f853baed01456cd38a50f289364ccbb92dc139460523a920e56",
+        "sprites-nacht": "3e79acaf3aaf08cc29a30175f5bd6001b40e5e7f0ee98a6221abc586aee6120b",
+        "masters-tag": "9f3dac4e95d31778578b1e22d9c33ead300180fd2fb2416f034d4e0b36c4af2c",
+        "masters-nacht": "222673189c9fd5f0dd686942cbcd02f36b59486744ff0fb6598c9c1a8cc25901"
+      },
+      "sourceNightIoU256": 0.968820837432103
+    },
+    {
+      "id": "85150100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "3155d82d90a1aaf2fd2ebb672eaaf5271b5962c07a7f687573882bcd13d23de4",
+        "sprites-nacht": "ab565265fb6ef5791ee359470d2cfa40e0d16b2831d891331919051a27851f56",
+        "masters-tag": "87b13d9d41cae79d64b855f73d2b3429d0b258bcb37d28902b02aa4da0355025",
+        "masters-nacht": "67742127b20be82cfcfa25e10eedc171adf331095438f6af199d980814952757"
+      },
+      "sourceNightIoU256": 0.994707620377285
+    },
+    {
+      "id": "85190100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "33fe8087445f8fd0719380182165cd9c07775e5f643f307c327f494b6a2e7bd8",
+        "sprites-nacht": "e0762e299d74efda16022c357564422d4863fb1ecba234bae846b5d912555b94",
+        "masters-tag": "062a1190a805997f7288166bf63758ef94cfcf38f4d1d7f4b405217b676ccdec",
+        "masters-nacht": "6d4d968050a8144ba2323acd54089af2d35f4bfcb3f25e2a32fb8df7dcc4ce79"
+      },
+      "sourceNightIoU256": 0.9823721831839108
+    },
+    {
+      "id": "85800100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "967ec43356d91cbdcc0cbba96ad67d8df628e3a03432b48cc41d28c41685eae6",
+        "sprites-nacht": "ae60138ab3fe11386053592f0477a3e09aaf2cd38a41267bc9fdd091b488a825",
+        "masters-tag": "b1e31ad24d15c9509ef24f03bad5a7b5bba83adccceab26d6d97add04a7671d2",
+        "masters-nacht": "5a9f2e8c24a2b0c96a861baa552105e0142ae80b12f762c7dde8609a53cd6cd7"
+      },
+      "sourceNightIoU256": 0.9913720029062727
+    },
+    {
+      "id": "85900100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "ba8f2d77be14ee1006c0cf060aa1aed9dc2bceb06625411bcfe4eaecf4312e38",
+        "sprites-nacht": "6b57180525ffd7564253c99fb07e606b1bd94b8e031f3ad921feecd46a6e0d1c",
+        "masters-tag": "c4d30d26c0b64fc46e1ee575335b3191cfc9924f21d615a4606b667d41304713",
+        "masters-nacht": "753254b55a41d35f4632c5ec84ee6c987cace2ba4c2e2a5f288714e4e25e0294"
+      },
+      "sourceNightIoU256": 0.9877580532562082
+    },
+    {
+      "id": "85900300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "66cb387b0b42a0d9cccf6b4b2c19890a1e3fc7fe36457fd86fb9ce5bb1883404",
+        "sprites-nacht": "c5a3f12ebb2d375e67a7b315a1b698bf41bb1a0ce196e431e387242cd561db8e",
+        "masters-tag": "dbaf54b551d92189f2916adf44764e3842c426a494de306c21abd16a3129721b",
+        "masters-nacht": "210ef33f4dc473785a243c38898c47360b2e1ff00e13f8ae42a8c713c48da470"
+      },
+      "sourceNightIoU256": 0.9936057692307693
+    },
+    {
+      "id": "86000100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "a4eb9118b14881c08fa53a3cbac19c8cfd2c061689efa41b40c57ec9a5673b78",
+        "sprites-nacht": "81c023ddce1b1b91425266f361376f4cf98418f820adf73bb2c8d9c029fa5934",
+        "masters-tag": "c0bb11d157274f252dbb39b535450ed26e8ddc0473879f0eb5b887caf26414e6",
+        "masters-nacht": "ca9035f2911a436cf7aaa8236fb83ec3344e8adda1e11b0536287c2c58ff1672"
+      },
+      "sourceNightIoU256": 0.9955227900087524
+    },
+    {
+      "id": "86000300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "839bc8702332401cf73fe73e05d2732c5568e2bbe1037520af574d3f5dfd03ac",
+        "sprites-nacht": "465ef03a6ab0ef94d02e37ab3f6d7a7188947b38ba195da40352553b16ad625c",
+        "masters-tag": "c688608650b44010b28e75d25df16fb6d1d6e73ddcf398c961f7ec713cc8fd11",
+        "masters-nacht": "48395268b9a40a4b48b43b3011331321b8ffc90a875e3737ae1efaedeb54c2e6"
+      },
+      "sourceNightIoU256": 0.9955427473583093
+    },
+    {
+      "id": "90100100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "f576bb5bf83577c53d628621ed7c4eeae87ae56cd7b625d1566d112b2ffe8efd",
+        "sprites-nacht": "b2ee59bfd52469220f8b14f0763dca6663aa9f109c4f3d6290ee203ecd4ec152",
+        "masters-tag": "1128b680cf69c6fe783ecaf8240707b45b341d3294caf3c0b91bf84b66a35d93",
+        "masters-nacht": "fa4f7c9b14a3859e63de03df87b22ff776f7633f77de7268c9c931cc717d6b3d"
+      },
+      "sourceNightIoU256": 0.9759056587766183
+    },
+    {
+      "id": "90200100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "d25fe5b31ed434cc9d3338e20ca323db9176ec0e2fe7ac823e424e0dc2c3835a",
+        "sprites-nacht": "8f174ceda56079e2431fd7a1d52038cf72d963673e2c307a65241a446f62e54b",
+        "masters-tag": "72a8f84735057ae248d816745ae23bf744c099a786f5c063383d0a8cdb953a74",
+        "masters-nacht": "62f6ddf2a5d674ce95d9267d2a46925e26d4b47ddd589d0ad3aeae8a1bda80ae"
+      },
+      "sourceNightIoU256": 0.9951010998511118
+    },
+    {
+      "id": "90650100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "bc24af1a0e02a822020abbf0c2924cd47f363a8ecdeb574f1cd7dbc6cc4f6089",
+        "sprites-nacht": "8f558fdbaa45b84214f75beedd0d9671209311269fa5ca451d4aecdffc37dc23",
+        "masters-tag": "ec88ca6b83d6132228a9ae66dc09d7d4cedb44395cfa6c694583fdf058c20dd5",
+        "masters-nacht": "8831f6ce2d554ae1b1d1767ba76f83cf7721a8c36a42ab7643c917465bd54e3b"
+      },
+      "sourceNightIoU256": 0.9942631265960051
+    },
+    {
+      "id": "100010100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "5984a8c945242f54fea4fa7527008aeb1bbb1753d640694b1baed1e089ac3dbb",
+        "sprites-nacht": "8b7bfc50355d5773bb1ec853be1d67e7d2b753aef7035263e104a3f2957e77f4",
+        "masters-tag": "5280dfaf91e1f8522c417298ac74b378077cc13c805916f9866dd50bbb813685",
+        "masters-nacht": "cfc74151e16ba46339389074cb0437818cfd2029b03528eedf7a4b4a6d7bd327"
+      },
+      "sourceNightIoU256": 0.9977311167031063
+    },
+    {
+      "id": "100020100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "374d02b562dd29e1f5f0b2bc53253484002d08064c77c9999e595d063910a94f",
+        "sprites-nacht": "174fd14c6c854d9f6cea4c956704a34f778fbadb945d5f81c7135dbc95251a34",
+        "masters-tag": "a6c599f87854e51584ba81dcb9baa753875a22d184494f690a2e407936dee4af",
+        "masters-nacht": "f30aa9e2138b78f0d3a32ddf649c32eb265ace418115fd717bbb7b4c001a8092"
+      },
+      "sourceNightIoU256": 0.9946857977946061
+    },
+    {
+      "id": "100030100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "c2548a8713e9c1cd66f937b3d09901b8b6648af24ab6eed069ae45e5d8168271",
+        "sprites-nacht": "d80901871afa154d0255075aad502bde35dc6d0dbd0081c7f2d15384568379ee",
+        "masters-tag": "7a479551ac99050c110f895e0866a7018eb0dbd88548c7e94576def78efd1c30",
+        "masters-nacht": "2bff767a5c5a5d45f863ad59198b35fd3904285d58ca2a644da45c47a21347a2"
+      },
+      "sourceNightIoU256": 0.995556652678351
+    },
+    {
+      "id": "100030300-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "7b0ea3850a6cd61c84ca9ee2e4bc519abb8a03a223af7cb18d48d1ef6a975e76",
+        "sprites-nacht": "0795a5b346e0139d649de58fc4fe184cb7d83b95f3df5f8a7e385680bb1e7047",
+        "masters-tag": "ceaf999c29e27c4be9ab6b4e3bd991848dbfd26a100cebab4a8f80339a741152",
+        "masters-nacht": "f5acc128101457014584929e33d03c2dfd668970c571b6af21568ea499b5fdae"
+      },
+      "sourceNightIoU256": 0.9855256879274694
+    },
+    {
+      "id": "100040100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "8471e1bf88e4fc67b89adb2433c0163d1d7e02b3c7bed127ecab6bfffa618ab3",
+        "sprites-nacht": "3aa7b6d7727d6185c477b8c346d94e8a34112b34ca51ccc3e07387fc013e4d53",
+        "masters-tag": "5cf70bf4b50285ed6bac8402a80979e6f84daf7f597f17986bde0fecdc84201d",
+        "masters-nacht": "faf333046f9c3b2bacc38512ebcb5f6a3db4d37643c5836aae6357f7b51e9bbd"
+      },
+      "sourceNightIoU256": 0.9911995960470317
+    },
+    {
+      "id": "100050100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "24115d34ea190c3dfcd77401c61081ac8d6682c08ea22e94c75d86fd20b3dd79",
+        "sprites-nacht": "7bc829749ab7c619417bdd10c5dba880ea4dc32ac9612452d4bfa7bc90b402bc",
+        "masters-tag": "e222be0aab963849f594b6bfc36db0a3ee48a226fb5ed780af2343d2f8e8e454",
+        "masters-nacht": "825a84bf01451e25b74094ee71a729d03b1e918b9e201c54d4d92017100fde6d"
+      },
+      "sourceNightIoU256": 0.9963997942739585
+    },
+    {
+      "id": "100060100-deepwater",
+      "pixelHashes": {
+        "sprites-tag": "bbab7893ae53c57b6370b698dbdf75b13f08f01e1b1132f8a0afcc4d105ea5a9",
+        "sprites-nacht": "ac9182ef7ef48d0881aa7842027b8b5d2cae2108d644c988d1661f97712db55d",
+        "masters-tag": "b9d2dc0ca26d9c03f3a84793accce4e7fba4dcf5266a08c357c9426a569bd557",
+        "masters-nacht": "fef3491e3e5e6a28647f8f5d043a2ae5ee1293d6c81db16705b497e63635e2cb"
+      },
+      "sourceNightIoU256": 0.9918851128707028
+    }
+  ]
+}

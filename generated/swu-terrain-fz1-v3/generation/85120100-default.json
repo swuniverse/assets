@@ -1,0 +1,40 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Use case: stylized-concept. Asset type: transparent 64px strategy-game facility sprite, FZ1 painterly pre-rendered 3D style. Supplied image is the existing Fregattenwerft reference for function and material style. Create a 1536x1024 sheet with EXACTLY TWO versions of ONE building: DAY in LEFT 768x1024 cell, NIGHT in RIGHT cell. Camera: steep orthographic top-front, approximately 65-70 degrees; broad roof surfaces dominate, shallow visible front sides, no horizon, no isometric rotation. Both versions IDENTICAL size, position, geometry, silhouette and camera, centered at x384/1152,y512, max object bounds 610x650px with large blank margins. Materials: warm cream rounded alloy and duracrete, dark slate equipment inserts, muted rust-orange details. Broad matte clearly readable main shapes, restrained functional machinery, no tiny noisy greebles. Day soft upper-left daylight, night muted neutral-blue illumination and sparse practical lights, readable roofs and outer edges. Background outside and inside ALL openings is uniform PURE MAGENTA #FF00FF, no gradients, no water texture, no ground scenery, no stars, no planets, no parked ships, no text, labels, grid, checkerboard or shadow on backdrop. Redesign as an ORBITAL FRIGATE SHIPYARD: a long narrow open docking berth between two thin parallel exposed lattice/truss rails, separate closed spacecraft-like service gondolas connected to the rails by short booms, inward-facing docking clamps, side pressure-lock collar and compact radiator blades. Both ends of the berth are open. The rails are OPEN TRUSS BEAMS, never wide building wings or roofs. Every service module is a sealed spacecraft hull, not a hut. Remove all paved floors, perimeter foundation, ground doors, ramps, stairs, support feet and cloth awnings. Clear vacuum gaps between modules and through the entire berth. No solid U-shaped colony compound. Keep the long frigate docking function unmistakable at 64px.",
+  "requested": {
+    "size": "1536x1024",
+    "quality": "high",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "1536x1024",
+    "quality": "high",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261207-224245-0a2877-85120100-default.png",
+      "filename": "edit-20261207-224245-0a2877-85120100-default.png",
+      "size_bytes": 1326966,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 6168,
+    "input_tokens": 680,
+    "input_tokens_details": {
+      "image_tokens": 256,
+      "text_tokens": 424
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.1688,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-fz1-bestand-refresh/sprites/85120100-tag.png"
+}

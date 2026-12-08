@@ -1,0 +1,40 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Use case: stylized-concept. Asset type: transparent 64px strategy-game facility sprite, FZ1 painterly pre-rendered 3D style. Supplied image is the existing Korvetten-Werft reference for function and material style. Create a 1536x1024 sheet with EXACTLY TWO versions of ONE building: DAY in LEFT 768x1024 cell, NIGHT in RIGHT cell. Camera: steep orthographic top-front, approximately 65-70 degrees; broad roof surfaces dominate, shallow visible front sides, no horizon, no isometric rotation. Both versions IDENTICAL size, position, geometry, silhouette and camera, centered at x384/1152,y512, max object bounds 610x650px with large blank margins. Materials: pale neutral-gray angular steel, graphite inserts, very few red status lamps; no beige tint. Broad matte clearly readable main shapes, restrained functional machinery, no tiny noisy greebles. Day soft upper-left daylight, night muted neutral-blue illumination and sparse practical lights, readable roofs and outer edges. Background outside and inside ALL openings is uniform PURE MAGENTA #FF00FF, no gradients, no water texture, no ground scenery, no stars, no planets, no parked ships, no text, labels, grid, checkerboard or shadow on backdrop. Redesign as a COMPACT ORBITAL CORVETTE SHIPYARD: open angular horseshoe made of SLENDER EXPOSED TRUSS BEAMS with three separated sealed rounded/angular service pods on short side spokes, compact offset control hull and two short inward-facing docking clamps. A clear open central corvette berth. The modules and the truss must be visibly separate; no continuous building ring, no broad roof-covered arms, no paved floor, foundation, ground entrance, stairs or landing legs. Small radiator fins make the vacuum station construction clear. Compact roughly square silhouette, visibly different from the long narrow frigate yard.",
+  "requested": {
+    "size": "1536x1024",
+    "quality": "high",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "1536x1024",
+    "quality": "high",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261207-224625-ad7f27-85130300-default.png",
+      "filename": "edit-20261207-224625-ad7f27-85130300-default.png",
+      "size_bytes": 1341603,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 6144,
+    "input_tokens": 656,
+    "input_tokens_details": {
+      "image_tokens": 256,
+      "text_tokens": 400
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.1687,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-fz1-refresh/sprites/85130300-tag.png"
+}

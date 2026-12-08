@@ -1,0 +1,89 @@
+{
+  "id": "25010100-deepwater",
+  "source": "edit-20261208-013528-663f06-25010100-deepwater.png",
+  "nightInput": {
+    "source": "edit-20261208-013528-663f06-25010100-deepwater.png",
+    "region": "768x1024+768+0"
+  },
+  "sourceBounds": [
+    [
+      682,
+      562,
+      47,
+      252
+    ],
+    [
+      683,
+      562,
+      47,
+      252
+    ]
+  ],
+  "originalCellBounds": [
+    [
+      682,
+      562,
+      47,
+      252
+    ],
+    [
+      683,
+      562,
+      37,
+      252
+    ]
+  ],
+  "sheetLineCleanup": {
+    "tag": {
+      "method": "isolated-uniform-neutral-lines-and-single-pixels-in-cell-border",
+      "removedPixels": 0,
+      "columns": [],
+      "singlePixels": []
+    },
+    "nacht": {
+      "method": "isolated-uniform-neutral-lines-and-single-pixels-in-cell-border",
+      "removedPixels": 0,
+      "columns": [],
+      "singlePixels": []
+    }
+  },
+  "nightTranslation": [
+    10,
+    0
+  ],
+  "targetExtent": 235,
+  "dayNightSilhouetteIoU": 1.0,
+  "originalSizeRatio": 1.0,
+  "outputBounds": [
+    [
+      235,
+      193,
+      10,
+      31
+    ],
+    [
+      235,
+      193,
+      10,
+      31
+    ]
+  ],
+  "nightLighting": {
+    "method": "day-geometry-with-model-night-brightness-and-lamps",
+    "rawNightSilhouetteIoU": 0.9955149114631874,
+    "sourceMetricStage": "aligned-keyed-resized-256px-before-relighting",
+    "nightBrightnessScale": 0.609,
+    "nightChannelGains": [
+      0.5481,
+      0.609,
+      0.7003
+    ],
+    "ambientShadowLift": [
+      12,
+      15,
+      22
+    ],
+    "modelLampPixels": 915,
+    "dayNightAlphaIdentical": true
+  }
+}
