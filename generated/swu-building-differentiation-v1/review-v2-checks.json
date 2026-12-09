@@ -1,0 +1,27 @@
+{
+  "pairs": 9,
+  "familyIds": 11,
+  "pngVerification": "review-v2-verification.json",
+  "targetedTests": 90,
+  "inventoryTestsRerunAfterCompaction": 4,
+  "frontendTypecheck": "passed",
+  "browserStates": [
+    "normal",
+    "construction",
+    "inactive",
+    "damaged",
+    "admin"
+  ],
+  "browserNewPairsPerState": 9,
+  "neighbourComparisonBuildings": 15,
+  "changedRegistryVariants": 9,
+  "unchangedPreviousOverrides": 340,
+  "waterSelectionUnchanged": true,
+  "visualReview": "Compact dominant city roof and mine shaft; grid-aligned roof-dominant perspective; three visible torpedo bodies; closed tidal house distinct from open rotor row.",
+  "sources": "review-v2-sources.json",
+  "screenshots": [
+    "review-v2-comparison-64.png",
+    "fieldcell-review-v2-neighbours.png"
+  ],
+  "fullBuild": "not run"
+}

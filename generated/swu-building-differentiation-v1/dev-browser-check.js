@@ -15,7 +15,9 @@ const manifest = await page.evaluate(async () => {
   return await response.json();
 });
 const ids = manifest
-  .filter(({ prefix }) => !version || prefix?.endsWith('-' + version))
+  .filter(
+    ({ id, prefix }) => !version || prefix?.startsWith(`${id}-${version}`),
+  )
   .map(({ id }) => id);
 if (!ids.length) throw Error('No matching building graphics to verify');
 for (let offset = 0; offset < ids.length; offset += 15) {
@@ -81,11 +83,27 @@ for (let offset = 0; offset < ids.length; offset += 15) {
     console.log(state, result.length);
   }
 }
-if (version === 'v2') {
-  const neighbours = [7201, 7301, 7401, 1201, 1202, 8111, 8112, 8113].flatMap(
-    (family) =>
-      ['0100', '0300'].map((faction) => family + faction + '-default'),
-  );
+const neighbourFamilies =
+  version === 'v2'
+    ? [7201, 7301, 7401, 1201, 1202, 8111, 8112, 8113]
+    : version === 'press-v2'
+      ? [6317, 8183, 8283]
+      : [];
+const neighbours =
+  version === 'review-v2'
+    ? [
+        ...ids,
+        '81810100-default',
+        '81810100-deepwater',
+        '33040300-water',
+        '11010100-default',
+        '13010100-default',
+        '72010300-default',
+      ]
+    : neighbourFamilies.flatMap((family) =>
+        ['0100', '0300'].map((faction) => family + faction + '-default'),
+      );
+if (neighbours.length) {
   await page.goto(base + '?jobs=' + neighbours.join(',') + '&scenario=normal');
   await page.waitForSelector('section[data-job]');
   await page.waitForFunction(() =>
@@ -97,7 +115,11 @@ if (version === 'v2') {
   if (count !== neighbours.length)
     throw Error('Incomplete neighbouring building comparison');
   await page.screenshot({
-    path: root + '/swu-building-differentiation-v1/fieldcell-v2-neighbours.png',
+    path:
+      root +
+      '/swu-building-differentiation-v1/fieldcell-' +
+      version +
+      '-neighbours.png',
     fullPage: true,
   });
   console.log('neighbours', count);

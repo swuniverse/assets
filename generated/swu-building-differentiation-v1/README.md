@@ -1,5 +1,32 @@
 # Unterscheidbare FZ1-Gebäude
 
+## Stadtkomplex, Cortosis-Mine und ähnliche Funktionsgebäude
+
+Korrektur vom 2026-12-09 mit Dateiversion `review-v2`. Die kompakten Stadtkomplex- und Minenfassungen verwenden `review-v2-compact`.
+
+| Familie | Gestaltung | Varianten |
+| --- | --- | --- |
+| Stadtkomplex `15010100`, `15010300` | Große verbundene Wohnkörper mit dominantem Zentraldach, wenigen Dachdetails und kompaktem Grundriss. | Standard und Tiefwasser |
+| Cortosis-Mine, Grafikschlüssel `SEC1L`, sechs IDs | Großer Förderschacht in steiler Draufsicht mit dicht angeschlossener Aufbereitung und kurzem Fördermodul. | Standard und Tiefwasser |
+| Rebellen-Protonentorpedo-Fabrik `81990100` | Einzelne Montagebucht mit drei großen sichtbaren Torpedokörpern und asymmetrischem Serviceflügel. | Standard und Tiefwasser |
+| Imperiales Gezeitenkraftwerk `31020300`, `31020332` | Geschlossenes Turbinenhaus mit breitem Einlass, Auslass und Generatoranbau. | Standard, Wasser und Tiefwasser |
+
+Die neun Tag-/Nachtpaare verwenden die bestehende Familienzuordnung. Stadtkomplex und Mine behalten ihre gemeinsamen Grafiken für beide Fraktionen. Waffenmodulfertigung und Strömungsturbinen bleiben die Vergleichsmotive. Die generischen Geländeansichten dienen der Kompositionsprüfung und ändern keine Feldfreigaben.
+
+[Vorher und nachher bei 64 px](review-v2-comparison-64.png) · [Neue Motive](review-v2-after-64.png) · [Vergleich auf Kartenfeldern mit Nachbarn](fieldcell-review-v2-neighbours.png) · [Quellen, exakte Prompts und GPT-Image-2-MCP-Metadaten](review-v2-sources.json).
+
+Die ursprünglichen Bilder und Generierungsquellen bleiben erhalten. Verworfene Entwürfe stehen als Archiv in `sources.json`. Der vorhandene Export und die Terrain-Registry erzeugen die Runtime-Dateien und ihre Zuordnungen. `python3 assets/generated/swu-building-differentiation-v1/verify-review-v2.py` prüft alle neun Paare bei 256 und 512 px, Dateihashes, transparente Außenränder, Magentareste und identische Tag-/Nachtformen. Der vorhandene Browserlauf wählt `buildingArtVersion = 'review-v2'` und prüft fünf FieldCell-Zustände.
+
+Alle 90 gezielten Resolver-, Inventar- und Geländetests sowie Typecheck sind bestanden. Nach der kompakten Überarbeitung wurden die vier Inventartests, alle neun PNG-Paare und die fünf FieldCell-Zustände erneut geprüft. Der Browserlauf erfasst auch die `review-v2-compact`-Dateien. Die Kartenansicht vergleicht 15 Gebäude bei Tag und Nacht. Genau neun Grafikvarianten ändern sich; die übrigen 340 Ersatzzuordnungen und die Auswahl der Wasseransicht bleiben erhalten. [Prüfergebnisse](review-v2-checks.json) · [PNG-Prüfung](review-v2-verification.json) · [Browserprüfung](review-v2-browser-checks.txt). Kein vollständiger Build.
+
+## Aurodium-Presse
+
+Korrektur vom 2026-12-09 nach Rückmeldung zur Verwechslung mit der Antriebsmodulfertigung. Die Presse verwendet einen einzelnen kompakten Pressenrahmen, vier Druckzylinder, eine sichtbare Druckplatte und goldfarbene Aurodium-Barren. Die zwei langen Hallen entfallen. Die Antriebsmodulfertigung und ihre Ausbaufolge bleiben erhalten.
+
+Beide Fraktionen erhalten Standard und Tiefwasser bei Tag und Nacht, zusammen vier Bildpaare mit Dateiversion `press-v2`. [Kartenvergleich mit Antriebsgebäuden](fieldcell-press-v2-neighbours.png) · [Tag und Nacht](fieldcell-press-v2-1.png) · [Quellen und Prompts](press-v2-sources.json) · [PNG-Prüfung](press-v2-verification.json).
+
+Alle 88 gezielten Resolver-, Inventar- und Geländetests sind bestanden. Die vier neuen Paare sind in fünf FieldCell-Zuständen geprüft. Die PNG-Prüfung der 32 Bildpaare der vorigen Serie besteht ebenfalls. Im Browserprüfskript wählt `const buildingArtVersion = "press-v2";` ausschließlich diese Korrektur.
+
 ## Labor-, Raumhafen- und Wohnserie v2
 
 Stand 2026-12-09. 32 neue Bildpaare sind aktiv: Forschungszentren I–III, Raumhafen, Versorgungskuppel, Wohnkomplex, Siedlung und Versorgungslager. Beide Fraktionen erhalten Standard- und Tiefwassermotive bei Tag und Nacht.

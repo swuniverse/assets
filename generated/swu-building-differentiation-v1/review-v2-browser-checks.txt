@@ -1,0 +1,6 @@
+normal 12
+construction 12
+inactive 12
+damaged 12
+admin 12
+neighbours 15

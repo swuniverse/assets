@@ -12,7 +12,7 @@ expected = {f"{family}{faction}-{environment}"
             for faction in ("0100", "0300") for environment in ("default", "deepwater")}
 cells = [cell for source in sources for cell in source["cells"]]
 assert len(cells) == len(set(cells)) == 32 and set(cells) == expected
-assert {item["id"] for item in exports.values() if item.get("prefix", "").endswith("-v2")} == expected
+assert {item["id"] for item in exports.values() if item.get("prefix") == f'{item["id"]}-v2'} == expected
 args = ["magick", "montage", "-font", "/System/Library/Fonts/Menlo.ttc",
         "-pointsize", "9", "-background", "#18202b", "-fill", "white"]
 checks = []

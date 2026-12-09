@@ -210,9 +210,10 @@
   },
   {
     "id": "63170300-default",
+    "prefix": "63170300-default-press-v2",
     "sha256": {
-      "63170300-default-tag.png": "2d13566b849409c4c4a808c9c25cc80555bf5442aac31ed88f3802f2d03193cf",
-      "63170300-default-nacht.png": "88f36b9593e5441a90df6df719e204d44aa84df5c61f8effa84c84ba9aba096a"
+      "63170300-default-press-v2-tag.png": "9d8acf6d9a1d77fb598c3464adf4ed2c448131fd1d46b3c8fb4e84416ec73113",
+      "63170300-default-press-v2-nacht.png": "7956760fad83b0fb1be336805b5a9a729850a1908864e9414dea730c764ec690"
     }
   },
   {
@@ -224,9 +225,10 @@
   },
   {
     "id": "63170300-deepwater",
+    "prefix": "63170300-deepwater-press-v2",
     "sha256": {
-      "63170300-deepwater-tag.png": "9a0eb9f9a2a4b01cc0a90da0989ba72482991baf15b4f2de6a1b19707184dca4",
-      "63170300-deepwater-nacht.png": "eb79eef9ceeb42752d009eed5c1581838259da5acbde5772b95a101d398c5128"
+      "63170300-deepwater-press-v2-tag.png": "7b91acdf109aa1bfd8a575452c6c2ec348be94c3c73b5a6e81601a7f881cc142",
+      "63170300-deepwater-press-v2-nacht.png": "9606862f33537923f18223eb5f1fcc9c842e420014b35125374663481e2308a2"
     }
   },
   {
@@ -314,16 +316,18 @@
   },
   {
     "id": "63170100-default",
+    "prefix": "63170100-default-press-v2",
     "sha256": {
-      "63170100-default-tag.png": "9f8ecefd1db0f3ea2979208140b7cd0b2b86b30128f0d4c29069c636cd1525a4",
-      "63170100-default-nacht.png": "20c2866628647eb3f2723ece24bcb0acfc607dfa2bae9b61627e728bb5e911d6"
+      "63170100-default-press-v2-tag.png": "712aca13e67fb1c4251df3c674601e35d718e33a02dd2bfcff16299d02694749",
+      "63170100-default-press-v2-nacht.png": "4f50d33660bfc6ff8dd854634dedc5dcc0050c222f1e13ba05c78b8e36754161"
     }
   },
   {
     "id": "63170100-deepwater",
+    "prefix": "63170100-deepwater-press-v2",
     "sha256": {
-      "63170100-deepwater-tag.png": "eced6acbfa8448ac6ca6e3b4b877ed9cf774da9da474317d3319c9b99968471e",
-      "63170100-deepwater-nacht.png": "76539ff94cbd97ff9565efbf3f5becca9053b4519a326fbf24ce0d3f197ace78"
+      "63170100-deepwater-press-v2-tag.png": "a2f6e9c6256499daee636a3e03d8727c2bf5330b3c69d40e7d2ffecb89fcae46",
+      "63170100-deepwater-press-v2-nacht.png": "1c6714c80c9ad80ed2fabe96030de77e88f7f45e70440d3bd08fc849536dde58"
     }
   },
   {
@@ -521,16 +525,18 @@
   },
   {
     "id": "31020300-water",
+    "prefix": "31020300-water-review-v2",
     "sha256": {
-      "31020300-water-tag.png": "d78897fd0152179f0863a9d433754d8f6fe97fbb1d63b14d8b59c48879fb6293",
-      "31020300-water-nacht.png": "0075bb305f63243a02da0101e276fd749c052168180bc214036e269b5ca7eee5"
+      "31020300-water-review-v2-tag.png": "ee3b9e64ee9c18aa75c7386335b8d356198743432d5220ff45071eb014232b7f",
+      "31020300-water-review-v2-nacht.png": "9623dfd767d1aa80b06f65557ba1290abfb743e9f6a2980193264043e829741c"
     }
   },
   {
     "id": "31020300-default",
+    "prefix": "31020300-default-review-v2",
     "sha256": {
-      "31020300-default-tag.png": "657f136888a4be92626db30b219641377b380654964f04c0816f29a232f1421e",
-      "31020300-default-nacht.png": "ee1c6efd8ba771757bbb40cdd282e7fbcd994d5f96841ea168b060370ebee899"
+      "31020300-default-review-v2-tag.png": "deca7094163cf80ab0a3b360223a5418c730035abac1d191755448869abf1bbb",
+      "31020300-default-review-v2-nacht.png": "f885d6b01382a3f13fcad363b4a8c2d08eab5968c01947bb5f051df1bee7449f"
     }
   },
   {
@@ -1106,16 +1112,18 @@
   },
   {
     "id": "81990100-default",
+    "prefix": "81990100-default-review-v2",
     "sha256": {
-      "81990100-default-tag.png": "512722cf0fce691cfdec942aceda239a57adeccb21f14c10e2f70df7a46ed846",
-      "81990100-default-nacht.png": "0e9a7bddb02fb25f15fd22b45938f079d83294d647370b8b2f118f73dcfa7566"
+      "81990100-default-review-v2-tag.png": "4d21d2804f251c3369ca72b3485935dd1f38c6ba44bda094ab2ee9bf71a460b7",
+      "81990100-default-review-v2-nacht.png": "ea017ad393df9e24723efb9c4f050bdb887ec9b898de27113ddebebf60a4a92b"
     }
   },
   {
     "id": "81990100-deepwater",
+    "prefix": "81990100-deepwater-review-v2",
     "sha256": {
-      "81990100-deepwater-tag.png": "388aca24d2834aba6d7836dbc1e52d80de99e2b8e53dd6954398d6ee69254b5f",
-      "81990100-deepwater-nacht.png": "394aa0d9b861b145877cf76680f830f017fb2822a6025ec763e283645584b99d"
+      "81990100-deepwater-review-v2-tag.png": "9e527b1fb482bf074461778e719a6dbb95468cff571eb46c10825450e1eb1782",
+      "81990100-deepwater-review-v2-nacht.png": "83ab67ba28ff1533997b5fa4207ac3a02fc304c878c43ca90fe768182425c369"
     }
   },
   {
@@ -2437,6 +2445,46 @@
     "sha256": {
       "13010300-deepwater-v2-tag.png": "6bfdc158c2d49ce19af8f505deb3456772962c55c3e723456ca6b8c5a7e64db7",
       "13010300-deepwater-v2-nacht.png": "b7ab97e91bf9732d384c09087df6ab1e38c36ba8a5d7329ba0921ea26545b78e"
+    }
+  },
+  {
+    "id": "15010100-default",
+    "prefix": "15010100-default-review-v2-compact",
+    "sha256": {
+      "15010100-default-review-v2-compact-tag.png": "3aa2b850a9958d111289e119713930b50a85a6f6e2902c191940186cfcde7985",
+      "15010100-default-review-v2-compact-nacht.png": "13e2e494f96a8b28d1209e111ebed614818154b2ac7da38070a7ac18e441509b"
+    }
+  },
+  {
+    "id": "15010100-deepwater",
+    "prefix": "15010100-deepwater-review-v2-compact",
+    "sha256": {
+      "15010100-deepwater-review-v2-compact-tag.png": "83da34d0af9bdad1c5a3b137a48b30cfd342a98ad5400e5e8a3fa7437d83aabe",
+      "15010100-deepwater-review-v2-compact-nacht.png": "2ca283383c01ca0b5f4fcc36aa253c65c2f062236f3a5a43ee519e92d1e29ee1"
+    }
+  },
+  {
+    "id": "SEC1L-default",
+    "prefix": "SEC1L-default-review-v2-compact",
+    "sha256": {
+      "SEC1L-default-review-v2-compact-tag.png": "24e12b3911bd6dcd04ae54b8181c2b98a1419b6a9ee5a9b1c36c0bb485b0dcb9",
+      "SEC1L-default-review-v2-compact-nacht.png": "bb3ff862ba03ff3a2e05eddd0c2a8d444f2969ef746d717767f3ac6e3d7ba8de"
+    }
+  },
+  {
+    "id": "SEC1L-deepwater",
+    "prefix": "SEC1L-deepwater-review-v2-compact",
+    "sha256": {
+      "SEC1L-deepwater-review-v2-compact-tag.png": "45a0801a0cb14ad75c55e8820e68571e2b75aaf00d1090958d9662a65e254127",
+      "SEC1L-deepwater-review-v2-compact-nacht.png": "b1f0aafad4c2dead1bc373bbf39e64e4a2e5ae671790e21469af47cfa74f3a74"
+    }
+  },
+  {
+    "id": "31020300-deepwater",
+    "prefix": "31020300-deepwater-review-v2",
+    "sha256": {
+      "31020300-deepwater-review-v2-tag.png": "e6725a889ea9f4481c4e1af3d276057c1f88902e1dd6c401a0bead180cbca688",
+      "31020300-deepwater-review-v2-nacht.png": "fdd34c7ae4f84a73a86b7fb350d4e885961ff0571c32e2341071e905cae36f13"
     }
   }
 ]

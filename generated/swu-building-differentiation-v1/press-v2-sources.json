@@ -1,0 +1,126 @@
+[
+  {
+    "filename": "edit-20261209-161224-3742ea-aurodium-press-v2-rebel.png",
+    "version": "press-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "63170100-default",
+      null,
+      "63170100-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x520+4+500",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Rebel: warm cream duracrete, slate-gray equipment, subdued rust-orange accents. ",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Rebel: warm cream duracrete, slate-gray equipment, subdued rust-orange accents. ",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-161224-3742ea-aurodium-press-v2-rebel.png",
+          "filename": "edit-20261209-161224-3742ea-aurodium-press-v2-rebel.png",
+          "size_bytes": 1059145,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8356,
+        "input_tokens": 1332,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 308
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2205,
+      "route": "direct"
+    },
+    "visualReview": "Single compact square compression press with four corner cylinders, platen and visible gold billets; no twin long halls; underwater pressure glazing."
+  },
+  {
+    "filename": "edit-20261209-161408-1447b9-aurodium-press-v2-imperial.png",
+    "version": "press-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "63170300-default",
+      null,
+      "63170300-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x520+4+500",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial-reference-magenta.png",
+    "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Imperial: light neutral gray armor steel, graphite equipment, tiny red lights, controlled angular shapes. ",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Imperial: light neutral gray armor steel, graphite equipment, tiny red lights, controlled angular shapes. ",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-161408-1447b9-aurodium-press-v2-imperial.png",
+          "filename": "edit-20261209-161408-1447b9-aurodium-press-v2-imperial.png",
+          "size_bytes": 1075977,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8358,
+        "input_tokens": 1334,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 310
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2205,
+      "route": "direct"
+    },
+    "visualReview": "Single compact square compression press with four corner cylinders, platen and visible gold billets; no twin long halls; underwater pressure glazing."
+  }
+]

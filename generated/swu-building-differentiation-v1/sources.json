@@ -4616,5 +4616,505 @@
       "cost_usd_estimated": 0.1525,
       "route": "direct"
     }
+  },
+  {
+    "filename": "edit-20261209-161224-3742ea-aurodium-press-v2-rebel.png",
+    "version": "press-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "63170100-default",
+      null,
+      "63170100-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x520+4+500",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Rebel: warm cream duracrete, slate-gray equipment, subdued rust-orange accents. ",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Rebel: warm cream duracrete, slate-gray equipment, subdued rust-orange accents. ",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-161224-3742ea-aurodium-press-v2-rebel.png",
+          "filename": "edit-20261209-161224-3742ea-aurodium-press-v2-rebel.png",
+          "size_bytes": 1059145,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8356,
+        "input_tokens": 1332,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 308
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2205,
+      "route": "direct"
+    },
+    "visualReview": "Single compact square compression press with four corner cylinders, platen and visible gold billets; no twin long halls; underwater pressure glazing."
+  },
+  {
+    "filename": "edit-20261209-161408-1447b9-aurodium-press-v2-imperial.png",
+    "version": "press-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "63170300-default",
+      null,
+      "63170300-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x520+4+500",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial-reference-magenta.png",
+    "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Imperial: light neutral gray armor steel, graphite equipment, tiny red lights, controlled angular shapes. ",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a 1024x1024 production sprite sheet with TWO independent building sprites: upper half is a SURFACE AURODIUM METAL PRESS, lower half the SAME AURODIUM PRESS adapted as sealed UNDERWATER pressure-tight installation. Each sprite centered in its 1024x512 half, no touching boundaries, occupy about 450x420 pixels. Pure uniform #FF00FF background INCLUDING all gaps, no labels or dividing lines. Orthographic camera 80 degrees above ground, 10 degrees from vertical, grid-aligned horizontal/vertical axes, roofs dominate and narrow facade strips. Smooth broad matte shapes, few large readable components, consistent approved reference painting style ONLY. The building MUST have a completely new distinctive footprint: ONE massive wide squat SQUARE hydraulic compression press frame, four chunky corner hydraulic cylinders, clearly visible CENTRAL rectangular press platen and one chunky GOLD AURODIUM billet in compression chamber. Small integrated side feeder holding THREE BIG golden ingots. One subordinate small service cabin. Industrial METAL PRESS, NOT turbine, reactor, lab, engine factory, warehouse or two parallel long halls. No pair of elongated buildings, no twin dark roof strips, no paired loading ramps. NO soil, paving, yard, base slab, water or seabed outside structures. Underwater version has sealed pressure glass covering the compression chamber but retains visible square platen and gold billets. No text, vehicles or ships. Imperial: light neutral gray armor steel, graphite equipment, tiny red lights, controlled angular shapes. ",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-161408-1447b9-aurodium-press-v2-imperial.png",
+          "filename": "edit-20261209-161408-1447b9-aurodium-press-v2-imperial.png",
+          "size_bytes": 1075977,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8358,
+        "input_tokens": 1334,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 310
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2205,
+      "route": "direct"
+    },
+    "visualReview": "Single compact square compression press with four corner cylinders, platen and visible gold billets; no twin long halls; underwater pressure glazing."
+  },
+  {
+    "filename": "edit-20261209-165334-9f8dce-review-v2-city.png",
+    "version": "review-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "15010100-default",
+      null,
+      "15010100-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x504+4+516",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. CITY COMPLEX: a large-capacity dense connected residential megablock. Four LARGE broad rounded-rectangle roof volumes of differing heights arranged in a compact staggered grid, joined by thick enclosed residential links. One dominant large central roof mass, three subordinate broad wings, very few wide dark window bands only on the thin visible facade strips. Warm light neutral cream-grey duracrete and slate-grey inset roof panels, restrained rust-orange accents. Larger unified capacity than a settlement, no clusters of many small huts or tiny roof components. Architectural residential mass, not industrial machinery. Empty spaces between wings stay pure magenta. No flat platform beneath the buildings.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. CITY COMPLEX: a large-capacity dense connected residential megablock. Four LARGE broad rounded-rectangle roof volumes of differing heights arranged in a compact staggered grid, joined by thick enclosed residential links. One dominant large central roof mass, three subordinate broad wings, very few wide dark window bands only on the thin visible facade strips. Warm light neutral cream-grey duracrete and slate-grey inset roof panels, restrained rust-orange accents. Larger unified capacity than a settlement, no clusters of many small huts or tiny roof components. Architectural residential mass, not industrial machinery. Empty spaces between wings stay pure magenta. No flat platform beneath the buildings.",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-165334-9f8dce-review-v2-city.png",
+          "filename": "edit-20261209-165334-9f8dce-review-v2-city.png",
+          "size_bytes": 895375,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8469,
+        "input_tokens": 1445,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 421
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.221,
+      "route": "direct"
+    },
+    "visualReview": "Four large connected residential roof masses, sparse broad details, grid-aligned near-vertical camera; no ground plate or filled gaps.",
+    "archived": true,
+    "archiveReason": "Main forms too small at 64px because the footprint was too wide."
+  },
+  {
+    "filename": "edit-20261209-165506-cc53e8-review-v2-cortosis.png",
+    "version": "review-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "SEC1L-default",
+      null,
+      "SEC1L-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x504+4+516",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. CORTOSIS MINE: a squat compact extraction installation built around ONE HUGE octagonal OPEN VERTICAL MINE SHAFT seen directly from above, a wide thick light concrete collar and a deep dark visible center. One broad processing wing connected on the left, a short chunky ore conveyor and rectangular receiving bin on the right. Four main readable forms only. The central shaft opening is IN THE ROOF PLANE, not a forward-facing tunnel entrance. Camera looks down inside the shaft; do not tilt the whole building. Warm light neutral cream-grey structural concrete, slate-grey machinery, one broad rust-orange ore chute. Keep structural sides shallow and eliminate broad frontal facades. Underwater shaft has a dark blue sealed pressure hatch with wide glazing showing the shaft cavity, same large octagonal rim.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. CORTOSIS MINE: a squat compact extraction installation built around ONE HUGE octagonal OPEN VERTICAL MINE SHAFT seen directly from above, a wide thick light concrete collar and a deep dark visible center. One broad processing wing connected on the left, a short chunky ore conveyor and rectangular receiving bin on the right. Four main readable forms only. The central shaft opening is IN THE ROOF PLANE, not a forward-facing tunnel entrance. Camera looks down inside the shaft; do not tilt the whole building. Warm light neutral cream-grey structural concrete, slate-grey machinery, one broad rust-orange ore chute. Keep structural sides shallow and eliminate broad frontal facades. Underwater shaft has a dark blue sealed pressure hatch with wide glazing showing the shaft cavity, same large octagonal rim.",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-165506-cc53e8-review-v2-cortosis.png",
+          "filename": "edit-20261209-165506-cc53e8-review-v2-cortosis.png",
+          "size_bytes": 887037,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8498,
+        "input_tokens": 1474,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 450
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2212,
+      "route": "direct"
+    },
+    "visualReview": "Large octagonal shaft seen from above, broad processing roof and compact ore conveyor; shallow facades; sealed pressure-glazed shaft in deepwater.",
+    "archived": true,
+    "archiveReason": "Main forms too small at 64px because the footprint was too wide."
+  },
+  {
+    "filename": "edit-20261209-165027-12842a-review-v2-torpedo.png",
+    "version": "review-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "81990100-default",
+      null,
+      "81990100-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x504+4+516",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. REBEL PROTON TORPEDO FACTORY: ONE wide compact assembly hall with a broad open CENTRAL roof assembly bay holding THREE BIG unmistakable cylindrical orange-gold torpedo bodies with tapered noses, oriented vertically in a single bay. Thick mechanical assembly cradle, one short connected square service block at the left rear. Strong asymmetrical T-shaped overall footprint; broad solid cream roof shoulders surrounding the one assembly bay. NO two parallel long halls, NO twin dark strips. The three complete torpedoes must be visible from above and larger than any roof detail. Warm cream duracrete, slate-grey cradles, muted rust-orange functional accents. Underwater bay covered with broad blue pressure glass but the three torpedoes remain plainly visible.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. REBEL PROTON TORPEDO FACTORY: ONE wide compact assembly hall with a broad open CENTRAL roof assembly bay holding THREE BIG unmistakable cylindrical orange-gold torpedo bodies with tapered noses, oriented vertically in a single bay. Thick mechanical assembly cradle, one short connected square service block at the left rear. Strong asymmetrical T-shaped overall footprint; broad solid cream roof shoulders surrounding the one assembly bay. NO two parallel long halls, NO twin dark strips. The three complete torpedoes must be visible from above and larger than any roof detail. Warm cream duracrete, slate-grey cradles, muted rust-orange functional accents. Underwater bay covered with broad blue pressure glass but the three torpedoes remain plainly visible.",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-165027-12842a-review-v2-torpedo.png",
+          "filename": "edit-20261209-165027-12842a-review-v2-torpedo.png",
+          "size_bytes": 974039,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8487,
+        "input_tokens": 1463,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 439
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2211,
+      "route": "direct"
+    },
+    "visualReview": "Single broad assembly bay with three clearly visible torpedo bodies and asymmetrical service wing; no twin long halls."
+  },
+  {
+    "filename": "edit-20261209-165158-58f766-review-v2-tidal.png",
+    "version": "review-v2",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "31020300-water",
+      "31020300-default",
+      "31020300-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      "1016x504+4+4",
+      "1016x504+4+516",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial-reference-magenta.png",
+    "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. IMPERIAL TIDAL POWER STATION: compact CLOSED TURBINE HOUSE, one large broad light-grey rectangular armor roof housing a generator, one very wide dark intake mouth along the top edge and one broad controlled outlet duct along the bottom edge, one chunky generator service pod on the left side. A clear dense T-like outline aligned exactly to the horizontal and vertical grid. Water passes THROUGH THE CLOSED HOUSE, no exposed circular fan or rotor anywhere. NO row of two or three open rotors, NO large base deck, no water surface painted into sprite. Light neutral grey armor steel, graphite insets, very few red status lights, calm thick architecture. The upper half is a water-surface installation with integral inlet/outlet structures but no depicted water; lower half the sealed underwater form with broad blue-grey pressure glass over the central generator. Both compact closed houses, not an open turbine row.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Use the single supplied image ONLY as the approved PAINTING STYLE reference. Create an entirely new 1024x1024 game building sprite sheet with TWO separate sprites, one centered in the upper 1024x512 half and one in the lower 1024x512 half. Each entire sprite fits within about 450x420 pixels, at least 30 pixels of empty margin at all half boundaries. No labels or separators. Background and ALL exterior gaps are pure uniform solid #FF00FF for extraction, no shadows on the background. CRITICAL CAMERA: orthographic near-VERTICAL TOP-DOWN, 80 degrees above ground, only 10 degrees off vertical; all long building axes exactly HORIZONTAL or VERTICAL to the image, never diagonal/isometric. ROOFS DOMINATE, facades very narrow. Simple clean softly painted sci-fi miniature, five or fewer dominant forms, broad calm matte roofs, thick readable features at 64 pixels. No tiny clutter, micro panels, repeated little windows, screws, roof junk, scratches or realistic textures. No soil, paving, filled courtyards, yard, surrounding base slab, water or seabed. Only structural components, transparent-ready empty gaps. Upper sprite is the surface installation, lower sprite is the SAME design adapted as a sealed pressure-tight UNDERWATER installation, with blue-grey pressure glazing and thick seals, SAME grid axes and near-vertical camera. IMPERIAL TIDAL POWER STATION: compact CLOSED TURBINE HOUSE, one large broad light-grey rectangular armor roof housing a generator, one very wide dark intake mouth along the top edge and one broad controlled outlet duct along the bottom edge, one chunky generator service pod on the left side. A clear dense T-like outline aligned exactly to the horizontal and vertical grid. Water passes THROUGH THE CLOSED HOUSE, no exposed circular fan or rotor anywhere. NO row of two or three open rotors, NO large base deck, no water surface painted into sprite. Light neutral grey armor steel, graphite insets, very few red status lights, calm thick architecture. The upper half is a water-surface installation with integral inlet/outlet structures but no depicted water; lower half the sealed underwater form with broad blue-grey pressure glass over the central generator. Both compact closed houses, not an open turbine row.",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-165158-58f766-review-v2-tidal.png",
+          "filename": "edit-20261209-165158-58f766-review-v2-tidal.png",
+          "size_bytes": 729135,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8519,
+        "input_tokens": 1495,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 471
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2213,
+      "route": "direct"
+    },
+    "visualReview": "Closed light-grey turbine house with wide intake and outlet and one side service pod; no row of open rotors; pressure glazing underwater."
+  },
+  {
+    "filename": "edit-20261209-170159-4fb8a6-review-v2-city-compact.png",
+    "version": "review-v2-compact",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "15010100-default",
+      null,
+      "15010100-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x504+4+516",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Use the single approved reference ONLY for its clean painting style. Generate a 1024x1024 sheet with TWO isolated building sprites: SURFACE in the upper 1024x512 half, the SAME architecture sealed for DEEPWATER in the lower half. IMPORTANT correction: Each building must have a COMPACT NEAR-SQUARE footprint of roughly 430x400 pixels, centered in its half. Overall width MUST NOT exceed 1.2 times its height. Keep at least 35 pixels of pure #FF00FF margin at top and bottom of each half. All other background and gaps pure solid #FF00FF, no labels. Orthographic 80-degree ABOVE-GROUND near-vertical TOP DOWN, axes exactly horizontal/vertical, NO diagonal isometry, very narrow facades. Five or fewer large smooth matte forms. Clear at 64x64. NO surrounding ground, water, base platform, shadows on background, fine clutter, tiny surface panels, many small windows or isolated little sheds. CLOSELY JOINED architecture, no long connector arms, no outstretched horizontal arrangement. CITY COMPLEX: ONE HUGE DOMINANT roughly square residential central block with a very broad calm light cream roof, occupying at least 65 percent of the entire building width. THREE much smaller but chunky residential wings attach FLUSH against the FRONT AND LOWER CORNERS of the main block, making a compact filled architectural footprint. The main central roof is vastly larger than the wings, capacity of a city not a row of separate little houses. No large gap between wings and main block, no long necks, no cruciform sprawl. Only one or two broad slate-grey roof insets on the WHOLE complex. Thin dark window bands on narrow facade strips. Warm neutral cream-grey duracrete, a restrained rust-orange accent. Lower underwater copy uses thick sealed blue-grey edges and broad pressure glazing while keeping identical large masses and square compact silhouette.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Use the single approved reference ONLY for its clean painting style. Generate a 1024x1024 sheet with TWO isolated building sprites: SURFACE in the upper 1024x512 half, the SAME architecture sealed for DEEPWATER in the lower half. IMPORTANT correction: Each building must have a COMPACT NEAR-SQUARE footprint of roughly 430x400 pixels, centered in its half. Overall width MUST NOT exceed 1.2 times its height. Keep at least 35 pixels of pure #FF00FF margin at top and bottom of each half. All other background and gaps pure solid #FF00FF, no labels. Orthographic 80-degree ABOVE-GROUND near-vertical TOP DOWN, axes exactly horizontal/vertical, NO diagonal isometry, very narrow facades. Five or fewer large smooth matte forms. Clear at 64x64. NO surrounding ground, water, base platform, shadows on background, fine clutter, tiny surface panels, many small windows or isolated little sheds. CLOSELY JOINED architecture, no long connector arms, no outstretched horizontal arrangement. CITY COMPLEX: ONE HUGE DOMINANT roughly square residential central block with a very broad calm light cream roof, occupying at least 65 percent of the entire building width. THREE much smaller but chunky residential wings attach FLUSH against the FRONT AND LOWER CORNERS of the main block, making a compact filled architectural footprint. The main central roof is vastly larger than the wings, capacity of a city not a row of separate little houses. No large gap between wings and main block, no long necks, no cruciform sprawl. Only one or two broad slate-grey roof insets on the WHOLE complex. Thin dark window bands on narrow facade strips. Warm neutral cream-grey duracrete, a restrained rust-orange accent. Lower underwater copy uses thick sealed blue-grey edges and broad pressure glazing while keeping identical large masses and square compact silhouette.",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-170159-4fb8a6-review-v2-city-compact.png",
+          "filename": "edit-20261209-170159-4fb8a6-review-v2-city-compact.png",
+          "size_bytes": 872789,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8444,
+        "input_tokens": 1420,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 396
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2209,
+      "route": "direct"
+    },
+    "visualReview": "Compact nearly square residential complex with one dominant broad central roof and three tightly attached wings, narrow facades, sparse large details and transparent gaps."
+  },
+  {
+    "filename": "edit-20261209-170030-408054-review-v2-cortosis-compact.png",
+    "version": "review-v2-compact",
+    "grid": [
+      2,
+      2
+    ],
+    "cells": [
+      "SEC1L-default",
+      null,
+      "SEC1L-deepwater",
+      null
+    ],
+    "regions": [
+      "1016x504+4+4",
+      null,
+      "1016x504+4+516",
+      null
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Use the single approved reference ONLY for its clean painting style. Generate a 1024x1024 sheet with TWO isolated building sprites: SURFACE in the upper 1024x512 half, the SAME architecture sealed for DEEPWATER in the lower half. IMPORTANT correction: Each building must have a COMPACT NEAR-SQUARE footprint of roughly 430x400 pixels, centered in its half. Overall width MUST NOT exceed 1.2 times its height. Keep at least 35 pixels of pure #FF00FF margin at top and bottom of each half. All other background and gaps pure solid #FF00FF, no labels. Orthographic 80-degree ABOVE-GROUND near-vertical TOP DOWN, axes exactly horizontal/vertical, NO diagonal isometry, very narrow facades. Five or fewer large smooth matte forms. Clear at 64x64. NO surrounding ground, water, base platform, shadows on background, fine clutter, tiny surface panels, many small windows or isolated little sheds. CLOSELY JOINED architecture, no long connector arms, no outstretched horizontal arrangement. CORTOSIS MINE: ONE ENORMOUS OCTAGONAL OPEN VERTICAL SHAFT with broad light cream-grey collar and dark deep center, occupying at least 70 percent of the total building width. The shaft is the largest form and seen from directly above. A SINGLE chunky processing roof attaches tightly to the LOWER LEFT of the shaft, not extending to its far left. A SHORT wide orange ore chute with one large receiving bin sits tightly against the LOWER RIGHT, not reaching outward to the far right. Arrange these components UNDER AND AROUND the shaft, inside a compact nearly square footprint. NO long horizontal line of shaft, hall and tiny bin. No wide side facade, no tilted shaft. Slate-grey mining machinery, restrained rust-orange chute. Lower underwater copy uses a wide sealed blue pressure-glass hatch over the same huge shaft opening, with the same compact parts at its lower corners.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Use the single approved reference ONLY for its clean painting style. Generate a 1024x1024 sheet with TWO isolated building sprites: SURFACE in the upper 1024x512 half, the SAME architecture sealed for DEEPWATER in the lower half. IMPORTANT correction: Each building must have a COMPACT NEAR-SQUARE footprint of roughly 430x400 pixels, centered in its half. Overall width MUST NOT exceed 1.2 times its height. Keep at least 35 pixels of pure #FF00FF margin at top and bottom of each half. All other background and gaps pure solid #FF00FF, no labels. Orthographic 80-degree ABOVE-GROUND near-vertical TOP DOWN, axes exactly horizontal/vertical, NO diagonal isometry, very narrow facades. Five or fewer large smooth matte forms. Clear at 64x64. NO surrounding ground, water, base platform, shadows on background, fine clutter, tiny surface panels, many small windows or isolated little sheds. CLOSELY JOINED architecture, no long connector arms, no outstretched horizontal arrangement. CORTOSIS MINE: ONE ENORMOUS OCTAGONAL OPEN VERTICAL SHAFT with broad light cream-grey collar and dark deep center, occupying at least 70 percent of the total building width. The shaft is the largest form and seen from directly above. A SINGLE chunky processing roof attaches tightly to the LOWER LEFT of the shaft, not extending to its far left. A SHORT wide orange ore chute with one large receiving bin sits tightly against the LOWER RIGHT, not reaching outward to the far right. Arrange these components UNDER AND AROUND the shaft, inside a compact nearly square footprint. NO long horizontal line of shaft, hall and tiny bin. No wide side facade, no tilted shaft. Slate-grey mining machinery, restrained rust-orange chute. Lower underwater copy uses a wide sealed blue pressure-glass hatch over the same huge shaft opening, with the same compact parts at its lower corners.",
+      "requested": {
+        "size": "1024x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "1024x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-170030-408054-review-v2-cortosis-compact.png",
+          "filename": "edit-20261209-170030-408054-review-v2-cortosis-compact.png",
+          "size_bytes": 810968,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 8454,
+        "input_tokens": 1430,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 406
+        },
+        "output_tokens": 7024,
+        "output_tokens_details": {
+          "image_tokens": 7024,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.2209,
+      "route": "direct"
+    },
+    "visualReview": "Compact nearly square mine with a dominant large octagonal top-down shaft and two closely attached lower processing modules; pressure-glazed shaft in deepwater; narrow facades."
   }
 ]

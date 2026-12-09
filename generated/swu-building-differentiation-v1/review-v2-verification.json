@@ -1,0 +1,74 @@
+[
+  {
+    "id": "15010100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "15010100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "SEC1L-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "SEC1L-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81990100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81990100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "31020300-water",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "31020300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "31020300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  }
+]
