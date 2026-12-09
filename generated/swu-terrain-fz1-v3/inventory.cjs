@@ -91,14 +91,14 @@ if (process.argv.includes('--registry')) {
   }
   const differentiation = 'generated/swu-building-differentiation-v1';
   const replacements = read(path.join(assets, differentiation, 'exports.json'));
-  for (const { id, sha256 } of replacements) {
+  for (const { id, prefix: filename = id, sha256 } of replacements) {
     const [key, environment] = id.split('-');
     if (environment === 'default' ? !registry[key] && !byId.has(Number(key)) : !registry[key]?.[environment])
       throw new Error(`Unknown building art variant: ${id}`);
-    const prefix = `${differentiation}/sprites/${id}`;
+    const prefix = `${differentiation}/sprites/${filename}`;
     if (activate) for (const state of ['tag', 'nacht']) {
       const file = fs.readFileSync(path.join(assets, `${prefix}-${state}.png`));
-      if (crypto.createHash('sha256').update(file).digest('hex') !== sha256[`${id}-${state}.png`])
+      if (crypto.createHash('sha256').update(file).digest('hex') !== sha256[`${filename}-${state}.png`])
         throw new Error(`Building replacement changed after export: ${id}-${state}`);
     }
     (registry[key] ??= {})[environment] = prefix;

@@ -8,9 +8,10 @@
   },
   {
     "id": "12020300-default",
+    "prefix": "12020300-default-v2",
     "sha256": {
-      "12020300-default-tag.png": "a607dd1cd3cc53f0cc858e1b41e632300fa6e3ca0382509dc95bea7a5a315e15",
-      "12020300-default-nacht.png": "37905aa19dcfd036075db727fac4db0b74547d205ae88b5131e37ee1e09d7a18"
+      "12020300-default-v2-tag.png": "20c698888ec9df722ca38eec583917e3f7dfa5315fa057baf11a62b558a38303",
+      "12020300-default-v2-nacht.png": "ec78284d7e1b7ddd679e3a41516828d92c464416a4ab81043f6fd513e8c5141e"
     }
   },
   {
@@ -29,9 +30,10 @@
   },
   {
     "id": "73010300-default",
+    "prefix": "73010300-default-v2",
     "sha256": {
-      "73010300-default-tag.png": "82d023700ddc73e673d0fbb98cb6fd9acc530713753c67f5b73bff90909f3860",
-      "73010300-default-nacht.png": "f2cba252b1a03d6ec7a5f716aad504a8e83f9713e90c7fdafce841661247cee9"
+      "73010300-default-v2-tag.png": "e8b953204c55c1d96f2fdabbc1709cb10021d15e023525b38b261d50b82897d5",
+      "73010300-default-v2-nacht.png": "70ec3fc7d528cdd0959f0e6a8d211cbec54a9e838d6f928bc247e4ac9ff8c4d3"
     }
   },
   {
@@ -43,9 +45,10 @@
   },
   {
     "id": "12020300-deepwater",
+    "prefix": "12020300-deepwater-v2",
     "sha256": {
-      "12020300-deepwater-tag.png": "3738f467b800239090cc8d3359872fabb7a209f72ba686c91d4d54b1574495c3",
-      "12020300-deepwater-nacht.png": "db607230e55c1fb95207e21c759010ae4a3e17a5ca8223ae87d39a3254478d8d"
+      "12020300-deepwater-v2-tag.png": "430d4006f35132db891e7ff6defe15f11498799063e471dbc901e7b02afbf8aa",
+      "12020300-deepwater-v2-nacht.png": "da890b8785a59f4856ea0d1d0e75e2b78ba2ab45c1eb6ad33acc9d0456713f2d"
     }
   },
   {
@@ -64,23 +67,26 @@
   },
   {
     "id": "73010300-deepwater",
+    "prefix": "73010300-deepwater-v2",
     "sha256": {
-      "73010300-deepwater-tag.png": "b04363025bc52a523b46b326ac018b361f60ef85567391f4b5f8077966147f7b",
-      "73010300-deepwater-nacht.png": "b6642c4e6a52a22dcae1d6791b17e288811dd9edbbb5b84bf9d6d2dc6f9a0174"
+      "73010300-deepwater-v2-tag.png": "bee16da68ad6a4dd5c0c3ec72765bb33d652d08b4586ffd21658ce128685dc36",
+      "73010300-deepwater-v2-nacht.png": "f52bb6ded5d478bb082820c6e1094c984a9b6fd532818cb1474f16544cc0e4cf"
     }
   },
   {
     "id": "72010100-default",
+    "prefix": "72010100-default-v2",
     "sha256": {
-      "72010100-default-tag.png": "2e53ac76f43d53e0c29731e3c3fc3ab8e8a0bb9635f6ac5b7abe1bf2ba3aa00a",
-      "72010100-default-nacht.png": "162aa4a632af865213b266f45a8eb116c822738cf5cc060af379a6bb5658ff33"
+      "72010100-default-v2-tag.png": "1a55474d41c47b989c87a79ecae4307e6edbf30c1353ef23a059dccb150525eb",
+      "72010100-default-v2-nacht.png": "5a2fb9e044b4e5976e18df0d5b880f870e13b526dada701eb850ebd1972746d0"
     }
   },
   {
     "id": "72010100-deepwater",
+    "prefix": "72010100-deepwater-v2",
     "sha256": {
-      "72010100-deepwater-tag.png": "3527ae27ca197a3a684ac466f088678c84c883b3fad48df0d27dce386e5c183c",
-      "72010100-deepwater-nacht.png": "0dae7177e801da588e06d2cfe282ea3b47e75c1cdd78830127fe0ea28de40a1b"
+      "72010100-deepwater-v2-tag.png": "a18b867642ea8231b79abb592e2f2947dd1f2f92548baed7cac2a77ffceddfa8",
+      "72010100-deepwater-v2-nacht.png": "69efb61f3d0a338ddbba6b9bdf404d46a97b276a839bf11a7a299761aec1422f"
     }
   },
   {
@@ -225,16 +231,18 @@
   },
   {
     "id": "81210300-default",
+    "prefix": "81210300-default-v2",
     "sha256": {
-      "81210300-default-tag.png": "b85588dec2617d9b02f486a37d1433121bdd8413f2d32d1f57a96537c467f611",
-      "81210300-default-nacht.png": "552e47d0671b45f0502af1dccdcb16f75a6d2361f88188cab419cd8f4516c7da"
+      "81210300-default-v2-tag.png": "ed93a87411d22f707381ba391ca5f655c9fb575b5b69e78ef981a153b26f11bf",
+      "81210300-default-v2-nacht.png": "4109ee519a4cfe85e731e1840311b54c9ea3c5a8ab8ae81c1cd1449173098625"
     }
   },
   {
     "id": "81210300-deepwater",
+    "prefix": "81210300-deepwater-v2",
     "sha256": {
-      "81210300-deepwater-tag.png": "4e84bcee1f2f6d89f6efa615bd50baba3e44a2e52ac0169bfbb008f1c6b3b8ea",
-      "81210300-deepwater-nacht.png": "ba4092a111c5aced27798993d843e9b8f84995f31469c4cbada378d4b77f8ead"
+      "81210300-deepwater-v2-tag.png": "1ae038b3faa72309a34be8bfb28a498d3835ef2fe7257fad0eabed7e19ceda31",
+      "81210300-deepwater-v2-nacht.png": "c4cc2de4059f3bad049ca3480de50f971f8b59c73625e077c576fcacd071d21f"
     }
   },
   {
@@ -274,30 +282,34 @@
   },
   {
     "id": "81210100-default",
+    "prefix": "81210100-default-v2",
     "sha256": {
-      "81210100-default-tag.png": "d8cd5e8752d79744bc45cf9dc0b20a54ce4366798bc0f5e509ead8f3d6398ab2",
-      "81210100-default-nacht.png": "6d1e4e9b03b97625e3524489c4bb8f07968d0f440254de43fc684b01cac44dbf"
+      "81210100-default-v2-tag.png": "c9a0248e2316778579e806a9ffbe3f15e6836cce9db9a9282ccae498ff54feb6",
+      "81210100-default-v2-nacht.png": "3a012252a0b7097163eb01b9cc0a808e3fc4ec7e83a003a34dd38672bf6f8370"
     }
   },
   {
     "id": "81210100-deepwater",
+    "prefix": "81210100-deepwater-v2",
     "sha256": {
-      "81210100-deepwater-tag.png": "52df88433582f6c2225a7208ee548367b2d5cdd1013ed49dc2c71254c1e4625b",
-      "81210100-deepwater-nacht.png": "65c5660b27bf5ace663f152e0946bbc6412f51d4a6541a2d870932fcacbb6d95"
+      "81210100-deepwater-v2-tag.png": "4d80b596568bc6403435a97ee4fbaffed96e617a82f7caab8ce9dd72299349c7",
+      "81210100-deepwater-v2-nacht.png": "f324704cd000ee4c1cfe0d5afa10ab1d2671fe32a732712ed5b3c1a0979c57df"
     }
   },
   {
     "id": "81130100-default",
+    "prefix": "81130100-default-v2",
     "sha256": {
-      "81130100-default-tag.png": "de24264471c780da9acf7cb591d966ab36b81115064d05fb192218b68048bcc1",
-      "81130100-default-nacht.png": "48d683000ecbe7845114cb159f4132085bd27f6bce88cd0ff5c68642350516fc"
+      "81130100-default-v2-tag.png": "ec0cf46cc2693bd2ca8002b7ebd03325ca373768713952e04c43a90378fcfc9f",
+      "81130100-default-v2-nacht.png": "ea0d43650e0fc91e1264d2eb30e257c5461cf612157ffbbb1c3a03ce505e7e7a"
     }
   },
   {
     "id": "81130100-deepwater",
+    "prefix": "81130100-deepwater-v2",
     "sha256": {
-      "81130100-deepwater-tag.png": "3f322be2047233956e3b2cebcb1c390282268abbd4bbc3bb7becfd790aa09857",
-      "81130100-deepwater-nacht.png": "58ce8475e7f6b8400df12f929e686626742c96cdeae68b751d100faffc75870d"
+      "81130100-deepwater-v2-tag.png": "c5f3e524ad416fe80b6a07d747dc440f9914ac874e93e588b371a373772bfb69",
+      "81130100-deepwater-v2-nacht.png": "41da9350f923d8066803d71d95ef613213df659ec7a7848bf12acabfd439571c"
     }
   },
   {
@@ -330,16 +342,18 @@
   },
   {
     "id": "74010100-default",
+    "prefix": "74010100-default-v2",
     "sha256": {
-      "74010100-default-tag.png": "ed6c728f8cfa3f7e79c30f584cda63b0236ab26ae390beceafe09626815e38ed",
-      "74010100-default-nacht.png": "f985eef36f3a5a1744519b4990f9893ce2bcc3c57fc4ab4255c2a8860d4d8b7a"
+      "74010100-default-v2-tag.png": "deb7ac3783930df1809a7cb42a8c3342c0e786858e73dd05866923ae771efe1e",
+      "74010100-default-v2-nacht.png": "4250ba06c9ed96f5faf2c47bc4495a5bca7538639d0f3da4872d2a9779bd031f"
     }
   },
   {
     "id": "74010100-deepwater",
+    "prefix": "74010100-deepwater-v2",
     "sha256": {
-      "74010100-deepwater-tag.png": "035880058ba3fda2a72b7da091b7ec8913c92be0c1c268b66d7804f421be4afd",
-      "74010100-deepwater-nacht.png": "77844c72f52f4dd1f057fd941172478eff7770ff33799b20d9114b9264516a2f"
+      "74010100-deepwater-v2-tag.png": "14563c70962349aa4ec4024c85e28668867d786e16971292e9aea6e4fc161f48",
+      "74010100-deepwater-v2-nacht.png": "c15915f66b905f2934a61adbb0b0b1b1d6da4ad5a6ffe7c4900467415bce9085"
     }
   },
   {
@@ -386,16 +400,18 @@
   },
   {
     "id": "81130300-default",
+    "prefix": "81130300-default-v2",
     "sha256": {
-      "81130300-default-tag.png": "e4876eccb5ab51dd27be405a28137c499dd9dfbc975f6c6915a44f17e8c22b4c",
-      "81130300-default-nacht.png": "b1987584265bf5a702a1fc4e4c6942a54d0edcbfbcc7eedbe199a409ddd62ea3"
+      "81130300-default-v2-tag.png": "f404deb3fdc6293ac01a4ff01684a5b219ca56b8e3a45ad46f38350d2a8504b8",
+      "81130300-default-v2-nacht.png": "6b472a42e660da977cac4692768e4191cacb9a6508cff3ee6220977c4d763bee"
     }
   },
   {
     "id": "81130300-deepwater",
+    "prefix": "81130300-deepwater-v2",
     "sha256": {
-      "81130300-deepwater-tag.png": "cb14f19b8b520585b0fd405955014b11140460ba3d098012af2d2fbec0d4d9ee",
-      "81130300-deepwater-nacht.png": "8b35c4c66316b4a2b0c2784057b53f95f2cb615ecff8c2b4f456f969570c1b5d"
+      "81130300-deepwater-v2-tag.png": "7b07475a7f35b50835e44971cdfd65b8fb4dede94ff2f2b070d2f65e421f6806",
+      "81130300-deepwater-v2-nacht.png": "e8de88fdbdb82de8f181f6bbbf7079d958de8907706c7a07680006eb8f901d27"
     }
   },
   {
@@ -988,16 +1004,18 @@
   },
   {
     "id": "72010300-default",
+    "prefix": "72010300-default-v2",
     "sha256": {
-      "72010300-default-tag.png": "6d913dc2299aa2c202169e5f4bbd0c7972f4b00513b8a3daed3691e5c22bfb98",
-      "72010300-default-nacht.png": "e04f349c9f567d35e29a1614fdfabcab4195126230a590a675f108a444e8bdac"
+      "72010300-default-v2-tag.png": "59c69114eea34c583e427e528e9d7ccda306ec1052c5f5a52f6219820ae29c47",
+      "72010300-default-v2-nacht.png": "b9fb1a5772bbf99ef592775453dafd643ee596220d1254dc050d2cfa7aacff3f"
     }
   },
   {
     "id": "72010300-deepwater",
+    "prefix": "72010300-deepwater-v2",
     "sha256": {
-      "72010300-deepwater-tag.png": "ef42958f33b4670f01525bd78665d5b6a669ba54e2ae2547c932791801f76753",
-      "72010300-deepwater-nacht.png": "6dcd12188d77b9dfd677dd61d3285a0d052fbcc168b3aebe4d28713014433f36"
+      "72010300-deepwater-v2-tag.png": "25cb5819bb3806b0e081a71282f9b75fa19255d972653e6c2fa404eec855f07d",
+      "72010300-deepwater-v2-nacht.png": "0dcb650c84ff2f1eee9b4cf9fbb014c6017172340e724ff0a99ffde89e610442"
     }
   },
   {
@@ -1044,16 +1062,18 @@
   },
   {
     "id": "73010100-default",
+    "prefix": "73010100-default-v2",
     "sha256": {
-      "73010100-default-tag.png": "b2b97c25ab104135ab31072522a0247425a6909697305f14e91dcf29732da6ea",
-      "73010100-default-nacht.png": "2a013fed88b24601425bd4cd260a718108a79d8fb3c2ac9903ee9d03cf0969cb"
+      "73010100-default-v2-tag.png": "27fc176595f996840bbbe239f4bc538676203d4c1c416ce39363df77e658af9c",
+      "73010100-default-v2-nacht.png": "5871de384007d228ad8a88d3f339638df40eae1d542d918bfc6930c8f506ecd6"
     }
   },
   {
     "id": "73010100-deepwater",
+    "prefix": "73010100-deepwater-v2",
     "sha256": {
-      "73010100-deepwater-tag.png": "2fb8aae6b9ef90132b80ffb3bc375d0c3d1c68376d2acfb04b761cd7201443bc",
-      "73010100-deepwater-nacht.png": "e820333d263affaaf00f4515940cc57f1c0ae496bd85ac8e7d42e0a299003f11"
+      "73010100-deepwater-v2-tag.png": "7b1c5a2f4b68a4f09d996e5f0a56225edd6b3d1655ea5f7869f41d0753ba6fa2",
+      "73010100-deepwater-v2-nacht.png": "fea432ff462de0ea041daefc6cfd9e9823c315989007a5d3aa03a10febff5f2c"
     }
   },
   {
@@ -2321,6 +2341,102 @@
     "sha256": {
       "83810100-deepwater-tag.png": "cda8d100c0f23ab8794942d7c7f27e13ee2b7b2410167179487e4c03704617b2",
       "83810100-deepwater-nacht.png": "e4bb065ac22db051d1aeca7bb7d03118a52f78f2e53f6d8ba771a5a6348a69fe"
+    }
+  },
+  {
+    "id": "12020100-default",
+    "prefix": "12020100-default-v2",
+    "sha256": {
+      "12020100-default-v2-tag.png": "d2713d455b562f4aea2d3c541ace66d0cd962d3beb0e5cae784651df263f3e52",
+      "12020100-default-v2-nacht.png": "9bbcf830e0ffefdecf84842284e49d433505f256880e3686a361a9e0302cde5e"
+    }
+  },
+  {
+    "id": "11010100-default",
+    "prefix": "11010100-default-v2",
+    "sha256": {
+      "11010100-default-v2-tag.png": "4921b8fa1b09a99b8b093f51a890a3e690a57b3397fbbb57191b53e4b6bde4c5",
+      "11010100-default-v2-nacht.png": "3aece028cfce7e7b490a202901fb16bca2445009e1c7f0f139ace393979ac540"
+    }
+  },
+  {
+    "id": "13010100-default",
+    "prefix": "13010100-default-v2",
+    "sha256": {
+      "13010100-default-v2-tag.png": "f38128aa714576393f557aac6670720c2e65d28e919605441e6edeffa9159f41",
+      "13010100-default-v2-nacht.png": "6466b7a35ffcb92f346c03875a10a40c80c78c2c4bfc2ebab0eceb2b6cc7d067"
+    }
+  },
+  {
+    "id": "74010300-default",
+    "prefix": "74010300-default-v2",
+    "sha256": {
+      "74010300-default-v2-tag.png": "57165a67199715a6d6f402fbe23fe8e2290a8b887f09c7b2f746341866faca5c",
+      "74010300-default-v2-nacht.png": "e0f309888b0603e91e0e8b148baa617c7845481941f3eecb24b2eed2e8c91d6c"
+    }
+  },
+  {
+    "id": "11010300-default",
+    "prefix": "11010300-default-v2",
+    "sha256": {
+      "11010300-default-v2-tag.png": "a917c05430322a4825a9ddd0f60b241c9c68044933713f624d1c0b3a20fde5e1",
+      "11010300-default-v2-nacht.png": "baee84e70a68d55b15bd8701d9062503af25c0b55436e60dba4d33e65cd4e7ff"
+    }
+  },
+  {
+    "id": "13010300-default",
+    "prefix": "13010300-default-v2",
+    "sha256": {
+      "13010300-default-v2-tag.png": "f9e6e301e6b33b1bd51fcd97254623ea2c502ae8aa930a9951ed3819354af232",
+      "13010300-default-v2-nacht.png": "c617022e93004a1664cd0e6b2769f4ec0657e5afbf20292c763be3cbb34a9d10"
+    }
+  },
+  {
+    "id": "12020100-deepwater",
+    "prefix": "12020100-deepwater-v2",
+    "sha256": {
+      "12020100-deepwater-v2-tag.png": "e2392979fc9a1e1a5a15011557ca7189b683dafe59804978d41e25cf90032cc5",
+      "12020100-deepwater-v2-nacht.png": "fc2be4ce6b127dd2d97c17319d7f1acf93cd5a4236c69a48312eedb4de03bee3"
+    }
+  },
+  {
+    "id": "11010100-deepwater",
+    "prefix": "11010100-deepwater-v2",
+    "sha256": {
+      "11010100-deepwater-v2-tag.png": "3b8009881ad63a861f70e35d0d4db1326ff762d6918bfdf92915a61a87bb64f5",
+      "11010100-deepwater-v2-nacht.png": "f7d550c5acda0f631eab99ce8813f18223d3bf736afcde6f3a8dea316096ed5f"
+    }
+  },
+  {
+    "id": "13010100-deepwater",
+    "prefix": "13010100-deepwater-v2",
+    "sha256": {
+      "13010100-deepwater-v2-tag.png": "e9c827c2d2460a277adbb774b060c3818848b6ee870024e9a46b7b39a17a6f7c",
+      "13010100-deepwater-v2-nacht.png": "58d120b791e16ff4bb5da9d5ff429aeb778808265b95da192c3639d69fa78674"
+    }
+  },
+  {
+    "id": "74010300-deepwater",
+    "prefix": "74010300-deepwater-v2",
+    "sha256": {
+      "74010300-deepwater-v2-tag.png": "ec761e64f16905389d831b6a28a5a2a98ce270434a503706be843b630cca49e7",
+      "74010300-deepwater-v2-nacht.png": "e8fd49baf9caad96c4b98bebd1d5201a24df609944e27c0f10ae45ca72ee79be"
+    }
+  },
+  {
+    "id": "11010300-deepwater",
+    "prefix": "11010300-deepwater-v2",
+    "sha256": {
+      "11010300-deepwater-v2-tag.png": "d4901144991531c75eaba3db4d1b068897b7a2eebc158408e072f4552d5d2da0",
+      "11010300-deepwater-v2-nacht.png": "352876f4f68d1917f8869a44c11bacf6c09cf0dfb7f8456aa0bac31bf0fdbbe9"
+    }
+  },
+  {
+    "id": "13010300-deepwater",
+    "prefix": "13010300-deepwater-v2",
+    "sha256": {
+      "13010300-deepwater-v2-tag.png": "6bfdc158c2d49ce19af8f505deb3456772962c55c3e723456ca6b8c5a7e64db7",
+      "13010300-deepwater-v2-nacht.png": "b7ab97e91bf9732d384c09087df6ab1e38c36ba8a5d7329ba0921ea26545b78e"
     }
   }
 ]

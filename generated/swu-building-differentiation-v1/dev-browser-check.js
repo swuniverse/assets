@@ -3,15 +3,21 @@ const root = '/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated';
 const base =
   'http://localhost:5173/@fs' + root + '/swu-terrain-fz1-v3/preview.html';
 const origin = new URL(base).origin;
+const version =
+  typeof buildingArtVersion === 'undefined' ? null : buildingArtVersion;
 await page.goto(origin);
-const ids = await page.evaluate(async () => {
+const manifest = await page.evaluate(async () => {
   const response = await fetch(
     '/assets/generated/swu-building-differentiation-v1/exports.json',
   );
   if (!response.ok)
     throw Error('Cannot read the active building graphics manifest');
-  return (await response.json()).map(({ id }) => id);
+  return await response.json();
 });
+const ids = manifest
+  .filter(({ prefix }) => !version || prefix?.endsWith('-' + version))
+  .map(({ id }) => id);
+if (!ids.length) throw Error('No matching building graphics to verify');
 for (let offset = 0; offset < ids.length; offset += 15) {
   const batch = ids.slice(offset, offset + 15);
   const jobs = [
@@ -53,7 +59,7 @@ for (let offset = 0; offset < ids.length; offset += 15) {
       for (const suffix of ['tag', 'nacht']) {
         const expected =
           '/assets/generated/swu-building-differentiation-v1/sprites/' +
-          id +
+          (manifest.find((item) => item.id === id).prefix ?? id) +
           '-' +
           suffix +
           '.png';
@@ -65,11 +71,34 @@ for (let offset = 0; offset < ids.length; offset += 15) {
       await page.screenshot({
         path:
           root +
-          '/swu-building-differentiation-v1/fieldcell-audit-' +
+          '/swu-building-differentiation-v1/fieldcell-' +
+          (version ?? 'audit') +
+          '-' +
           (offset / 15 + 1) +
           '.png',
         fullPage: true,
       });
     console.log(state, result.length);
   }
+}
+if (version === 'v2') {
+  const neighbours = [7201, 7301, 7401, 1201, 1202, 8111, 8112, 8113].flatMap(
+    (family) =>
+      ['0100', '0300'].map((faction) => family + faction + '-default'),
+  );
+  await page.goto(base + '?jobs=' + neighbours.join(',') + '&scenario=normal');
+  await page.waitForSelector('section[data-job]');
+  await page.waitForFunction(() =>
+    [...document.images].every((img) => img.complete && img.naturalWidth > 0),
+  );
+  const count = await page.evaluate(
+    () => document.querySelectorAll('section[data-job]').length,
+  );
+  if (count !== neighbours.length)
+    throw Error('Incomplete neighbouring building comparison');
+  await page.screenshot({
+    path: root + '/swu-building-differentiation-v1/fieldcell-v2-neighbours.png',
+    fullPage: true,
+  });
+  console.log('neighbours', count);
 }

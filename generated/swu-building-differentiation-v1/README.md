@@ -1,5 +1,27 @@
 # Unterscheidbare FZ1-Gebäude
 
+## Labor-, Raumhafen- und Wohnserie v2
+
+Stand 2026-12-09. 32 neue Bildpaare sind aktiv: Forschungszentren I–III, Raumhafen, Versorgungskuppel, Wohnkomplex, Siedlung und Versorgungslager. Beide Fraktionen erhalten Standard- und Tiefwassermotive bei Tag und Nacht.
+
+Die Forschungsfolge zeigt einen wachsenden Laborverbund mit wissenschaftlichem Experimentierkern. Der Raumhafen hat zwei Hangars und Andocktechnik. Die Versorgungskuppel übernimmt die Kuppelarchitektur der Habitatkuppel. Wohnanlagen zeigen größere verbundene Baukörper. Ihre Höfe und alle Außenflächen des Versorgungslagers bleiben transparent.
+
+[Vorher bei 64 px](refresh-v2-before-64.png) · [Nachher bei 64 px](refresh-v2-after-64.png) · Kartenprüfung [1](fieldcell-v2-1.png), [2](fieldcell-v2-2.png), [3](fieldcell-v2-3.png) · [Vergleich mit unveränderten Nachbarn](fieldcell-v2-neighbours.png).
+
+Die Originalquellen bleiben erhalten. `refresh-v2-sources.json` enthält die exakten Prompts, Fraktionsreferenzen und Bildzellen. Das optionale `prefix` in `exports.json` benennt versionierte Dateien; die logische Familien- und Gelände-ID bleibt gleich.
+
+`python3 assets/generated/swu-building-differentiation-v1/verify-refresh-v2.py` prüft die vollständige 32-Paar-Matrix, Dateihashes, Bildgrößen, transparente Außenränder und Siedlungshöfe, Magentareste und identische Tag-Nacht-Alpha. [PNG-Prüfbericht](refresh-v2-verification.json).
+
+Der bestehende Browserlauf prüft die echte FieldCell in Normal-, Baustellen-, Inaktiv-, Beschädigt- und Adminzustand. Für diese Serie wird `const buildingArtVersion = "v2";` vor das Skript gesetzt. Ohne diese Variable prüft das Skript den gesamten aktiven Bestand. Eine leere Auswahl ist ein Fehler.
+
+```sh
+python3 -c 'from pathlib import Path; print("const buildingArtVersion = \"v2\";"); print(Path("assets/generated/swu-building-differentiation-v1/dev-browser-check.js").read_text())' | DEV_BROWSER_HOME=/private/tmp/swu-building-v2-browser dev-browser --headless -b swu-building-v2 -t 60
+```
+
+Alle 1.378 Frontend-Tests, Typecheck und Build sind bestanden. Die PNG- und Browserprüfungen sind grün. [Gesammelte Prüfergebnisse](refresh-v2-checks.json).
+
+## Erste Korrekturrunde
+
 [Vorher bei 64 px](baseline-64.png) · [Neue Grafiken](updated-64.png) · [Koloniekarte bei Tag und Nacht](fieldcell-64.png)
 
 Die imperiale Versorgungskuppel und der imperiale Raumbahnhof hatten fast denselben Grundriss. Der Raumbahnhof trägt jetzt zwei markierte Landeflächen, die Versorgungskuppel eine große Kuppel. Die beiden imperialen Modulfabriken haben jetzt unterschiedliche Baukörper. Der Außenposten bleibt nach dem Vergleich der kompakte Kommandobau. Die Rebellenvarianten dieser Gruppen hatten bereits eigene, erkennbare Grundformen.

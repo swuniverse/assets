@@ -1,0 +1,24 @@
+{
+  "pairs": 32,
+  "pngVerification": "refresh-v2-verification.json",
+  "browserStates": [
+    "normal",
+    "construction",
+    "inactive",
+    "damaged",
+    "admin"
+  ],
+  "browserScreenshots": [
+    "fieldcell-v2-1.png",
+    "fieldcell-v2-2.png",
+    "fieldcell-v2-3.png",
+    "fieldcell-v2-neighbours.png"
+  ],
+  "focusedResolverTests": 9,
+  "frontendTestsPassed": 1378,
+  "typecheck": "passed",
+  "build": "passed",
+  "independentReview": "GPT-6.1 Sol, no remaining correctness findings",
+  "initialFullTestRun": "One unrelated research document.title assertion failed; isolated 17-test research suite and full 1378-test rerun passed.",
+  "neighbourComparisonPairs": 16
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "id": "72010100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "73010100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "74010100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81130100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "12020100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "11010100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "13010100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81210100-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "72010300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "73010300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "74010300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81130300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "12020300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "11010300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "13010300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81210300-default",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "72010100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "73010100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "74010100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81130100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "12020100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "11010100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "13010100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81210100-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "72010300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "73010300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "74010300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81130300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "12020300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "11010300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "13010300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  },
+  {
+    "id": "81210300-deepwater",
+    "hashes": true,
+    "dimensions": true,
+    "transparentEdges": true,
+    "noOpaqueMagenta": true,
+    "dayNightAlphaIdentical": true
+  }
+]

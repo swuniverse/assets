@@ -1,0 +1,282 @@
+[
+  {
+    "filename": "edit-20261209-114259-4884e9-refresh-v2-rebel-land.png",
+    "version": "v2",
+    "grid": [
+      4,
+      2
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Rebel faction: warm cream duracrete, dark slate technical inserts, subdued rust-orange accents. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+    "cells": [
+      "72010100-default",
+      "73010100-default",
+      "74010100-default",
+      "81130100-default",
+      "12020100-default",
+      "11010100-default",
+      "13010100-default",
+      "81210100-default"
+    ],
+    "regions": [
+      "504x504+4+4",
+      "504x504+516+4",
+      "504x504+1028+4",
+      "504x504+1540+4",
+      "504x504+4+516",
+      "504x504+516+516",
+      "504x504+1028+516",
+      "504x504+1540+516"
+    ],
+    "visualReview": "Roof-dominant grid-aligned forms; distinct laboratory progression, paired hangars, dominant supply dome, transparent residential courtyards and no warehouse yard.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Rebel faction: warm cream duracrete, dark slate technical inserts, subdued rust-orange accents. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+      "requested": {
+        "size": "2048x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "2048x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-114259-4884e9-refresh-v2-rebel-land.png",
+          "filename": "edit-20261209-114259-4884e9-refresh-v2-rebel-land.png",
+          "size_bytes": 2122854,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 6232,
+        "input_tokens": 1512,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 488
+        },
+        "output_tokens": 4720,
+        "output_tokens_details": {
+          "image_tokens": 4720,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.1522,
+      "route": "direct"
+    }
+  },
+  {
+    "filename": "edit-20261209-114641-cf2b5f-refresh-v2-imperial-land.png",
+    "version": "v2",
+    "grid": [
+      4,
+      2
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial-reference-magenta.png",
+    "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Imperial faction: light neutral gray armor steel, broad graphite technical inserts, tiny subdued red accents, sharp controlled geometry. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+    "cells": [
+      "72010300-default",
+      "73010300-default",
+      "74010300-default",
+      "81130300-default",
+      "12020300-default",
+      "11010300-default",
+      "13010300-default",
+      "81210300-default"
+    ],
+    "regions": [
+      "504x504+4+4",
+      "504x504+516+4",
+      "504x504+1028+4",
+      "504x504+1540+4",
+      "504x504+4+516",
+      "504x504+516+516",
+      "504x504+1028+516",
+      "504x504+1540+516"
+    ],
+    "visualReview": "Roof-dominant grid-aligned forms; distinct laboratory progression, paired hangars, dominant supply dome, transparent residential courtyards and no warehouse yard.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Imperial faction: light neutral gray armor steel, broad graphite technical inserts, tiny subdued red accents, sharp controlled geometry. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+      "requested": {
+        "size": "2048x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "2048x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-114641-cf2b5f-refresh-v2-imperial-land.png",
+          "filename": "edit-20261209-114641-cf2b5f-refresh-v2-imperial-land.png",
+          "size_bytes": 2174904,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 6236,
+        "input_tokens": 1516,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 492
+        },
+        "output_tokens": 4720,
+        "output_tokens_details": {
+          "image_tokens": 4720,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.1523,
+      "route": "direct"
+    }
+  },
+  {
+    "filename": "edit-20261209-114533-cb2579-refresh-v2-rebel-deepwater.png",
+    "version": "v2",
+    "grid": [
+      4,
+      2
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/rebel-reference-magenta.png",
+    "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Rebel faction: warm cream duracrete, dark slate inserts, muted rust orange. UNDERWATER versions: sealed pressure-tight lab and housing bodies, broad blue-gray pressure glazing integrated into roofs, dome is pressure dome, spaceport is sealed submarine logistics hangar complex retaining two docking apertures; NO water outside buildings, NO seabed or bubbles. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+    "cells": [
+      "72010100-deepwater",
+      "73010100-deepwater",
+      "74010100-deepwater",
+      "81130100-deepwater",
+      "12020100-deepwater",
+      "11010100-deepwater",
+      "13010100-deepwater",
+      "81210100-deepwater"
+    ],
+    "regions": [
+      "504x504+4+4",
+      "504x504+516+4",
+      "504x504+1028+4",
+      "504x504+1540+4",
+      "504x504+4+516",
+      "504x504+516+516",
+      "504x504+1028+516",
+      "504x504+1540+516"
+    ],
+    "visualReview": "Roof-dominant grid-aligned forms; distinct laboratory progression, paired hangars, dominant supply dome, transparent residential courtyards and no warehouse yard.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Rebel faction: warm cream duracrete, dark slate inserts, muted rust orange. UNDERWATER versions: sealed pressure-tight lab and housing bodies, broad blue-gray pressure glazing integrated into roofs, dome is pressure dome, spaceport is sealed submarine logistics hangar complex retaining two docking apertures; NO water outside buildings, NO seabed or bubbles. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+      "requested": {
+        "size": "2048x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "2048x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-114533-cb2579-refresh-v2-rebel-deepwater.png",
+          "filename": "edit-20261209-114533-cb2579-refresh-v2-rebel-deepwater.png",
+          "size_bytes": 2303906,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 6283,
+        "input_tokens": 1563,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 539
+        },
+        "output_tokens": 4720,
+        "output_tokens_details": {
+          "image_tokens": 4720,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.1525,
+      "route": "direct"
+    }
+  },
+  {
+    "filename": "edit-20261209-114427-e58b71-refresh-v2-imperial-deepwater.png",
+    "version": "v2",
+    "grid": [
+      4,
+      2
+    ],
+    "reference": "assets/generated/swu-stage-ii-simple-v2/style/imperial-reference-magenta.png",
+    "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Imperial faction: light neutral gray armor steel, graphite inserts, tiny red accents. UNDERWATER versions: sealed pressure-tight lab and housing bodies, broad blue-gray pressure glazing integrated into roofs, dome is pressure dome, spaceport is sealed submarine logistics hangar complex retaining two docking apertures; NO water outside buildings, NO seabed or bubbles. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+    "cells": [
+      "72010300-deepwater",
+      "73010300-deepwater",
+      "74010300-deepwater",
+      "81130300-deepwater",
+      "12020300-deepwater",
+      "11010300-deepwater",
+      "13010300-deepwater",
+      "81210300-deepwater"
+    ],
+    "regions": [
+      "504x504+4+4",
+      "504x504+516+4",
+      "504x504+1028+4",
+      "504x504+1540+4",
+      "504x504+4+516",
+      "504x504+516+516",
+      "504x504+1028+516",
+      "504x504+1540+516"
+    ],
+    "visualReview": "Roof-dominant grid-aligned forms; distinct laboratory progression, paired hangars, dominant supply dome, transparent residential courtyards and no warehouse yard.",
+    "generation": {
+      "model": "gpt-image-2",
+      "prompt": "Create a production sprite contact sheet, exactly 4 columns by 2 rows, each cell 512x512, total 2048x1024. One independent building per cell, centered, complete, generous empty corridors. PURE UNIFORM #FF00FF background INCLUDING ALL courtyards and spaces between structures. NO ground, paving, soil, landscape, foundation slab, decorative base or shadows outside buildings. Reference is STYLE ONLY, do not copy its building. Orthographic camera 80 degrees above ground, just 10 degrees from vertical. Grid aligned horizontal/vertical building axes, roofs dominate, only very narrow facade strips. Smooth broad matte roofs, 5-8 major forms, no microdetail. Fill each cell well with large readable buildings, at most 480px extent. No text, labels, vehicles or spacecraft. Imperial faction: light neutral gray armor steel, graphite inserts, tiny red accents. UNDERWATER versions: sealed pressure-tight lab and housing bodies, broad blue-gray pressure glazing integrated into roofs, dome is pressure dome, spaceport is sealed submarine logistics hangar complex retaining two docking apertures; NO water outside buildings, NO seabed or bubbles. Row 1 left to right: (1) RESEARCH CENTER I compact high-tech laboratory campus, two linked broad laboratory wings and unmistakable large exposed circular scientific experiment chamber with luminous cyan instrument core, not an office or house. (2) RESEARCH CENTER II same architectural family, larger central experiment chamber, three substantial linked lab wings, more scientific capacity. (3) RESEARCH CENTER III imposing advanced research campus, monumental experiment chamber with broad segmented scientific instrument ring, four connected lab wings and one large sensor array; greater capacity not more tiny details. (4) SPACEPORT compact spacecraft terminal, two massive hangars with open dark docking apertures and articulated docking arms, subordinate small landing apron structurally attached to terminal; not a helicopter pad, NO H marking and NO large empty single pad. Row 2 left to right: (5) SUPPLY DOME dominant segmented hemispherical dome with same clean architectural dome family as a habitat dome, connected two subordinate integrated tanks and service bodies. NO house roof. (6) RESIDENTIAL COMPLEX three broad connected residential blocks, clear clean residential roof forms, no scattered tiny houses, NO filled courtyard. (7) SETTLEMENT denser upgraded residential complex with five larger joined residential blocks forming compact open horseshoe, more capacity than preceding residential complex, NO ground in central opening. (8) SUPPLY WAREHOUSE two joined wide warehouse halls and integrated loading doors, compact silhouette, NO surrounding ground, no yard.",
+      "requested": {
+        "size": "2048x1024",
+        "quality": "high",
+        "n": 1,
+        "format": "png"
+      },
+      "applied": {
+        "size": "2048x1024",
+        "quality": "high",
+        "background": null,
+        "output_format": "png"
+      },
+      "images": [
+        {
+          "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-building-differentiation-v1/edit-20261209-114427-e58b71-refresh-v2-imperial-deepwater.png",
+          "filename": "edit-20261209-114427-e58b71-refresh-v2-imperial-deepwater.png",
+          "size_bytes": 2289057,
+          "mime_type": "image/png"
+        }
+      ],
+      "usage": {
+        "total_tokens": 6282,
+        "input_tokens": 1562,
+        "input_tokens_details": {
+          "image_tokens": 1024,
+          "text_tokens": 538
+        },
+        "output_tokens": 4720,
+        "output_tokens_details": {
+          "image_tokens": 4720,
+          "text_tokens": 0
+        }
+      },
+      "cost_usd_estimated": 0.1525,
+      "route": "direct"
+    }
+  }
+]

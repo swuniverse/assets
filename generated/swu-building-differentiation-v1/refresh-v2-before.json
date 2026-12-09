@@ -1,0 +1,322 @@
+[
+  {
+    "id": "72010100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010100-default-tag.png"
+  },
+  {
+    "id": "72010100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010100-default-nacht.png"
+  },
+  {
+    "id": "73010100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010100-default-tag.png"
+  },
+  {
+    "id": "73010100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010100-default-nacht.png"
+  },
+  {
+    "id": "74010100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/74010100-default-tag.png"
+  },
+  {
+    "id": "74010100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/74010100-default-nacht.png"
+  },
+  {
+    "id": "81130100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130100-default-tag.png"
+  },
+  {
+    "id": "81130100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130100-default-nacht.png"
+  },
+  {
+    "id": "12020100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/12020100-tag.png"
+  },
+  {
+    "id": "12020100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/12020100-nacht.png"
+  },
+  {
+    "id": "11010100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/11010100-tag.png"
+  },
+  {
+    "id": "11010100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/11010100-nacht.png"
+  },
+  {
+    "id": "13010100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/13010100-tag.png"
+  },
+  {
+    "id": "13010100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/13010100-nacht.png"
+  },
+  {
+    "id": "81210100-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210100-default-tag.png"
+  },
+  {
+    "id": "81210100-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210100-default-nacht.png"
+  },
+  {
+    "id": "72010300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010300-default-tag.png"
+  },
+  {
+    "id": "72010300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010300-default-nacht.png"
+  },
+  {
+    "id": "73010300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010300-default-tag.png"
+  },
+  {
+    "id": "73010300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010300-default-nacht.png"
+  },
+  {
+    "id": "74010300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/74010300-tag.png"
+  },
+  {
+    "id": "74010300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/74010300-nacht.png"
+  },
+  {
+    "id": "81130300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130300-default-tag.png"
+  },
+  {
+    "id": "81130300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130300-default-nacht.png"
+  },
+  {
+    "id": "12020300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/12020300-default-tag.png"
+  },
+  {
+    "id": "12020300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/12020300-default-nacht.png"
+  },
+  {
+    "id": "11010300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/11010300-tag.png"
+  },
+  {
+    "id": "11010300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-bestand-refresh/sprites/11010300-nacht.png"
+  },
+  {
+    "id": "13010300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-fz1-refresh/sprites/13010300-tag.png"
+  },
+  {
+    "id": "13010300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-fz1-refresh/sprites/13010300-nacht.png"
+  },
+  {
+    "id": "81210300-default",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210300-default-tag.png"
+  },
+  {
+    "id": "81210300-default",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210300-default-nacht.png"
+  },
+  {
+    "id": "72010100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010100-deepwater-tag.png"
+  },
+  {
+    "id": "72010100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010100-deepwater-nacht.png"
+  },
+  {
+    "id": "73010100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010100-deepwater-tag.png"
+  },
+  {
+    "id": "73010100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010100-deepwater-nacht.png"
+  },
+  {
+    "id": "74010100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/74010100-deepwater-tag.png"
+  },
+  {
+    "id": "74010100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/74010100-deepwater-nacht.png"
+  },
+  {
+    "id": "81130100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130100-deepwater-tag.png"
+  },
+  {
+    "id": "81130100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130100-deepwater-nacht.png"
+  },
+  {
+    "id": "12020100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/12020100-deepwater-tag.png"
+  },
+  {
+    "id": "12020100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/12020100-deepwater-nacht.png"
+  },
+  {
+    "id": "11010100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/11010100-deepwater-tag.png"
+  },
+  {
+    "id": "11010100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/11010100-deepwater-nacht.png"
+  },
+  {
+    "id": "13010100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/13010100-deepwater-tag.png"
+  },
+  {
+    "id": "13010100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/13010100-deepwater-nacht.png"
+  },
+  {
+    "id": "81210100-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210100-deepwater-tag.png"
+  },
+  {
+    "id": "81210100-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210100-deepwater-nacht.png"
+  },
+  {
+    "id": "72010300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010300-deepwater-tag.png"
+  },
+  {
+    "id": "72010300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/72010300-deepwater-nacht.png"
+  },
+  {
+    "id": "73010300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010300-deepwater-tag.png"
+  },
+  {
+    "id": "73010300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/73010300-deepwater-nacht.png"
+  },
+  {
+    "id": "74010300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/74010300-deepwater-tag.png"
+  },
+  {
+    "id": "74010300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/74010300-deepwater-nacht.png"
+  },
+  {
+    "id": "81130300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130300-deepwater-tag.png"
+  },
+  {
+    "id": "81130300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81130300-deepwater-nacht.png"
+  },
+  {
+    "id": "12020300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/12020300-deepwater-tag.png"
+  },
+  {
+    "id": "12020300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/12020300-deepwater-nacht.png"
+  },
+  {
+    "id": "11010300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/11010300-deepwater-tag.png"
+  },
+  {
+    "id": "11010300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/11010300-deepwater-nacht.png"
+  },
+  {
+    "id": "13010300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/13010300-deepwater-tag.png"
+  },
+  {
+    "id": "13010300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-terrain-fz1-v3/sprites/13010300-deepwater-nacht.png"
+  },
+  {
+    "id": "81210300-deepwater",
+    "state": "tag",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210300-deepwater-tag.png"
+  },
+  {
+    "id": "81210300-deepwater",
+    "state": "nacht",
+    "path": "assets/generated/swu-building-differentiation-v1/sprites/81210300-deepwater-nacht.png"
+  }
+]

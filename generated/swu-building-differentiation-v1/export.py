@@ -34,8 +34,9 @@ for source in sources:
         for size, folder in [(512, "masters"), (256, "sprites")]:
             directory = ROOT / folder
             directory.mkdir(exist_ok=True)
-            day = directory / f"{prefix}-tag.png"
-            night = directory / f"{prefix}-nacht.png"
+            filename = f'{prefix}-{source["version"]}' if source.get("version") else prefix
+            day = directory / f"{filename}-tag.png"
+            night = directory / f"{filename}-nacht.png"
             region = (source["regions"][cell] if "regions" in source
                       else f"512x512+{cell%columns*512}+{cell//columns*512}")
             width, height = map(int, region.split("+")[0].split("x"))
@@ -56,7 +57,7 @@ for source in sources:
             alpha = [magick(p, "-depth", "8", "rgba:-")[3::4] for p in (day, night)]
             assert alpha[0] == alpha[1] and len(alpha[0]) == size**2 and min(alpha[0]) == 0 and max(alpha[0]) == 255, prefix
             if size == 256:
-                results[prefix] = {"id": prefix, "sha256": {
+                results[prefix] = {"id": prefix, **({"prefix": filename} if filename != prefix else {}), "sha256": {
                     p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (day, night)
                 }}
 export_file.write_text(json.dumps(list(results.values()), indent=2) + "\n")
