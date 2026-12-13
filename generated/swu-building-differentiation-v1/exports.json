@@ -941,15 +941,15 @@
   {
     "id": "45010100-default",
     "sha256": {
-      "45010100-default-tag.png": "5e25a76eab3fa3d63d5d36fbd988a0ffbcc52b8cbaba225f2480cc79854fd7ff",
-      "45010100-default-nacht.png": "01d0d0edc7141340b6404d6df0fccb246c847f14e338db33a6da3d9f87221667"
+      "45010100-default-tag.png": "5a4377da24b1c2a0cd4f80da5f039a7016b6fd51bb38b64152f379871f23bd95",
+      "45010100-default-nacht.png": "bbf207685bc14ac9f4141c6ad4cbf7eccc8f550a701de00225f63cd185d741fd"
     }
   },
   {
     "id": "45010100-deepwater",
     "sha256": {
-      "45010100-deepwater-tag.png": "ba1b6409e81f2d61d01009bf30eccf19ef49423cac7755178bac47e75ce90229",
-      "45010100-deepwater-nacht.png": "55501e6753ee3685bd9e9ca09e330c3c8fd9b86cff739b2a471a9a0ccaf58a18"
+      "45010100-deepwater-tag.png": "5a4377da24b1c2a0cd4f80da5f039a7016b6fd51bb38b64152f379871f23bd95",
+      "45010100-deepwater-nacht.png": "bbf207685bc14ac9f4141c6ad4cbf7eccc8f550a701de00225f63cd185d741fd"
     }
   },
   {
