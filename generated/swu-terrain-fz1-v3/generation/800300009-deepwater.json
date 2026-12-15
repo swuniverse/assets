@@ -1,0 +1,40 @@
+{
+  "model": "gpt-image-2",
+  "prompt": "Use case: stylized-concept. Asset type: transparent 64px strategy-game facility sprite, FZ1 painterly pre-rendered 3D style. Supplied image is the existing Punkt-Abwehrsystem reference for function and material style. Create a 1536x1024 sheet with EXACTLY TWO versions of ONE building: DAY in LEFT 768x1024 cell, NIGHT in RIGHT cell. Camera: steep orthographic top-front, approximately 65-70 degrees; broad roof surfaces dominate, shallow visible front sides, no horizon, no isometric rotation. Both versions IDENTICAL size, position, geometry, silhouette and camera, centered at x384/1152,y512, max object bounds 610x650px with large blank margins. Materials: preserve the supplied existing faction-neutral cream/slate alloy palette. Broad matte clearly readable main shapes, restrained functional machinery, no tiny noisy greebles. Day soft upper-left daylight, night muted neutral-blue illumination and sparse practical lights, readable roofs and outer edges. Background outside and inside ALL openings is uniform PURE MAGENTA #FF00FF, no gradients, no water texture, no ground scenery, no stars, no planets, no parked ships, no text, labels, grid, checkerboard or shadow on backdrop. Create a purpose-designed DEEP-SEA VERSION of Punkt-Abwehrsystem. Preserve recognizable core function from reference while redesigning it as a sealed pressure-resistant underwater installation: closed rounded/angular pressure hulls, broad reinforced viewing/inspection windows where appropriate, compact seabed anchoring skids, short pressure-lock collars, sealed connecting tubes and protected original working equipment. No open-air courtyard, exposed living terrace, ordinary pedestrian door, cloth awning, ground street, flying space-satellite silhouette or surface flotation pontoon. Habitat and research interiors are visibly enclosed in dedicated pressure hulls; production machinery is protected but its primary functional form remains distinct; docks retain an open maintenance berth surrounded by pressure-tight service pods. Function: Punkt-Abwehrsystem. Entire subject isolated on magenta; do NOT draw water, bubbles, ocean floor, rocks, fish or scenery. This is the building asset only, with underwater functionality conveyed by structure. Keep core function large and legible at 64px. Keep supporting float hulls compact and low-profile; the recognizable core equipment must dominate the silhouette. Pure magenta is reserved for backing only; any functional violet glow must be blue-violet and clearly distinct from the magenta key.",
+  "requested": {
+    "size": "1536x1024",
+    "quality": "medium",
+    "n": 1,
+    "format": "png"
+  },
+  "applied": {
+    "size": "1536x1024",
+    "quality": "medium",
+    "background": null,
+    "output_format": "png"
+  },
+  "images": [
+    {
+      "file_path": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-terrain-fz1-v3/edit-20261208-002641-f1e2f7-100050100-deepwater.png",
+      "filename": "edit-20261208-002641-f1e2f7-100050100-deepwater.png",
+      "size_bytes": 1554327,
+      "mime_type": "image/png"
+    }
+  ],
+  "usage": {
+    "total_tokens": 2134,
+    "input_tokens": 762,
+    "input_tokens_details": {
+      "image_tokens": 256,
+      "text_tokens": 506
+    },
+    "output_tokens": 1372,
+    "output_tokens_details": {
+      "image_tokens": 1372,
+      "text_tokens": 0
+    }
+  },
+  "cost_usd_estimated": 0.0457,
+  "route": "direct",
+  "reference": "/Users/TMUNDIN/git/github.com/swuniverse/core/assets/generated/swu-fz1-refresh/sprites/100050100-tag.png"
+}
